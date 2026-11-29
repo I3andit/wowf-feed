@@ -3906,7 +3906,7 @@
       {
        "icon": "spell_nature_cyclone",
        "name": "Windfury Weapon",
-       "tip": "20% per swing for two extra hits; one hour, always on (Icy Veins, Nov 13). Stacks with Windfury Totem since the Nov 10 hotfix. Nov 16 hotfix (Official): Windfury Totem extra attacks now respect armor and have an internal cooldown (that was a bug), so the totem is a bit weaker than it was.",
+       "tip": "20% per swing for two extra hits; one hour, always on (Icy Veins, updated Nov 21, re-read Nov 29; same rule as the Nov 13 pass). Stacks with Windfury Totem since the Official Nov 10 hotfix. Official Nov 16: Windfury Totem extra attacks now respect armor and have an internal cooldown (that was a bug), so the totem is a bit weaker than it was. Official Nov 17: Flurry no longer loses stacks when the totem's attacks land.",
        "lvl": 30
       },
       {
@@ -4022,7 +4022,7 @@
        "lvl": 32,
        "icon": "spell_nature_windfury",
        "name": "Windfury Totem",
-       "text": "Groups; works with your own Windfury Weapon since Nov 10, and Stormstrike's main-hand strike rolls it since Nov 13 (Official)"
+       "text": "Groups; put it in the Air slot of your presets, not on a Naga button. Works with your own Windfury Weapon since Nov 10, and Stormstrike's main-hand strike rolls it since Nov 13 (Official). Grace of Air is 42, so it is not a swap at 33. Earth slot stays Strength of Earth."
       },
       {
        "talent": "Mindfulness",
@@ -4050,7 +4050,7 @@
       "Nicktew25+: prioritize Stormstrike, then shocks; one Maelstrom point at 35 for the odd instant Lightning Bolt, 3/5 at 48, 4/5 at 53; Rage 51. No automatic rotation macro. These levels are Nicktew order, not proof of learned talents. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Nicktew sustain: Mindfulness 41–43; Water Shield 46 replaces Lightning Shield. Its value versus delaying Maelstrom is explicitly untested; infinite-mana and ~10% shield-damage claims are guide estimates, not verified values. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Training check at20: Ghost Wolf, Frost Shock1, Lesser Healing Wave1, Totemic Recall, Call of the Elements, Searing2, Lightning Bolt4; Healing Stream1 requires Water Totem quest. Purchases/quest completion unknown. Mana Spring/Magma26, Windfury Weapon/Grounding30, Windfury Totem/Chain Lightning32. Fan beta trainer list: https://wowforever.one/classes/shaman/spells/ (read Nov7; verify spellbook).",
-      "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename; verify live spell before binding. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
+      "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename (Official Nov 2). Jason's spellbook (29 Nov 2026) shows Totemic Recall; the existing Recall macro is the one on the board, and no second Call/Recall macro was added. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Official Nov 10 hotfix (live): Stormstrike 100% weapon damage on an 8 s cooldown (was 150% on 6 s); Mental Dexterity 33/66/100% of Intellect as Attack Power (was 50/100/150); Maelstrom Weapon 20% per stack at every rank, 6-10 procs a minute by rank (slow weapons proc more per swing). Blizzard: Enhancement leaned too hard on Spell Power/Intellect gear and away from Windfury, so this is fixed before raids. Collect Strength and Attack Power gear. https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6",
       "Troll Berserking (from level 1): +10% attack and casting speed for 15 s (Official), 3 min cooldown (Unofficial, client). Press it on elites, dangerous pulls and dungeon packs, with Stormstrike up from 25; it is a speed buff, so it pays most while swinging and shocking, not while running. Your bar has it on key 9 (vault EllesmereUI Zanjiro note, Nov 9). Whether it is off the global cooldown in Forever is not published. Race advice: Icy Veins Enhancement PvE (Wordup, stamped Nov 9; the Icy Veins leveling guide gives no race advice): race differences are small; 'Troll is also a strong contender through Berserking'. Nicktew (Mobalytics, race section read Nov 7; page updated Nov 8, order unchanged): no reason to reroll Orc (Blood Fury/Shatter Curse utility); no Troll-specific advice. Both kept. https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-guide ; https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew"
      ],
@@ -4102,7 +4102,7 @@
       {
        "icon": "spell_nature_windfury",
        "name": "Windfury Totem",
-       "tip": "When the group has other melee. Works with your own Windfury Weapon since the Nov 10 hotfix, and every melee ability's main-hand strike (Stormstrike included) rolls it since Nov 13 (Official).",
+       "tip": "When the group has other melee. Put it in the Air slot of Call of the Ancestors (dungeon preset). Works with your own Windfury Weapon since the Official Nov 10 hotfix, and every melee ability's main-hand strike (Stormstrike included) rolls it since Nov 13 (Official). Official Nov 16: extra attacks respect armor and have an ICD. Official Nov 17: Flurry no longer drops. Grace of Air is 42. Strength of Earth stays in the Earth slot.",
        "lvl": 32
       },
       {
@@ -4155,9 +4155,9 @@
       "Nicktew25+: prioritize Stormstrike, then shocks; one Maelstrom point at 35 for the odd instant Lightning Bolt, 3/5 at 48, 4/5 at 53; Rage 51. No automatic rotation macro. These levels are Nicktew order, not proof of learned talents. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Nicktew sustain: Mindfulness 41–43; Water Shield 46 replaces Lightning Shield. Its value versus delaying Maelstrom is explicitly untested; infinite-mana and ~10% shield-damage claims are guide estimates, not verified values. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Training check at20: Ghost Wolf, Frost Shock1, Lesser Healing Wave1, Totemic Recall, Call of the Elements, Searing2, Lightning Bolt4; Healing Stream1 requires Water Totem quest. Purchases/quest completion unknown. Mana Spring/Magma26, Windfury Weapon/Grounding30, Windfury Totem/Chain Lightning32. Fan beta trainer list: https://wowforever.one/classes/shaman/spells/ (read Nov7; verify spellbook).",
-      "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename; verify live spell before binding. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
+      "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename (Official Nov 2). Jason's spellbook (29 Nov 2026) shows Totemic Recall; the existing Recall macro is the one on the board, and no second Call/Recall macro was added. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Official Nov 10 hotfix (live): Stormstrike 100% weapon damage on an 8 s cooldown (was 150% on 6 s); Mental Dexterity 33/66/100% of Intellect as Attack Power (was 50/100/150); Maelstrom Weapon 20% per stack at every rank, 6-10 procs a minute by rank (slow weapons proc more per swing). Blizzard: Enhancement leaned too hard on Spell Power/Intellect gear and away from Windfury, so this is fixed before raids. Collect Strength and Attack Power gear. https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6",
-      "Icy Veins advises alternating Flame/Earth Shock. Nicktew dungeon3+: prioritize fire totem+Fire Nova, autoattacks for mana and Earth Shock for important casts. Later Stormstrike for regen; Magma26+ only for durable packs. Windfury Totem32+ with Flametongue Weapon is Nicktew group alternative; since the Official Nov 10 hotfix weapon imbues and Windfury Totem work together, so your own Windfury Weapon and the totem can both proc. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
+      "Icy Veins advises alternating Flame/Earth Shock. Nicktew dungeon3+: prioritize fire totem+Fire Nova, autoattacks for mana and Earth Shock for important casts. Later Stormstrike for regen; Magma26+ only for durable packs. Windfury Totem32+ with Flametongue Weapon is Nicktew group alternative; since the Official Nov 10 hotfix weapon imbues and Windfury Totem work together, so your own Windfury Weapon and the totem can both proc. Icy Veins (updated Nov 21, read Nov 29) uses Windfury Weapon always from 30 with Windfury Totem in melee groups; the Nicktew Flametongue pairing is kept as a dated alternative. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
       "Troll Berserking (from level 1): +10% attack and casting speed for 15 s (Official), 3 min cooldown (Unofficial, client). Press it on elites, dangerous pulls and dungeon packs, with Stormstrike up from 25; it is a speed buff, so it pays most while swinging and shocking, not while running. Your bar has it on key 9 (vault EllesmereUI Zanjiro note, Nov 9). Whether it is off the global cooldown in Forever is not published. Race advice: Icy Veins Enhancement PvE (Wordup, stamped Nov 9; the Icy Veins leveling guide gives no race advice): race differences are small; 'Troll is also a strong contender through Berserking'. Nicktew (Mobalytics, race section read Nov 7; page updated Nov 8, order unchanged): no reason to reroll Orc (Blood Fury/Shatter Curse utility); no Troll-specific advice. Both kept. https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-guide ; https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew"
      ],
      "src": [
@@ -6211,7 +6211,7 @@
     "fkeys": [
      {
       "k": "F1",
-      "spell": "Imbue: Rockbiter / Flametongue / Windfury (30)",
+      "spell": "Imbue: Windfury (30+); Ctrl Flametongue",
       "icon": "spell_nature_cyclone"
      },
      {
@@ -8281,8 +8281,8 @@
     "who": "Zanjiro",
     "title": "Enhancement · 12-button layout (32+)",
     "src": "Shaman - Enhancement.md › 12-button layout (32+)",
-    "intro": "Rotation spells sit in rotation order from the level-aware Enhancement rotation; Call of the Elements available20 if trained; Windfury Weapon30; individual totems remain useful.",
-    "extra": "Windfury Totem stays inside your totem presets, not on a button. Since the Nov 10 hotfix (Official) it works with your own Windfury Weapon: both can proc. Since the Nov 16 hotfix (Official) the totem's extra attacks respect armor and have an internal cooldown.",
+    "intro": "At 33 (Jason, 29 Nov 2026) this is the plate to use, swapped at a rest stop. Rotation spells sit in rotation order from the level-aware Enhancement rotation; Call of the Elements available 20 if trained; Windfury Weapon 30; Chain Lightning 32; individual totems remain useful.",
+    "extra": "Windfury Totem stays inside your totem presets, not on a button. Put it in the Air slot of Call of the Elements (open world, button 8) and Call of the Ancestors (dungeon set, Shift+6). Earth: Strength of Earth. Fire: Searing, or Magma if mana allows — not Flametongue Totem (ConquestCapped 21 Nov and Systematic 18 Nov: Windfury Totem and Flametongue Totem still exclude each other; Unofficial). Against casters, press Grounding (button 9) and re-drop Windfury Totem from the Totem Bar or the click macro. Grace of Air is learned at 42, so it is not a swap yet. Official Nov 10: the totem works with your own Windfury Weapon (both can proc). Official Nov 13: Stormstrike's main-hand strike rolls it. Official Nov 16: extra attacks now respect armor and have an internal cooldown. Official Nov 17: Flurry no longer loses stacks when the totem's attacks land.",
     "buttons": [
      {
       "n": 1,
@@ -9274,8 +9274,8 @@
     "lvl": 30,
     "fkey": "F1",
     "code": "#showtooltip Windfury Weapon\n/cast [mod:ctrl] Flametongue Weapon; Windfury Weapon",
-    "does": "Windfury Weapon; Ctrl for Flametongue.",
-    "src": "Trainer level 30; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)"
+    "does": "Default from 30: Windfury Weapon (Icy Veins, updated Nov 21, re-read Nov 29). Ctrl for Flametongue as an escape hatch, not the default.",
+    "src": "Trainer level 30; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07); Icy Veins Enhancement leveling, updated Nov 21 2026, read Nov 29 2026; Official Nov 10 hotfix (imbues and weapon totems can be used together)."
    },
    {
     "title": "Searing Totem / Fire Nova",
@@ -9357,8 +9357,8 @@
     "where": "Available learned skill; Naga/controller assign separately",
     "code": "#showtooltip Totemic Recall\n/cast Totemic Recall",
     "lvl": 20,
-    "does": "Only if trained; recall deliberately when leaving useful totems.",
-    "src": "Nicktew Recommended, updated Nov 4, read Nov 7 2026 (Unofficial, single source)",
+    "does": "Recalls your totems. Jason's spellbook (29 Nov 2026, level 33) uses the name Totemic Recall. Official Nov 2 notes and ForeverDB described a relocate spell as Totemic Call; that name is kept as a dated conflict and was not added as a second macro.",
+    "src": "Existing board macro (Nicktew Recommended, updated Nov 4, read Nov 7 2026). Spellbook name confirmed by Jason, 29 Nov 2026. Official Nov 2 notes: Totemic Projection becomes Totemic Call.",
     "url": "https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
     "bind": [
      "recall"
@@ -9404,9 +9404,9 @@
     "bind": [
      "purge"
     ],
-    "code": "#showtooltip\n/cast [@target,harm,nodead] Purge; [@target,help,nodead][@player] Cure Poison",
-    "does": "Hostile target: Purge. Friendly or no target: Cure Poison (16) on them or you.",
-    "src": "Rankedboost WoW Forever macros, updated Nov 4, read Nov 7 2026 (typo fixed)",
+    "code": "#showtooltip\n/cast [@mouseover,harm,nodead][@target,harm,nodead] Purge; [@mouseover,help,nodead][@target,help,nodead][@player] Cure Poison",
+    "does": "Hostile mouseover, then hostile target: Purge (Rank 2 once trained at 32). Friendly mouseover, then friendly target, otherwise you: Cure Poison (16). Cure Disease stays on its own click.",
+    "src": "ConquestCapped Enhancement rotation macros, Nov 21 2026; ForeverDB shaman macros, Nov 20 2026; Skill Capped Enhancement PvP macros, Nov 19 2026; applied Nov 29 2026 from the Nov 21 WF-3 proposal. Same Naga slot.",
     "url": "https://rankedboost.com/world-of-warcraft/forever/macros/"
    },
    {
@@ -9831,6 +9831,17 @@
     "src": "Blizzard dev notes Oct 27 / Nov 2 (Official, 2 min cooldown); effect text from client data (sktools.gg client 71037, forevermastery.com client 70888; Unofficial), read Nov 21 2026",
     "url": "https://sktools.gg/forever/races/orc",
     "flag": "Kept on its own key, not folded into a damage macro, until it is confirmed off the global cooldown in game."
+   },
+   {
+    "tag": "NEW",
+    "where": "Totem Bar or Bottom Right click only — not a Naga slot, not the Shift layer",
+    "title": "Windfury Totem (click)",
+    "icon": "spell_nature_windfury",
+    "spec": "enh",
+    "lvl": 32,
+    "code": "#showtooltip Windfury Totem\n/cast Windfury Totem",
+    "does": "Optional. Re-drops Windfury Totem after Grounding has replaced the Air totem. The Call of the Elements / Call of the Ancestors preset is the normal way it goes down.",
+    "src": "Trainer level 32; Icy Veins Enhancement leveling totem list, updated Nov 21 2026, read Nov 29 2026 (Air = Windfury Totem, or Grounding vs casters). Jason approved 29 Nov 2026."
    }
   ]
  },
@@ -22361,7 +22372,7 @@
     "_was": "Warcraft Tavern druid leveling milestones (new spells only, rank upgrades not listed)"
    }
   },
-  "TRAIN_NOTE": "Fan-run site, read Oct 30. Talent spells are left out of its list. Verify at the trainer or with What's Training? Shaman review Nov7: beta trainer list still contains obsolete Lava Burst/Totemic Projection entries; verify live spellbook before purchase/binding. Nicktew level20: Ghost Wolf/Frost Shock/Lesser Healing Wave/Recall/Elements; Water quest for Healing Stream. No assumption of trained skills. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew"
+  "TRAIN_NOTE": "Fan-run site, read Oct 30. Talent spells are left out of its list. Verify at the trainer or with What's Training? Shaman review Nov7: beta trainer list still contains obsolete Lava Burst/Totemic Projection entries; verify live spellbook before purchase/binding. Nicktew level20: Ghost Wolf/Frost Shock/Lesser Healing Wave/Recall/Elements; Water quest for Healing Stream. No assumption of trained skills. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew Jason, 29 Nov 2026 (level 33 spellbook): the spell is named Totemic Recall. Official Nov 2 notes and ForeverDB used Totemic Call for the relocate spell; both names kept as a dated conflict, and no second macro was added. The trainer row at 22 still shows the fan-list name Totemic Projection; it was not renamed in this pass."
  },
  "addons": {
   "INSTALLED": [
@@ -24328,6 +24339,11 @@
   ],
   "feed_notes_out_of_date": [
    {
+    "text": "Totemic Call (Official Nov 2 notes, ForeverDB 20 Nov: relocate totems to you, 30 s cooldown) was not the name in Jason's Zanjiro spellbook on 29 Nov 2026, which showed Totemic Recall. The board uses the existing Totemic Recall macro and does not add a second bind. Vault notes that still say Totemic Projection, and official text that says Totemic Call, are kept as dated conflicts.",
+    "_source": "Jason, 29 Nov 2026 spellbook; Official Nov 2 notes; ForeverDB 20 Nov 2026",
+    "_date": "2026-11-29"
+   },
+   {
     "text": "Shaman - Enhancement (lines 79 and 113) and Shaman - Gear and Dungeons (line 261): Totemic Projection (moves the set 30 yards, 1-minute cooldown) is now Totemic Call: totems jump to you, 30 sec cooldown (Nov 2 notes, official).",
     "_source": null,
     "_date": null
@@ -24447,14 +24463,14 @@
   ],
   "talents_enh_bullets": [
    {
-    "text": "Icy Veins updated the leveling guide Nov 13 for the post-launch hotfixes: one point in Maelstrom Weapon (43), no Rage of the Farseer, Water Shield 46, Totemic Focus 44-45, Elemental Focus 57, Flurry 5/5 last (58-60); ends 11/29/11. Rotation: Windfury Weapon always from 30, Water Shield between pulls, Lesser Healing Wave when in danger. Unofficial, single source.",
+    "text": "Icy Veins updated the leveling guide Nov 13 for the post-launch hotfixes: one point in Maelstrom Weapon (43), no Rage of the Farseer, Water Shield 46, Totemic Focus 44-45, Elemental Focus 57, Flurry 5/5 last (58-60); ends 11/29/11. Rotation: Windfury Weapon always from 30, Water Shield between pulls, Lesser Healing Wave when in danger. Unofficial, single source. Page last updated Nov 21 (dungeons and gear); Windfury Weapon always from 30 was re-read Nov 29 and is unchanged.",
     "_source": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
-    "_date": "Nov 13 (read Nov 14)"
+    "_date": "Nov 13 (page updated Nov 21; Windfury line re-read Nov 29)"
    },
    {
-    "text": "Official Nov 10 hotfix (live): Stormstrike 100% weapon damage on 8 s, Mental Dexterity 33/66/100% of Intellect, Maelstrom Weapon 20% a stack at every rank with 6-10 procs a minute, imbues and Windfury Totem now stack. Official Nov 16 hotfix: Windfury Totem extra attacks now respect armor and have an internal cooldown; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes now grants its crit without a weapon equipped. Collect Strength and Attack Power gear; Intellect is worth less as Attack Power now.",
+    "text": "Official Nov 10 hotfix (live): Stormstrike 100% weapon damage on 8 s, Mental Dexterity 33/66/100% of Intellect, Maelstrom Weapon 20% a stack at every rank with 6-10 procs a minute, imbues and Windfury Totem now stack. Official Nov 16 hotfix: Windfury Totem extra attacks now respect armor and have an internal cooldown; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes now grants its crit without a weapon equipped. Official Nov 17 hotfix: Flurry no longer loses stacks when Windfury Totem attacks land. The Nov 25 official post had no further Windfury change (only a Maelstrom + Clearcasting Chain Lightning fix, not relevant at 33). Collect Strength and Attack Power gear; Intellect is worth less as Attack Power now.",
     "_source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6",
-    "_date": "Nov 10 (read Nov 11)"
+    "_date": "Nov 10 (re-read Nov 29, including Nov 16/17/25 posts on the same topic)"
    },
    {
     "text": "Dungeon and raid alternative: Wowhead's 8/33/10 build; its point order isn't published, so it isn't in the planner.",
@@ -24502,7 +24518,7 @@
     "_date": "Nov4; read Nov7 2026"
    },
    {
-    "text": "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename; verify live spell before binding. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
+    "text": "Guide corrections: Mental Dexterity converts Intellect to AP, Mental Quickness to spell damage; 1.5AP/Int versus2AP/Str is75%, not guide66%. Nicktew text implies improved wolf20 but its order says26–27. Totemic Projection name/cursor macro conflicts with recorded Totemic Call rename (Official Nov 2). Jason's spellbook (29 Nov 2026) shows Totemic Recall; the existing Recall macro is the one on the board, and no second Call/Recall macro was added. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
     "_source": "https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
     "_date": "Nov4; read Nov7 2026"
    },
@@ -24545,7 +24561,7 @@
   "naga_when_to_swap": {
    "lead": "When to swap",
    "tone": "info",
-   "text": "When three or more Shift binds feel like they should be one press (Enhancement around 32–40, Corvin at 40 with Howl of Terror, Fel Domination and Death Coil at 42). Swap once, at a rest stop, not mid-dungeon. The 12-plate is a 4-row grid, not two columns, so every thumb position is new: expect a couple of sessions of fumbling, which is why the old 1–6 slots stay as close to the top as possible."
+   "text": "Zanjiro is 33 (Jason, 29 Nov 2026): use the Enhancement 12-plate now. Swap once, at a rest stop, not mid-dungeon. Corvin later, at 40 with Howl of Terror, Fel Domination and Death Coil at 42. The 12-plate is a 4-row grid, not two columns, so every thumb position is new: expect a couple of sessions of fumbling, which is why the old 1–6 slots stay as close to the top as possible."
   },
   "naga_setup6": [
    {
@@ -24771,17 +24787,17 @@
   }
  },
  "_meta": {
-  "version": 62,
-  "generated_at": "2026-11-23T12:25-05:00",
-  "source": "WoW Forever bot, Nov 23 2026: expanded dungeon notes in dungeons.DUN_MORE (hidden until clicked) for Kestrik, warlocks and Zanjiro; one-line notes unchanged; Classic rows tagged unverified",
+  "version": 63,
+  "generated_at": "2026-11-29T17:11-05:00",
+  "source": "WoW Forever bot, Nov 29 2026: Zanjiro level 33 Enhancement keybinds and Windfury (Icy Veins leveling updated Nov 21, official Nov 10-17 hotfixes, Jason spellbook Totemic Recall)",
   "notes_commit": "228e37e",
-  "notes": "Nov 23: DUN_MORE filled for every DKEYS key (K, C, V). Grouped rows 10 and 11 use the list form with PRESETS sub-dungeon names. Drazhul shares Corvin's C notes (no D entries). One-liners, PRESETS click, site/ and RULE ONE keys unchanged."
+  "notes": "Nov 29: Zanjiro 33 keybinds — Windfury Weapon default, Windfury Totem in presets, 12-plate, Purge mouseover; spellbook name Totemic Recall (no second Call macro)."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
-  "macros": "Corvin: Mobalytics macros added or matched Nov 10 (Searing Pain + pet from 26, Succubus summon key, Fel Domination resummon, Imp sacrifice at 41, Torment + attack). Zanjiro: level-aware manual macros reviewed against Nicktew; Rank1 kick separate from damage. Native triggers are banks, not keyboard modifiers. Troll Berserking macro added Nov 10. Kestrik: form, heal and travel macros from your Druid - Feral note (Nov 16), not run in game yet.",
-  "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update) drives auto layout, Nicktew alternative documented. No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
-  "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13: Windfury Weapon always from 30, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
+  "macros": "Corvin: Mobalytics macros added or matched Nov 10 (Searing Pain + pet from 26, Succubus summon key, Fel Domination resummon, Imp sacrifice at 41, Torment + attack). Zanjiro: level-aware manual macros reviewed against Nicktew; Rank1 kick separate from damage. Nov 29: F1 defaults to Windfury Weapon, Purge mouseover, optional Windfury Totem click; spellbook name Totemic Recall (no second Call macro). Native triggers are banks, not keyboard modifiers. Troll Berserking macro added Nov 10. Kestrik: form, heal and travel macros from your Druid - Feral note (Nov 16), not run in game yet.",
+  "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update, re-read Nov 29) drives auto layout, Nicktew alternative documented. At 33 (Jason, 29 Nov) use the 12-plate; Windfury Totem stays in presets, not on a Naga button. No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
+  "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13, page updated Nov 21, re-read Nov 29: Windfury Weapon always from 30, Windfury Totem in the Air presets from 32, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; at 33 (Jason, 29 Nov) use the 12-plate; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
   "path": "Mobalytics (Crix, plan since Nov 10, respec at 26 unchanged; Nov 15 talent change moves 2 points into Soul Harvest at 46-47): your 4 Suppression points stay, Affliction-style talents to 25, then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). Unofficial, single source. Previous Icy Veins plan kept as a reference build.",
   "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first."
  },
