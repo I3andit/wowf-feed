@@ -3977,6 +3977,12 @@
        "lvl": 12
       },
       {
+       "icon": "spell_nature_lightningoverload",
+       "name": "Chain Lightning",
+       "tip": "Packs; 2.5 s cast in Forever (Official Nov 2 notes). Learned at 32. Do not assume Maelstrom Weapon affects Chain Lightning.",
+       "lvl": 32
+      },
+      {
        "icon": "ability_parry",
        "name": "Auto-attack",
        "tip": "Let swings finish a mob instead of overspending mana."
@@ -4140,6 +4146,12 @@
        "name": "Fire Nova",
        "tip": "On packs.",
        "lvl": 12
+      },
+      {
+       "icon": "spell_nature_lightningoverload",
+       "name": "Chain Lightning",
+       "tip": "Packs; 2.5 s cast in Forever (Official Nov 2 notes). Learned at 32. Do not assume Maelstrom Weapon affects Chain Lightning.",
+       "lvl": 32
       },
       {
        "icon": "spell_nature_strengthofearthtotem02",
@@ -6267,7 +6279,7 @@
         "Stormstrike",
         "Rage of the Farseer"
        ],
-       "note": "Ctrl: Rage of the Farseer from 51 on the Nicktew build and 41 on your notes build (same press); Icy Veins dropped Rage on Nov 13."
+       "note": "Ctrl: Rage of the Farseer on the Nicktew (51) and notes (41; 37 with Legacy) builds; Icy Veins dropped Rage on Nov 13. The talent itself is Enhancement tier 7: 30 points in Enhancement plus Mental Quickness 2/2, so the earliest character level is 40 without Legacy (MetaBot client 1.60.1.71037; wowfwiki check of live files 1.60.1.71139, 26 Nov 2026). 52 on some board labels is Nicktew's pickup, not the learn level."
       },
       {
        "key": "es",
@@ -6314,6 +6326,17 @@
        "covers": [
         "Fire Nova"
        ]
+      },
+      {
+       "key": "cl",
+       "spell": "Chain Lightning",
+       "icon": "spell_nature_lightningoverload",
+       "kind": "rot",
+       "lvl": 32,
+       "covers": [
+        "Chain Lightning"
+       ],
+       "note": "Packs; trained at 32. At level 34 this is Naga 6 on the plate the page actually draws (auto.pool in rotation order, 12 slots from 32). The Lightning Bolt key still has Ctrl = Chain Lightning."
       },
       {
        "key": "cote",
@@ -6374,7 +6397,8 @@
        "spell": "Call of the Spirits",
        "icon": "spell_nature_tremortotem",
        "kind": "util",
-       "lvl": 40
+       "lvl": 40,
+       "note": "Third totem preset, trained at 40 (client data). Official deep dive had this at 30; dated conflict, board stays at 40."
       },
       {
        "key": "ground",
@@ -6389,7 +6413,7 @@
        "icon": "spell_shaman_dropall_02",
        "kind": "util",
        "lvl": 30,
-       "note": "Dungeon set"
+       "note": "Dungeon set. Trained at 30 (The Forever Era client 1.60.1.71091, updated 25 Nov 2026; MetaBot 1.60.1.71037; trainer lists). Call of the Spirits is the third preset at 40. The official class deep dive (and the vault note) printed those two reversed; kept as a dated conflict."
       },
       {
        "key": "recall",
@@ -8281,8 +8305,8 @@
     "who": "Zanjiro",
     "title": "Enhancement · 12-button layout (32+)",
     "src": "Shaman - Enhancement.md › 12-button layout (32+)",
-    "intro": "At 33 (Jason, 29 Nov 2026) this is the plate to use, swapped at a rest stop. Rotation spells sit in rotation order from the level-aware Enhancement rotation; Call of the Elements available 20 if trained; Windfury Weapon 30; Chain Lightning 32; individual totems remain useful.",
-    "extra": "Windfury Totem stays inside your totem presets, not on a button. Put it in the Air slot of Call of the Elements (open world, button 8) and Call of the Ancestors (dungeon set, Shift+6). Earth: Strength of Earth. Fire: Searing, or Magma if mana allows — not Flametongue Totem (ConquestCapped 21 Nov and Systematic 18 Nov: Windfury Totem and Flametongue Totem still exclude each other; Unofficial). Against casters, press Grounding (button 9) and re-drop Windfury Totem from the Totem Bar or the click macro. Grace of Air is learned at 42, so it is not a swap yet. Official Nov 10: the totem works with your own Windfury Weapon (both can proc). Official Nov 13: Stormstrike's main-hand strike rolls it. Official Nov 16: extra attacks now respect armor and have an internal cooldown. Official Nov 17: Flurry no longer loses stacks when the totem's attacks land.",
+    "intro": "Reference layout from the class note only — the page and the addon do not draw these button numbers. The Naga plate Jason sees is built from naga.NAGA.enh.auto.pool in rotation order (12 slots once the character is 32+). Chain Lightning (32) is in that pool.",
+    "extra": "Windfury Totem stays inside your totem presets, not on a Naga button. Put it in the Air slot of Call of the Elements (open world) and Call of the Ancestors (dungeon set, trained at 30). Earth: Strength of Earth. Fire: Searing, or Magma if mana allows — not Flametongue Totem (ConquestCapped 21 Nov and Systematic 18 Nov: Windfury Totem and Flametongue Totem still exclude each other; Unofficial). Against casters, drop Grounding Totem (in the auto.pool, drawn once it is learned) and re-drop Windfury Totem from the Totem Bar or the click macro. Grace of Air is learned at 42, so it is not a swap yet. Official Nov 10: the totem works with your own Windfury Weapon (both can proc). Official Nov 13: Stormstrike's main-hand strike rolls it. Official Nov 16: extra attacks now respect armor and have an internal cooldown. Official Nov 17: Flurry no longer loses stacks when the totem's attacks land.",
     "buttons": [
      {
       "n": 1,
@@ -8389,7 +8413,7 @@
       "n": 6,
       "spell": "Call of the Ancestors (30)",
       "icon": "spell_shaman_dropall_02",
-      "note": "Only ever on the 12-plate; the dungeon set"
+      "note": "Dungeon set; trained at 30 (client data). This Shift+6 number is only on the undrawn NAGA12 map; the page places Call of the Ancestors from the auto.pool."
      }
     ]
    },
@@ -9231,7 +9255,7 @@
      "rotf"
     ],
     "code": "#showtooltip Stormstrike\n/startattack [@target,harm,nodead]\n/cast [mod:ctrl,@target,harm,nodead] Rage of the Farseer\n/cast [@target,harm,nodead] Stormstrike",
-    "does": "From 52: Ctrl pops Rage of the Farseer and Stormstrikes on the same press. Replaces the separate Rage macro.",
+    "does": "On the Nicktew path this replaces the plain Stormstrike macro at 52: Ctrl pops Rage of the Farseer and Stormstrikes on the same press. The talent is not learned at 52: it opens at 30 Enhancement points, earliest character level 40 (41 on the notes build, 37 with Legacy). Icy Veins' build has not taken it since Nov 13.",
     "src": "Rankedboost WoW Forever macros, updated Nov 4, read Nov 7 2026; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)",
     "url": "https://rankedboost.com/world-of-warcraft/forever/macros/",
     "flag": "Rankedboost says Rage is off the global cooldown; unconfirmed in Forever. Icy Veins' build has no Rage of the Farseer since Nov 13: this macro is for the Nicktew and notes builds. Troll: wowfdb also casts Berserking in this burst; kept on its own key until its global-cooldown behaviour is checked in Forever."
@@ -9357,8 +9381,8 @@
     "where": "Available learned skill; Naga/controller assign separately",
     "code": "#showtooltip Totemic Recall\n/cast Totemic Recall",
     "lvl": 20,
-    "does": "Recalls your totems. Jason's spellbook (29 Nov 2026, level 33) uses the name Totemic Recall. Official Nov 2 notes and ForeverDB described a relocate spell as Totemic Call; that name is kept as a dated conflict and was not added as a second macro.",
-    "src": "Existing board macro (Nicktew Recommended, updated Nov 4, read Nov 7 2026). Spellbook name confirmed by Jason, 29 Nov 2026. Official Nov 2 notes: Totemic Projection becomes Totemic Call.",
+    "does": "Picks up your totems (level 20). Separate from Totemic Call (level 22), which relocates them to you. Jason's Training screenshot, 29 Nov 2026 (level 34), shows both known. No Totemic Call macro has been added.",
+    "src": "Existing Totemic Recall macro. Both names confirmed on Jason's spellbook/Training pane, 29 Nov 2026. Official Nov 2 notes: Totemic Projection becomes Totemic Call (relocate, 30 s cooldown). Fan trainer list used the beta name Totemic Projection at 22 (dated source note).",
     "url": "https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
     "bind": [
      "recall"
@@ -22262,7 +22286,7 @@
     "16": "Lightning Shield R2|Rockbiter Weapon R3|Cure Poison",
     "18": "Flame Shock R2|Stoneclaw Totem R2|Flametongue Weapon R2|Healing Wave R4|Tremor Totem",
     "20": "Call of the Elements|Frost Shock R1|Lightning Bolt R4|Searing Totem R2|Totemic Recall|Frostbrand Weapon R1|Ghost Wolf|Healing Stream Totem R1|Lesser Healing Wave R1",
-    "22": "Fire Nova R2 (new)|Totemic Projection|Water Breathing|Cure Disease|Poison Cleansing Totem",
+    "22": "Fire Nova R2 (new)|Totemic Call|Water Breathing|Cure Disease|Poison Cleansing Totem",
     "24": "Earth Shock R4|Frost Resistance Totem R1|Lightning Shield R3|Rockbiter Weapon R4|Stoneskin Totem R3|Strength of Earth Totem R2|Ancestral Spirit R2|Healing Wave R5",
     "26": "Lightning Bolt R5|Magma Totem R1|Far Sight|Flametongue Weapon R3|Mana Spring Totem R1",
     "28": "Flame Shock R3|Stoneclaw Totem R3|Fire Resistance Totem R1|Flametongue Totem R1|Frostbrand Weapon R2|Water Walking|Lesser Healing Wave R2",
@@ -22372,7 +22396,7 @@
     "_was": "Warcraft Tavern druid leveling milestones (new spells only, rank upgrades not listed)"
    }
   },
-  "TRAIN_NOTE": "Fan-run site, read Oct 30. Talent spells are left out of its list. Verify at the trainer or with What's Training? Shaman review Nov7: beta trainer list still contains obsolete Lava Burst/Totemic Projection entries; verify live spellbook before purchase/binding. Nicktew level20: Ghost Wolf/Frost Shock/Lesser Healing Wave/Recall/Elements; Water quest for Healing Stream. No assumption of trained skills. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew Jason, 29 Nov 2026 (level 33 spellbook): the spell is named Totemic Recall. Official Nov 2 notes and ForeverDB used Totemic Call for the relocate spell; both names kept as a dated conflict, and no second macro was added. The trainer row at 22 still shows the fan-list name Totemic Projection; it was not renamed in this pass."
+  "TRAIN_NOTE": "Fan-run site, read Oct 30. Talent spells are left out of its list. Verify at the trainer or with What's Training? Shaman review Nov7: beta trainer list still contains obsolete Lava Burst/Totemic Projection entries; verify live spellbook before purchase/binding. Nicktew level20: Ghost Wolf/Frost Shock/Lesser Healing Wave/Recall/Elements; Water quest for Healing Stream. No assumption of trained skills. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew Jason's in-game Training screenshot, 29 Nov 2026 (Shaman level 34), shows both Totemic Recall and Totemic Call known. Totemic Call (level 22): Nature, 196 mana, instant, 30 sec cooldown, 30 yd, \"Relocates your active totems to your location\", trainer cost 29s70c. That is the Official Nov 2 rename of Totemic Projection (fan trainer list / beta name, kept as a dated source note). Totemic Recall (level 20) is a separate spell that picks the totems up. This pass corrects trainer row 22 to Totemic Call. No Totemic Call macro was added (not approved)."
  },
  "addons": {
   "INSTALLED": [
@@ -24339,8 +24363,8 @@
   ],
   "feed_notes_out_of_date": [
    {
-    "text": "Totemic Call (Official Nov 2 notes, ForeverDB 20 Nov: relocate totems to you, 30 s cooldown) was not the name in Jason's Zanjiro spellbook on 29 Nov 2026, which showed Totemic Recall. The board uses the existing Totemic Recall macro and does not add a second bind. Vault notes that still say Totemic Projection, and official text that says Totemic Call, are kept as dated conflicts.",
-    "_source": "Jason, 29 Nov 2026 spellbook; Official Nov 2 notes; ForeverDB 20 Nov 2026",
+    "text": "Trainer row 22: the wowforever.one fan list (read 7 Nov 2026) printed Totemic Projection at 22 (the beta name). Official Nov 2 notes renamed it Totemic Call. Jason's Training screenshot, 29 Nov 2026 (level 34), shows Totemic Call (relocate totems to you, 196 mana, instant, 30 s, 30 yd) and Totemic Recall (pick up) as two known spells. Row 22 was corrected to Totemic Call on 29 Nov 2026. Vault notes that still say Totemic Projection are out of date on the live name. Shaman - Enhancement.md still puts Call of the Ancestors at 40; live client data (The Forever Era, build 1.60.1.71091, updated 25 Nov 2026; MetaBot client 1.60.1.71037) teaches it at 30, and Call of the Spirits at 40. The official class deep dive (summarized e.g. by Forever Guide) had those two reversed; kept as a dated conflict. The board stays at 30 / 40.",
+    "_source": "Jason Training screenshot 29 Nov 2026; Official Nov 2 notes; The Forever Era 25 Nov 2026; MetaBot; Blizzard shaman deep dive via Forever Guide",
     "_date": "2026-11-29"
    },
    {
@@ -24463,6 +24487,11 @@
   ],
   "talents_enh_bullets": [
    {
+    "text": "Rage of the Farseer is an Enhancement tier-7 talent (30 points in Enhancement plus Mental Quickness 2/2). Earliest character level 40 without Legacy (MetaBot client 1.60.1.71037; wowfwiki compared live files 1.60.1.71139 on 26 Nov 2026). Icy Veins leveling (primary, updated Nov 13, page Nov 21) does not take it. The notes 0/51 path takes it at 41 (37 with Legacy). Nicktew Recommended (Nov 15) takes it at 51. Vault notes that say only 37/41, and older board labels that say 52, are pickup or Legacy numbers, not the talent's unlock level.",
+    "_source": "https://metabot.gg/en/wow-forever/talents/shaman-rage-of-the-farseer ; https://wowfwiki.com/wiki/Rage_of_the_Farseer ; https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
+    "_date": "2026-11-29"
+   },
+   {
     "text": "Icy Veins updated the leveling guide Nov 13 for the post-launch hotfixes: one point in Maelstrom Weapon (43), no Rage of the Farseer, Water Shield 46, Totemic Focus 44-45, Elemental Focus 57, Flurry 5/5 last (58-60); ends 11/29/11. Rotation: Windfury Weapon always from 30, Water Shield between pulls, Lesser Healing Wave when in danger. Unofficial, single source. Page last updated Nov 21 (dungeons and gear); Windfury Weapon always from 30 was re-read Nov 29 and is unchanged.",
     "_source": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
     "_date": "Nov 13 (page updated Nov 21; Windfury line re-read Nov 29)"
@@ -24561,7 +24590,7 @@
   "naga_when_to_swap": {
    "lead": "When to swap",
    "tone": "info",
-   "text": "Zanjiro is 33 (Jason, 29 Nov 2026): use the Enhancement 12-plate now. Swap once, at a rest stop, not mid-dungeon. Corvin later, at 40 with Howl of Terror, Fel Domination and Death Coil at 42. The 12-plate is a 4-row grid, not two columns, so every thumb position is new: expect a couple of sessions of fumbling, which is why the old 1–6 slots stay as close to the top as possible."
+   "text": "The Naga plate on the page is drawn from each spec's auto.pool in rotation order, not from the NAGA12.buttons map. At 32+ it fills 12 buttons from that pool (Zanjiro's Chain Lightning, trained at 32, is Naga 6 at level 34). Corvin later, at 40 with Howl of Terror, Fel Domination and Death Coil at 42. If you add keys in game, do it at a rest stop, not mid-dungeon."
   },
   "naga_setup6": [
    {
@@ -24787,17 +24816,17 @@
   }
  },
  "_meta": {
-  "version": 63,
-  "generated_at": "2026-11-29T17:11-05:00",
-  "source": "WoW Forever bot, Nov 29 2026: Zanjiro level 33 Enhancement keybinds and Windfury (Icy Veins leveling updated Nov 21, official Nov 10-17 hotfixes, Jason spellbook Totemic Recall)",
+  "version": 64,
+  "generated_at": "2026-11-29T17:25-05:00",
+  "source": "WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "228e37e",
-  "notes": "Nov 29: Zanjiro 33 keybinds — Windfury Weapon default, Windfury Totem in presets, 12-plate, Purge mouseover; spellbook name Totemic Recall (no second Call macro)."
+  "notes": "Nov 29 WF-8: Zanjiro pool adds Chain Lightning at 32 (Naga 6 on the drawn 12-slot plate at 34); trainer 22 is Totemic Call; Totemic Recall stays a separate spell and macro."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
-  "macros": "Corvin: Mobalytics macros added or matched Nov 10 (Searing Pain + pet from 26, Succubus summon key, Fel Domination resummon, Imp sacrifice at 41, Torment + attack). Zanjiro: level-aware manual macros reviewed against Nicktew; Rank1 kick separate from damage. Nov 29: F1 defaults to Windfury Weapon, Purge mouseover, optional Windfury Totem click; spellbook name Totemic Recall (no second Call macro). Native triggers are banks, not keyboard modifiers. Troll Berserking macro added Nov 10. Kestrik: form, heal and travel macros from your Druid - Feral note (Nov 16), not run in game yet.",
-  "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update, re-read Nov 29) drives auto layout, Nicktew alternative documented. At 33 (Jason, 29 Nov) use the 12-plate; Windfury Totem stays in presets, not on a Naga button. No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
-  "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13, page updated Nov 21, re-read Nov 29: Windfury Weapon always from 30, Windfury Totem in the Air presets from 32, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; at 33 (Jason, 29 Nov) use the 12-plate; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
+  "macros": "Corvin: Mobalytics macros added or matched Nov 10 (Searing Pain + pet from 26, Succubus summon key, Fel Domination resummon, Imp sacrifice at 41, Torment + attack). Zanjiro: level-aware manual macros reviewed against Nicktew; Rank1 kick separate from damage. Nov 29: F1 defaults to Windfury Weapon, Purge mouseover, optional Windfury Totem click; Totemic Recall and Totemic Call are both in the level-34 spellbook (29 Nov 2026 screenshot); Recall keeps its macro, no Call macro added. Native triggers are banks, not keyboard modifiers. Troll Berserking macro added Nov 10. Kestrik: form, heal and travel macros from your Druid - Feral note (Nov 16), not run in game yet.",
+  "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update, re-read Nov 29) drives auto layout, Nicktew alternative documented. The drawn plate is the auto.pool in rotation order (not the NAGA12.buttons map); Chain Lightning (32) is in that pool. Windfury Totem stays in presets, not on a Naga button. Jason's Training pane, 29 Nov 2026, shows him at 34 (card level is game-sync). No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
+  "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13, page updated Nov 21, re-read Nov 29: Windfury Weapon always from 30, Windfury Totem in the Air presets from 32, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; Chain Lightning is in the drawn auto.pool from 32; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
   "path": "Mobalytics (Crix, plan since Nov 10, respec at 26 unchanged; Nov 15 talent change moves 2 points into Soul Harvest at 46-47): your 4 Suppression points stay, Affliction-style talents to 25, then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). Unofficial, single source. Previous Icy Veins plan kept as a reference build.",
   "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first."
  },
