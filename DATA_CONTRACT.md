@@ -143,6 +143,7 @@ Section captions were already data: `captions.path`, `captions.builds`, `caption
 6. **`professions.PROFS[].by_char`, when present, has the shape in "Per-character profession texts".** Checked: it is an object keyed only by `"C"`, `"V"`, `"K"`, `"D"`; each entry holds only `notes`, `notes_extra`, `why`, `checked`, `pins`; the two note lists are non-empty lists of non-empty strings; `why` and `checked` are non-empty strings; every pin has a number `at` from 0 to 300, a `label` and a `tip`.
 7. **Drazhul's optional keys, when present, have the shape in "Fourth character: Drazhul".** Checked: `characters.CHARS[3]` and `characters.CHAR_PROFS.D` come together (one without the other is rejected); `CHARS[3]` has a `name` and a `line`, and `color`, `classIcon`, `role`, `profs`, `racials` are well formed when present; `CHAR_PROFS.D` lists only `PROFS` keys; a `for` on a `BUILD_DEFS` entry is `"C"` or `"D"` and sits on a warlock build; a `for: "D"` build is not `primary`, its `then` names a build key and its order exists; a `for` on a `MACROS` entry is `"C"` or `"D"` and sits on a macro with spec `aff`, `demo` or `both`; `talents.PATH_NODES_D` is a non-empty list of `{lv, at, spec, icon, title, body}`.
 8. **`dungeons.DUN_MORE`, when present, has the shape in "Longer dungeon notes".** Checked: it is an object whose keys are all in `DKEYS`; each value is a non-empty object keyed only by `"C"`, `"V"`, `"K"`, `"D"`; each of those is a non-empty text, or a non-empty list of `{name, text}` with non-empty strings, no dungeon named twice, and no other keys except ones that start with an underscore (`_source`, `_date`).
+9. **`gold`, when present, has the containers in "Gold farms".** Checked, loosely on purpose: `gold` is an object; `sell_rules`, `farms`, `avoid` and `conflicts` are lists of objects; every farm has a `name`; a farm's `coords`, `items` and `fits` are lists of objects; `fits[].who` is `"C"`, `"V"`, `"K"` or `"D"`; `later_60` is an object whose `farms` is a list of objects. Fields the page does not know are never an error.
 
 ## Writing rules (the checker can't see these, so they're on you)
 
@@ -343,3 +344,28 @@ The one-line dungeon notes stay exactly where and as they are: `DUNGEONS` keeps 
 - **What the page does.** In "Gear and dungeons" the note cell keeps its one-liner and gets a small button under it ("More", or "3 dungeons" for a list); a click opens a card under the table and "Hide" closes it. In "Dungeon gear" the same text sits behind "More notes" under the dungeon's one-line note. A row and character with no entry looks exactly as before.
 - **Keep the one-liner.** The button sits under the one-line note, it does not replace it. A row with only a `DUN_MORE` entry and an empty one-liner shows just the button. For Kestrik a row needs at least one `DUN_NOTES_K` entry somewhere in the feed for his column to exist at all.
 - **Size.** The feed limit is 2 MB in total. These notes are text, so there is room, but keep each one to what he reads at the instance door.
+
+## Gold farms (page side added 2026-11-30)
+
+`gold` is an optional top-level section. The page draws it as its own section after Professions, with a "Gold" link in the sticky bar, when `gold.farms` holds at least one farm with a `name`. Without it the page shows nothing for gold. The page reads it loosely: a missing part is skipped, a field it does not know is ignored, and nothing in it is ticked or saved, so there are no tick ids here and none may be invented.
+
+What the page reads:
+
+| Key | How it shows |
+|---|---|
+| `title`, `lead` | Section heading and caption. `captions.gold` replaces the caption when present. |
+| `last_checked` | "Last checked <date>" at the top of the board. |
+| `sell_rules[]` `{rule, detail, _source, _date, _tag}` | `rule` visible with its tag, source and date; `detail` behind "Detail". |
+| `farms[]` | One card each, numbered in the order given. Visible: `name`, `zone`, `_tag`, `levels`, who it fits, `gph` with `gph_source` and `gph_date`, the items, `loot`, `place`, the coordinates, the farm's `_source` and `_date`. Behind a click: `gph_note` ("About this figure"), `horde` ("Getting there on Horde"), `nearby`, `note`. `key` is only used to tell cards apart. |
+| `farms[].items[]` `{name, sell, why, _source, _date, _tag}` | `name` and `sell` visible with the tag, source and date; `why` behind "Why". |
+| `farms[].coords[]` `{text, _source, _date, _tag, _note}` | Every entry is shown with its source and date. With more than one, a line says the sources differ; the page never picks one. |
+| `farms[].fits[]` `{who, name, note}` | `who` is `C`, `V`, `K` or `D`. One chip per character (the page's own name for him, not `name`). In that character's own view his chip is lit and his `note` is visible; all notes sit behind "Who it fits, and why". |
+| `avoid[]` `{name, when, why, _source, _tag}` | `name`, "since `when`", tag and source visible; `why` behind "Why". |
+| `later_60` `{lead, farms[], note, _source, _date, _tag}` | One fold, closed by default. Each farm: `name`, `zone`, `levels`, `gph`, `who`, `horde`. |
+| `conflicts[]` `{what, detail, _source, _date, _tag}` | One fold, "Sources disagree (n)", closed by default. |
+| `_source`, `_date` on `gold` | "Section sources" at the bottom. |
+
+- **Not shown.** `watch` is your own upkeep rule and is left off the page on purpose. Put anything Jason should read in `lead` or in a farm.
+- **Sources.** `_source` is one string: several sources separated by " ; ". Each URL shows as a link named after its site, and words that are not a URL stay as words. `_date` shows as written.
+- **Tags.** `_tag` shows as written. A tag that starts with "Official" is green, every other tag is grey, so start a tag with the stronger claim only when it covers the whole entry.
+- **Text.** Plain text, no HTML or Markdown. An em dash is shown as a colon or a comma, as in the dungeon notes; write without them.

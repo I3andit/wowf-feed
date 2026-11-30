@@ -3147,6 +3147,188 @@ function Fold({ title, sub, icon, open, setOpen, children }: { title: string; su
   );
 }
 
+// ===== Gold (Nov 30, Bot request): Horde gold farms from the feed's optional top-level `gold` key. =====
+// Read defensively: a missing or misshapen part is skipped and unknown fields are ignored, so a new field in the
+// feed can never break the page. Nothing here is ticked or saved: the section only shows the research, with the
+// source, its date and the Official / Unofficial tag on every claim. Long text sits behind a click.
+// `gold.watch` is the Bot's own upkeep rule (what it re-reads each Monday) and is left out on purpose.
+const GOLD_RAW: any = WF_DATA.gold;
+const gs = (x: unknown): string => (typeof x === "string" ? noDash(x).trim() : typeof x === "number" ? String(x) : "");
+const gl = (x: unknown): any[] => (Array.isArray(x) ? x.filter((o: unknown) => !!o && typeof o === "object" && !Array.isArray(o)) : []);
+const HAS_GOLD: boolean = !!GOLD_RAW && typeof GOLD_RAW === "object" && !Array.isArray(GOLD_RAW) && gl(GOLD_RAW.farms).some((f: any) => !!gs(f.name));
+const GOLD_TITLE: string = HAS_GOLD ? gs(GOLD_RAW.title) || "Gold farms" : "Gold farms";
+
+function GoldTag({ tag }: { tag?: unknown }) {
+  const t = gs(tag);
+  if (!t) return null;
+  const official = /^official/i.test(t);
+  return <span style={{ fontSize: 10, padding: "0 6px", border: `1px solid ${official ? FEL : "#888"}`, borderRadius: 4, color: official ? FEL : "#ccc", lineHeight: 1.6 }}>{t}</span>;
+}
+// "url ; url ; plain words" as links to each site (plain words stay words), with the date the source was read.
+function GoldSrc({ src, date, lead }: { src?: unknown; date?: unknown; lead?: string }) {
+  const parts = (typeof src === "string" ? src : "").split(/\s+;\s+/).map((p: string) => p.trim()).filter((p: string) => !!p);
+  const d = gs(date);
+  if (!parts.length && !d) return null;
+  return (
+    <span style={{ fontSize: 10, color: MUTED }}>{lead ?? "Source"}: {parts.map((p: string, k: number) => {
+      const u = p.match(/https?:\/\/\S+/);
+      return <span key={k}>{k ? " · " : ""}{u ? <a href={u[0]} target="_blank" rel="noopener noreferrer" style={{ color: GOLD }}>{hostOf(u[0])}</a> : noDash(p)}</span>;
+    })}{d ? `${parts.length ? ", " : ""}${d}` : ""}</span>
+  );
+}
+function GoldMeta({ o, dateKey }: { o: any; dateKey?: string }) {
+  if (!gs(o._tag) && !gs(o._source) && !gs(o[dateKey ?? "_date"])) return null;
+  return <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}><GoldTag tag={o._tag} /><GoldSrc src={o._source} date={o[dateKey ?? "_date"]} /></div>;
+}
+const GOLD_LABEL = { fontSize: 10, color: GOLD, letterSpacing: ".1em", textTransform: "uppercase" as const };
+const GOLD_TEXT = { fontSize: 12, color: INK, lineHeight: 1.45 };
+
+function GoldFarm({ f, n, view }: { f: any; n: number; view: View }) {
+  const items = gl(f.items).filter((x: any) => !!gs(x.name));
+  const coords = gl(f.coords).filter((x: any) => !!gs(x.text));
+  const fits = gl(f.fits).filter((x: any) => (x.who === "C" || x.who === "V" || (x.who === "K" && HAS_K) || (x.who === "D" && HAS_D)));
+  const mine = view === "both" ? undefined : fits.find((x: any) => x.who === view);
+  const more: [string, string][] = ([["Getting there on Horde", gs(f.horde)], ["Nearby", gs(f.nearby)], ["Note", gs(f.note)]] as [string, string][]).filter((x: [string, string]) => !!x[1]);
+  return (
+    <div style={{ padding: 12, borderRadius: 10, border: "1px solid #4a3d22", borderLeft: `4px solid ${GOLD}`, background: "linear-gradient(180deg,#17130e,#0b0a08)", display: "grid", gap: 8 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "baseline" }}>
+        <span style={{ fontFamily: SERIF, color: GOLD, fontSize: 15 }}>{n}.</span>
+        <span style={{ fontFamily: SERIF, color: GOLD_HI, fontSize: 17, textShadow: "0 1px 0 #000" }}>{gs(f.name)}</span>
+        {gs(f.zone) ? <span style={{ fontSize: 12, color: INK }}>{gs(f.zone)}</span> : null}
+        <span style={{ marginLeft: "auto" }}><GoldTag tag={f._tag} /></span>
+      </div>
+      {gs(f.levels) ? <div style={GOLD_TEXT}><span style={GOLD_LABEL}>Levels · </span>{gs(f.levels)}</div> : null}
+      {fits.length ? (
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
+          <span style={GOLD_LABEL}>Fits</span>
+          {fits.map((x: any) => (
+            <span key={x.who} style={{ display: "inline-flex", alignItems: "center", gap: 4, padding: "1px 8px 1px 2px", borderRadius: 999, border: `1px solid ${whoColor(x.who)}${mine && mine.who === x.who ? "" : "88"}`, background: mine && mine.who === x.who ? `${whoColor(x.who)}33` : "#14110d", color: mine && mine.who === x.who ? "#fff" : INK, fontSize: 12 }}>
+              <Icon icon={whoIcon(x.who)} size={18} ring={whoColor(x.who)} />{whoName(x.who)}
+            </span>
+          ))}
+        </div>
+      ) : null}
+      {mine && gs(mine.note) ? <div style={{ ...GOLD_TEXT, padding: "4px 8px", borderLeft: `2px solid ${whoColor(mine.who)}`, background: "rgba(0,0,0,.3)" }}><b style={{ color: whoColor(mine.who) }}>{whoName(mine.who)}:</b> {gs(mine.note)}</div> : null}
+      {gs(f.gph) ? (
+        <div style={{ display: "grid", gap: 2 }}>
+          <div style={GOLD_TEXT}><span style={GOLD_LABEL}>Gold per hour · </span>{gs(f.gph)}</div>
+          <GoldSrc src={f.gph_source} date={f.gph_date} lead="Figure from" />
+          {gs(f.gph_note) ? <details className="wf-acq"><summary>About this figure</summary><div className="wf-acq-body">{gs(f.gph_note)}</div></details> : null}
+        </div>
+      ) : null}
+      {items.length ? (
+        <div style={{ display: "grid", gap: 4 }}>
+          <span style={GOLD_LABEL}>What to sell and where</span>
+          {items.map((it: any, k: number) => (
+            <div key={k} style={{ padding: "4px 8px", borderRadius: 6, border: "1px solid #3a3020", background: "rgba(0,0,0,.3)" }}>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "baseline" }}>
+                <span style={{ color: "#fff", fontSize: 13, fontWeight: 600 }}>{gs(it.name)}</span>
+                {gs(it.sell) ? <span style={{ fontSize: 12, color: GOLD_HI }}><span style={{ color: MUTED }}>Sell: </span>{gs(it.sell)}</span> : null}
+              </div>
+              <GoldMeta o={it} />
+              {gs(it.why) ? <details className="wf-acq"><summary>Why</summary><div className="wf-acq-body">{gs(it.why)}</div></details> : null}
+            </div>
+          ))}
+        </div>
+      ) : null}
+      {gs(f.loot) ? <div style={{ fontSize: 12, color: MUTED, lineHeight: 1.4 }}><span style={GOLD_LABEL}>Drops · </span>{gs(f.loot)}</div> : null}
+      {gs(f.place) || coords.length ? (
+        <div style={{ display: "grid", gap: 2 }}>
+          {gs(f.place) ? <div style={GOLD_TEXT}><span style={GOLD_LABEL}>Where · </span>{gs(f.place)}</div> : null}
+          {coords.length > 1 ? <div style={{ fontSize: 11, color: ORANGE }}>Sources give different coordinates. Both are shown:</div> : null}
+          {coords.map((c: any, k: number) => (
+            <div key={k} style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "baseline", fontSize: 12, color: INK }}>
+              <span style={{ fontFamily: "ui-monospace, Menlo, Consolas, monospace", color: "#fff" }}>{gs(c.text)}</span>
+              <GoldTag tag={c._tag} /><GoldSrc src={c._source} date={c._date} />
+              {gs(c._note) ? <span style={{ fontSize: 11, color: MUTED }}>{gs(c._note)}</span> : null}
+            </div>
+          ))}
+        </div>
+      ) : null}
+      {fits.some((x: any) => !!gs(x.note)) ? (
+        <details className="wf-acq"><summary>Who it fits, and why</summary>
+          <div className="wf-acq-body">{fits.filter((x: any) => !!gs(x.note)).map((x: any) => <div key={x.who}><b style={{ color: whoColor(x.who) }}>{whoName(x.who)}:</b> {gs(x.note)}</div>)}</div>
+        </details>
+      ) : null}
+      {more.map((x: [string, string]) => <details key={x[0]} className="wf-acq"><summary>{x[0]}</summary><div className="wf-acq-body">{x[1]}</div></details>)}
+      <GoldSrc src={f._source} date={f._date} lead="Sources" />
+    </div>
+  );
+}
+
+function GoldSection({ view }: { view: View }) {
+  const g = GOLD_RAW;
+  const rules = gl(g.sell_rules).filter((x: any) => !!gs(x.rule));
+  const farms = gl(g.farms).filter((x: any) => !!gs(x.name));
+  const later = g.later_60 && typeof g.later_60 === "object" && !Array.isArray(g.later_60) ? g.later_60 : null;
+  const laterFarms = later ? gl(later.farms).filter((x: any) => !!gs(x.name)) : [];
+  const avoid = gl(g.avoid).filter((x: any) => !!gs(x.name));
+  const conflicts = gl(g.conflicts).filter((x: any) => !!gs(x.what));
+  return (
+    <Frame accent={GOLD} title="Selling rules, farms and what to skip" right={gs(g.last_checked) ? <span style={{ fontSize: 12, color: MUTED }}>Last checked {gs(g.last_checked)}</span> : undefined}>
+      <div style={{ display: "grid", gap: 14 }}>
+        {rules.length ? (
+          <div style={{ display: "grid", gap: 4 }}>
+            <span style={GOLD_LABEL}>Selling rules</span>
+            {rules.map((r: any, k: number) => (
+              <div key={k} style={{ padding: "4px 8px", borderRadius: 6, border: "1px solid #3a3020", background: "rgba(0,0,0,.3)" }}>
+                <div style={{ ...GOLD_TEXT, color: "#fff" }}>◆ {gs(r.rule)}</div>
+                <GoldMeta o={r} />
+                {gs(r.detail) ? <details className="wf-acq"><summary>Detail</summary><div className="wf-acq-body">{gs(r.detail)}</div></details> : null}
+              </div>
+            ))}
+          </div>
+        ) : null}
+        <div style={{ display: "grid", gap: 8 }}>
+          <span style={GOLD_LABEL}>Farms for now, best first</span>
+          {farms.map((f: any, k: number) => <GoldFarm key={gs(f.key) || k} f={f} n={k + 1} view={view} />)}
+        </div>
+        {avoid.length ? (
+          <div style={{ display: "grid", gap: 4 }}>
+            <span style={{ ...GOLD_LABEL, color: ORANGE }}>Do not bother</span>
+            {avoid.map((a: any, k: number) => (
+              <div key={k} style={{ padding: "4px 8px", borderRadius: 6, border: "1px solid #5a3a20", background: "rgba(255,128,0,.05)" }}>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "baseline" }}>
+                  <span style={{ color: "#fff", fontSize: 13 }}>✕ {gs(a.name)}</span>
+                  {gs(a.when) ? <span style={{ fontSize: 11, color: MUTED }}>since {gs(a.when)}</span> : null}
+                </div>
+                <GoldMeta o={a} dateKey="when" />
+                {gs(a.why) ? <details className="wf-acq"><summary>Why</summary><div className="wf-acq-body">{gs(a.why)}</div></details> : null}
+              </div>
+            ))}
+          </div>
+        ) : null}
+        {later && (laterFarms.length || gs(later.note)) ? (
+          <details className="wf-acq"><summary>Later, toward level 60 ({laterFarms.length} farm{laterFarms.length === 1 ? "" : "s"})</summary>
+            <div className="wf-acq-body">
+              {gs(later.lead) ? <div>{gs(later.lead)}</div> : null}
+              {laterFarms.map((f: any, k: number) => (
+                <div key={k} style={{ padding: "4px 0", borderTop: k ? "1px solid #3a3020" : "none" }}>
+                  <div><span style={{ color: "#fff", fontWeight: 600 }}>{gs(f.name)}</span>{gs(f.zone) ? ` · ${gs(f.zone)}` : ""}{gs(f.levels) ? ` · levels ${gs(f.levels)}` : ""}</div>
+                  {gs(f.gph) ? <div><span style={{ color: MUTED }}>Gold per hour: </span>{gs(f.gph)}</div> : null}
+                  {gs(f.who) ? <div><span style={{ color: MUTED }}>Who: </span>{gs(f.who)}</div> : null}
+                  {gs(f.horde) ? <div><span style={{ color: MUTED }}>Horde: </span>{gs(f.horde)}</div> : null}
+                  <GoldMeta o={f} />
+                </div>
+              ))}
+              {gs(later.note) ? <div>{gs(later.note)}</div> : null}
+              <GoldMeta o={later} />
+            </div>
+          </details>
+        ) : null}
+        {conflicts.length ? (
+          <details className="wf-acq"><summary>Sources disagree ({conflicts.length})</summary>
+            <div className="wf-acq-body">
+              {conflicts.map((c: any, k: number) => <div key={k}><div style={{ color: "#fff" }}>{gs(c.what)}</div>{gs(c.detail) ? <div>{gs(c.detail)}</div> : null}<GoldMeta o={c} /></div>)}
+            </div>
+          </details>
+        ) : null}
+        <GoldSrc src={g._source} date={g._date} lead="Section sources" />
+      </div>
+    </Frame>
+  );
+}
+
 const FEED_SHOW = 5;
 
 function SavePanel({ storeOk, code, onImport, onReset }: { storeOk: boolean | null; code: string; onImport: (c: string) => string; onReset: () => void }) {
@@ -3369,7 +3551,7 @@ export default function App() {
       {/* Layout Nov 6 (Claude, for Jason): in-session sections first, reference after, launch night folded at the bottom. Keep this order and the sticky bar. */}
       <StickyNav lvC={lvC} lvV={lvV} lvK={lvK} lvD={lvD} view={view} setView={setView} groups={[
         { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Dungeon gear", id: "runs" }, { label: "Rotations", id: "rotations" }, { label: "Naga binds", id: "naga" }, { label: "Macros", id: "macros" }, { label: "Talents", id: "builds" }] },
-        { label: "Plan", items: [...(showC || view === "D" ? [{ label: "Leveling path", id: "path" }] : []), { label: "Gear and dungeons", id: "gear" }, { label: "Professions", id: "profs" }, ] },
+        { label: "Plan", items: [...(showC || view === "D" ? [{ label: "Leveling path", id: "path" }] : []), { label: "Gear and dungeons", id: "gear" }, { label: "Professions", id: "profs" }, ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] },
         { label: "Reference", items: [{ label: "Addons", id: "addons" }, ...(view === "both" ? [{ label: "Characters", id: "chars" }] : []), { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }, { label: "Launch night", id: "launch" }] },
       ]} />
       <Section heading={view === "both" ? "Next ding" : `Next ding · ${view === "C" ? "Corvin" : view === "K" ? K_NAME : view === "D" ? D_NAME : V_NAME}`} id="ding" caption="Set each character's level here (or on the character cards). Talents, rotations, Naga stage, macros and these cards all follow it.">
@@ -3504,6 +3686,12 @@ export default function App() {
         <Text>{PL.profs_note_slider.text}</Text>
         </>}
       </Section>
+
+      {HAS_GOLD ? (
+      <Section heading={GOLD_TITLE} id="gold" caption={gs(GOLD_RAW.lead) || undefined}>
+        <GoldSection view={view} />
+      </Section>
+      ) : null}
 
       <Section heading="Addons" id="addons">
         {/* Nov 7: Jason confirmed all installed addons work in game, so the section folds to one row. */}
