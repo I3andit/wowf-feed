@@ -305,76 +305,76 @@
     "icon": "spell_shadow_metamorphosis",
     "mine": true,
     "mythic": 7,
-    "mythicNote": "1,036 DPS (unchanged since Nov 21); All playstyles view #9 (tier A)",
+    "mythicNote": "1,020 DPS (was 1,036); All playstyles view #8 (was #9) (tier A)",
     "broken": "C",
     "tVoid": "A",
     "cogm": "S",
     "lfc": "A",
     "wowhead": "S",
-    "_source": "MythicSim Nov 22 snapshot (engine a667dce, client 71037; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs), read Nov 22; Destruction #12 to #13 and Enhancement #13 to #14 (both tier B) as Assassination Rogue (983, was 972) passed both on new reference gear; Demonology, Affliction and Elemental unchanged. voidsim Nov 23 (engine 1215e1c, read Nov 23; Enhancement B to A #5 853 DPS (was #9, 783), Destruction A to B #11 800 (DPS unchanged; the median rose), Demonology A #10 800 (was #6), Affliction B #16 742 (was #14), Elemental B #14 777 (was #13, 772); reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 23",
+    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Nov 30",
     "brokenNote": "#6, 1,067 DPS"
    },
    {
     "spec": "Affliction Warlock",
     "icon": "spell_shadow_deathcoil",
     "mine": true,
-    "mythic": 8,
-    "mythicNote": "1,020 DPS (unchanged since Nov 21); All playstyles view #10 (tier A)",
+    "mythic": 9,
+    "mythicNote": "1,007 DPS (was 1,020); All playstyles view #10 (unchanged) (tier A)",
     "broken": "B",
     "brokenNote": "#4, 1,177 DPS (was S #1)",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
     "wowhead": "A",
-    "_source": "MythicSim Nov 22 snapshot (engine a667dce, client 71037; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs), read Nov 22; Destruction #12 to #13 and Enhancement #13 to #14 (both tier B) as Assassination Rogue (983, was 972) passed both on new reference gear; Demonology, Affliction and Elemental unchanged. voidsim Nov 23 (engine 1215e1c, read Nov 23; Enhancement B to A #5 853 DPS (was #9, 783), Destruction A to B #11 800 (DPS unchanged; the median rose), Demonology A #10 800 (was #6), Affliction B #16 742 (was #14), Elemental B #14 777 (was #13, 772); reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 23"
+    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Nov 30"
    },
    {
     "spec": "Destruction Warlock",
     "icon": "spell_shadow_rainoffire",
     "mine": false,
-    "mythic": 13,
-    "mythicNote": "978 DPS (unchanged); All playstyles view #16 (tier B)",
+    "mythic": 15,
+    "mythicNote": "966 DPS (was 978); All playstyles view #18 (was #16) (tier B)",
     "broken": "C",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
     "wowhead": "S",
-    "_source": "MythicSim Nov 22 snapshot (engine a667dce, client 71037; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs), read Nov 22; Destruction #12 to #13 and Enhancement #13 to #14 (both tier B) as Assassination Rogue (983, was 972) passed both on new reference gear; Demonology, Affliction and Elemental unchanged. voidsim Nov 23 (engine 1215e1c, read Nov 23; Enhancement B to A #5 853 DPS (was #9, 783), Destruction A to B #11 800 (DPS unchanged; the median rose), Demonology A #10 800 (was #6), Affliction B #16 742 (was #14), Elemental B #14 777 (was #13, 772); reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 23",
+    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Nov 30",
     "brokenNote": "#8, 1,033 DPS",
-    "mythicMove": "▼1 vs Nov 21 (#12): its DPS held at 978, but Assassination Rogue (983, was 972) passed it on new reference gear (Stormshroud 3-piece); sim change, not a game change"
+    "mythicMove": "▼2 vs Nov 22 (#13): DPS 978 → 966; Enhancement (985) and Arms Warrior (969) passed it in the Nov 30 snapshot; sim change, not a game change"
    },
    {
     "spec": "Enhancement Shaman",
     "icon": "ability_shaman_stormstrike",
     "mine": true,
-    "mythic": 14,
-    "mythicNote": "973 DPS (unchanged); All playstyles view #17 (tier B)",
+    "mythic": 11,
+    "mythicNote": "985 DPS (was 973); All playstyles view #14 (was #17) (tier A, above the 979 median; was B)",
     "broken": "D",
     "tVoid": "A",
     "cogm": "S",
     "lfc": "S",
     "wowhead": "A",
-    "_source": "MythicSim Nov 22 snapshot (engine a667dce, client 71037; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs), read Nov 22; Destruction #12 to #13 and Enhancement #13 to #14 (both tier B) as Assassination Rogue (983, was 972) passed both on new reference gear; Demonology, Affliction and Elemental unchanged. voidsim Nov 23 (engine 1215e1c, read Nov 23; Enhancement B to A #5 853 DPS (was #9, 783), Destruction A to B #11 800 (DPS unchanged; the median rose), Demonology A #10 800 (was #6), Affliction B #16 742 (was #14), Elemental B #14 777 (was #13, 772); reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 23",
+    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Nov 30",
     "brokenNote": "#10, 968 DPS (was B)",
-    "mythicMove": "▼1 vs Nov 21 (#13): its DPS held at 973, but Assassination Rogue (983, was 972) passed it on new reference gear (Stormshroud 3-piece); sim change, not a game change"
+    "mythicMove": "▲3 vs Nov 22 (#14): DPS 973 → 985, now above the median 979 (tier B → A); MythicSim did not publish why"
    },
    {
     "spec": "Elemental Shaman",
     "icon": "spell_nature_lightning",
     "mine": false,
     "mythic": 20,
-    "mythicNote": "878 DPS (unchanged since Nov 21); All playstyles view #25 (tier B)",
+    "mythicNote": "866 DPS (was 878); All playstyles view #26 (was #25) (tier B)",
     "broken": "D",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "A",
     "wowhead": "C",
-    "_source": "MythicSim Nov 22 snapshot (engine a667dce, client 71037; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs), read Nov 22; Destruction #12 to #13 and Enhancement #13 to #14 (both tier B) as Assassination Rogue (983, was 972) passed both on new reference gear; Demonology, Affliction and Elemental unchanged. voidsim Nov 23 (engine 1215e1c, read Nov 23; Enhancement B to A #5 853 DPS (was #9, 783), Destruction A to B #11 800 (DPS unchanged; the median rose), Demonology A #10 800 (was #6), Affliction B #16 742 (was #14), Elemental B #14 777 (was #13, 772); reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 23",
+    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Nov 30",
     "brokenNote": "#16, 859 DPS"
    }
   ]
@@ -23329,18 +23329,18 @@
   "meta_raid_watch": {
    "lead": "Raid watch",
    "tone": "warning",
-   "text": "Official Nov 20 hotfixes: Demonology's Demonic Aegis can no longer be snapshotted into Demon Armor/Demon Skin and kept after untalenting (Corvin's build skips Aegis); dungeons can be reset and entered 5 times an hour (was 10). Official Nov 19 hotfixes: nothing for Shaman, Warlock or Feral; Skyborne riding discount fixed. Official Nov 17 hotfixes: Flurry no longer loses stacks when Windfury Totem attacks land; Upper Blackrock Spire enemy health and damage restored (much harder again); Might of Stormwind and Warchief's Blessing cancel on death; skinners can no longer skin a few creatures that aren't normally skinnable; Alterac Valley quests need level 58. Official Nov 16 hotfixes: Windfury Totem extra attacks now respect armor and have an internal cooldown, and no longer give Rage; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes crit works without a weapon; Formula: Enchant Boots - Speed (reputation) is now bind-on-pickup; Vampiric Embrace heals 10% (Priest). Official Nov 14: dungeon enemies give no XP only when the top player is more than 12 levels above them. Official Nov 13 hotfixes: Windfury Totem now procs from every melee ability's main-hand strike (Stormstrike included); Siphon Life Rank 1 can't be cast while silenced; trivial dungeon mobs give no XP to the whole party; Action Bar settings no longer reset for characters with Secondary Talents. Lost Nov 9 training refunded by mail. Official Nov 12 note: the Nov 10 Shaman changes only went live on all realms Nov 12, 1:45 PM ET. Official Nov 11 hotfixes: Flametongue Totem Rank 2 fixed; Woolen, Silk and Mageweave bags need more bolts but hold more slots; Auction House changes moved to the Nov 17 maintenance. Official Nov 10 hotfixes: Enhancement rework (Stormstrike 100% weapon damage on 8 s, Maelstrom Weapon 20% a stack with 6-10 procs a minute, Mental Dexterity 33/66/100%, imbues and Windfury Totem now stack, Rage of the Storm now Strength); Warlock demons +~15% health; Affliction Wrack now speeds up your DoTs. Icy Veins Enhancement leveling updated Nov 13 (one Maelstrom point, no Rage of the Farseer). Mobalytics Crix Warlock guide updated Nov 15-16 (Rank 1 Shadow Bolt main filler, Felhunter option, Soul Harvest 46-47) and Nov 20 (rotation rewritten: levels 1-25 and 26-60, Curse of the Elements after the DoTs, Felhunter sacrifice option, Imp/Succubus swap for Hellfire; talents and respec 26 unchanged). MythicSim Nov 22 (Best of each spec): Demo #7, Aff #8, Destro #13, Enh #14 (both tier B). voidsim Nov 23: Enh A (was B, #9 → #5), Demo A, Destro B (was A), Aff B. BrokenMeta Nov 10: Aff B, Demo C, Destro C, Enh D. Forever Logs: no confirmed level-60 DPS boards.",
-   "_source": "Blizzard forum topics 2403040 (posts 11-14, Nov 16-20), 2416343 (Nov 14) and 2415068; Mobalytics Crix Nov 20; Icy Veins Enhancement leveling Nov 13; MythicSim Nov 22; voidsim Nov 23; BrokenMeta Nov 10; Forever Logs Nov 23",
-   "_date": "Nov 23"
+   "text": "Official Nov 25 hotfixes (post also lists Nov 23-24): Warlock pets no longer have 0% crit on melee basic attacks, Succubus and Incubus lose 5% extra crit, Warlocks learn Journeyman Riding from the Dreadsteed of Xoroth quest, Chain Lightning consumes Clearcasting alongside 5 Maelstrom Weapon stacks, the Revelation enchant rolls once per wave and not on channels, Totem of the Storm is now Totem of the Maelstrom, Balance Druid reworked; Official Nov 23: Destruction Intensity works on Incinerate, Feralheart 4-piece gives 4 Energy per second for 5 sec. Official Nov 20 hotfixes: Demonology's Demonic Aegis can no longer be snapshotted into Demon Armor/Demon Skin and kept after untalenting (Corvin's build skips Aegis); dungeons can be reset and entered 5 times an hour (was 10). Official Nov 19 hotfixes: nothing for Shaman, Warlock or Feral; Skyborne riding discount fixed. Official Nov 17 hotfixes: Flurry no longer loses stacks when Windfury Totem attacks land; Upper Blackrock Spire enemy health and damage restored (much harder again); Might of Stormwind and Warchief's Blessing cancel on death; skinners can no longer skin a few creatures that aren't normally skinnable; Alterac Valley quests need level 58. Official Nov 16 hotfixes: Windfury Totem extra attacks now respect armor and have an internal cooldown, and no longer give Rage; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes crit works without a weapon; Formula: Enchant Boots - Speed (reputation) is now bind-on-pickup; Vampiric Embrace heals 10% (Priest). Official Nov 14: dungeon enemies give no XP only when the top player is more than 12 levels above them. Official Nov 13 hotfixes: Windfury Totem now procs from every melee ability's main-hand strike (Stormstrike included); Siphon Life Rank 1 can't be cast while silenced; trivial dungeon mobs give no XP to the whole party; Action Bar settings no longer reset for characters with Secondary Talents. Lost Nov 9 training refunded by mail. Official Nov 12 note: the Nov 10 Shaman changes only went live on all realms Nov 12, 1:45 PM ET. Official Nov 11 hotfixes: Flametongue Totem Rank 2 fixed; Woolen, Silk and Mageweave bags need more bolts but hold more slots; Auction House changes moved to the Nov 17 maintenance. Official Nov 10 hotfixes: Enhancement rework (Stormstrike 100% weapon damage on 8 s, Maelstrom Weapon 20% a stack with 6-10 procs a minute, Mental Dexterity 33/66/100%, imbues and Windfury Totem now stack, Rage of the Storm now Strength); Warlock demons +~15% health; Affliction Wrack now speeds up your DoTs. Icy Veins Enhancement leveling updated Nov 13 (one Maelstrom point, no Rage of the Farseer). Mobalytics Crix Warlock guide updated Nov 15-16 (Rank 1 Shadow Bolt main filler, Felhunter option, Soul Harvest 46-47) and Nov 20 (rotation rewritten: levels 1-25 and 26-60, Curse of the Elements after the DoTs, Felhunter sacrifice option, Imp/Succubus swap for Hellfire; talents and respec 26 unchanged). MythicSim Nov 30 (Best of each spec): Demo #7, Aff #9, Destro #15, Enh #11 (tier B → A). voidsim Nov 27: Enh A (#5, 891), Demo A, Destro B, Aff B (no tier changes). BrokenMeta Nov 10: Aff B, Demo C, Destro C, Enh D. Forever Logs: no confirmed level-60 DPS boards.",
+   "_source": "Blizzard forum topics 2403040 (posts 11-14, Nov 16-20), 2416343 (Nov 14) and 2415068; Mobalytics Crix Nov 20; Icy Veins Enhancement leveling Nov 13; MythicSim Nov 30; voidsim Nov 27; BrokenMeta Nov 10; Forever Logs Nov 30; Blizzard hotfix post Nov 25 (Nov 23-25 sections), read Nov 30",
+   "_date": "Nov 30"
   },
   "meta_links": [
    {
-    "title": "MythicSim tier list (Nov 22 snapshot, 'Best of each spec' view)",
+    "title": "MythicSim tier list (Nov 30 snapshot, 'Best of each spec' view)",
     "site": "mythicsim.com",
-    "date": "Nov 22",
+    "date": "Nov 30",
     "href": "https://mythicsim.com/wow-forever/tier-list",
     "_source": "mythicsim.com",
-    "_date": "Nov 22"
+    "_date": "Nov 30"
    },
    {
     "title": "BrokenMeta tier list (updated Nov 9, build 70753 tables)",
@@ -23351,12 +23351,12 @@
     "_date": "Nov 10 (read Nov 14)"
    },
    {
-    "title": "voidsim.io tier list (Nov 23, engine 1215e1c)",
+    "title": "voidsim.io tier list (Nov 27, engine e856992)",
     "site": "voidsim.io",
-    "date": "Nov 23",
+    "date": "Nov 27",
     "href": "https://voidsim.io/forever/tier-list",
     "_source": "voidsim.io",
-    "_date": "Nov 23 (read Nov 23)"
+    "_date": "Nov 27 (read Nov 30)"
    },
    {
     "title": "CoGM DPS tier list",
@@ -23472,6 +23472,42 @@
    }
   ],
   "feed_rows": [
+   {
+    "lead": "Nov 25",
+    "title": "Official hotfixes Nov 23-25: Warlock pet crit and Succubus/Incubus fixes, Feralheart 4-piece, Chain Lightning Clearcasting, Revelation enchant",
+    "detail": "Blizzard's WoW: Forever hotfix post (read Nov 30). Nov 25: Warlock pets no longer have 0% critical strike on melee basic attacks, and Succubus and Incubus no longer have 5% more crit than intended (Corvin and Drazhul's demons); Paladins and Warlocks now learn Journeyman Riding when they finish their class mount quest (Dreadsteed of Xoroth for Warlocks), and Warlocks who already did can speak to Zevrost in Orgrimmar or Ursula Deline in Stormwind for it free; Shaman: Chain Lightning now consumes Clearcasting when Clearcasting and 5 Maelstrom Weapon stacks are both up (Zanjiro, not relevant at 33); Enchanting: the Revelation weapon enchant rolls once per wave of an area spell and no longer covers the whole length of channeled spells (Corvin's Demonology notes call Revelation worth it); Totem of the Storm renamed Totem of the Maelstrom (Nov 24); Druid Balance talents were reworked (Starlight Wrath, Moon and Stars, Dreamstate; Improved Starfire 5 → 2 points with a free reset), nothing for Feral. Nov 23: Destruction Intensity now works on Incinerate; Kestrik: the Feralheart 4-piece now gives 4 Energy every 1 sec for 5 sec as intended (no Feralheart item is in his picks); Fengus' Ferocity spell power halved (230 → 115, datamined). Nothing in these sections for Undead or Orc racials, Leatherworking skills or Tailoring (Leatherworking only: Pattern: Centaur Hoofwarmers learnable again, Nov 23). Kaivax's list is cumulative. Nov 27 datamined hotfix (1mw, build 71139): Rogue Vanish only.",
+    "meta": "Blizzard forums hotfix post 1 (Nov 25 section), read Nov 30; 1mw.io patch notes (build 71139, updated Nov 27)",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/639885/1 ; https://1mw.io/en/news/patch-notes",
+    "_date": "2026-11-30"
+   },
+   {
+    "lead": "Nov 30",
+    "title": "MythicSim: Enhancement #14 → #11 (B → A), Affliction #8 → #9, Destruction #13 → #15",
+    "detail": "MythicSim snapshot Nov 30 (engine a667dce, client 71139, 22 DPS specs, median 979 DPS), 'Best of each spec' view: Enhancement #11 985 DPS (was #14, 973; now above the median, tier B → A); Demonology #7 1,020 (was 1,036); Affliction #9 1,007 (was #8, 1,020); Destruction #15 966 (was #13, 978); Elemental #20 866 (was 878). All playstyles view: Demo 8, Aff 10, Destro 18, Enh 14, Ele 26. Kestrik: Feral stays #5 (1,054, unchanged). MythicSim lists sim updates but no per-spec cause was read. voidsim Nov 27 agrees Enhancement is A (#5, 891). Sims, pre-raid reference gear; no level-60 Forever Logs yet (page is still an empty shell).",
+    "meta": "MythicSim tier list snapshot Nov 30 2026, read Nov 30",
+    "status": {
+     "label": "Sim, pre-launch",
+     "tone": "warning"
+    },
+    "_source": "https://mythicsim.com/wow-forever/tier-list",
+    "_date": "2026-11-30"
+   },
+   {
+    "lead": "Nov 27",
+    "title": "voidsim: no tier changes; Enhancement 891 (A #5), Demonology 803, Destruction 800, Affliction 733",
+    "detail": "voidsim tier list updated Nov 27 (engine e856992, was 1215e1c), read Nov 30: Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged), Elemental B #13 791 (was 777), Affliction B #17 733 (was 742). Survival Hunter #1 1,023, Beast Mastery 984, Fury Warrior 896 (was 827). Kestrik: Feral (Cat) A 886 unchanged but #3 → #7 as other specs rose; Bear tank board S 2,966 TPS (was 2,916). voidsim did not publish why. Sims, pre-raid reference gear; no level-60 Forever Logs yet.",
+    "meta": "voidsim tier list, updated Nov 27 2026, read Nov 30",
+    "status": {
+     "label": "Sim, pre-launch",
+     "tone": "warning"
+    },
+    "_source": "https://voidsim.io/forever/tier-list",
+    "_date": "2026-11-30"
+   },
    {
     "lead": "Nov 23",
     "title": "voidsim: Enhancement B → A (#9 → #5), Destruction A → B",
@@ -25021,15 +25057,15 @@
    }
   ],
   "gear_note_druid": {
-   "text": "Kestrik's picks are Horde-reachable Feral items from Icy Veins' Feral leveling guide (Meyra; gear past 30 added from its Nov 15 update, read Nov 18), wowhandbook's level-20 Feral sheet and the Forever item data on Icy Veins DB and 1mw, scored with weapon DPS first as both guides rank it."
+   "text": "Kestrik's picks are Horde-reachable Feral items from Icy Veins' Feral leveling guide (Meyra; gear past 30 added from its Nov 15 update, read Nov 18), wowhandbook's level-20 Feral sheet and the Forever item data on Icy Veins DB and 1mw, scored with weapon DPS first as both guides rank it. Official Nov 23 hotfix (Blizzard post, read Nov 30): the Feralheart 4-piece now gives 4 Energy every 1 sec for 5 sec as intended; no Feralheart piece is in his picks."
   }
  },
  "_meta": {
-  "version": 65,
-  "generated_at": "2026-11-29T18:32-05:00",
-  "source": "Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
-  "notes_commit": "228e37e",
-  "notes": "Nov 29 WF-8: Zanjiro pool adds Chain Lightning at 32 (Naga 6 on the drawn 12-slot plate at 34); trainer 22 is Totemic Call; Totemic Recall stays a separate spell and macro."
+  "version": 66,
+  "generated_at": "2026-11-30T08:52-05:00",
+  "source": "WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "notes_commit": "1d132d7",
+  "notes": "Nov 30: Official Nov 23-25 hotfixes (Warlock pet crit, Feralheart 4-piece, Revelation); MythicSim Enhancement #14 → #11 (B → A); voidsim Nov 27 no tier changes; Crix, Icy Veins, Mobalytics Feral/Nicktew, Wowhead Feral unchanged."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
