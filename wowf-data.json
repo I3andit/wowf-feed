@@ -23473,6 +23473,18 @@
   ],
   "feed_rows": [
    {
+    "lead": "Nov 30",
+    "title": "Horde gold farms added: Burning Exiles, STV Heavy Leather, Hinterlands owlbeasts and Tanaris rocs",
+    "detail": "New gold section on the feed (gold, last checked 30 Nov 2026). Mid-level ranking is still ConquestCapped's 15 Nov 2026 EU table (guide updated 28 Nov): Burning Exiles in Arathi Highlands about 10–14 gold an hour (14s 34c a kill, mostly Burning Charms — prices swing; check your house), Hinterlands owlbeasts about 12 silver a kill from Giant Eggs (sell in stacks of 20 on the AH), Tanaris rocs a quieter backup, Thundering Exiles if Air/charms pay better. Heavy Leather from STV Jungle Stalkers (40–41) and other STV cats goes on the AH, not to a vendor (vendor 1s 50c; Horde AH was well above that on 30 Nov). Official avoids: Leatherworking/Tailoring/Blacksmithing vendor-crafting (10 Nov), the Blackmaw Hold non-elite room (loot hotfixed 16 Nov, mote soulbound 19 Nov), and dungeon reset loops under the 5-an-hour cap (20 Nov). No official Scarlet Monastery chest-loot hotfix was found. Kestrik (40) can start on the Arathi camp now and move to eggs at 41–42; Zanjiro (34) skins STV while he levels and picks up Arathi around 36–38. Warlocks skip the leather camps (no Skinning) and do not need 100 gold for the level 40 mount. The page does not draw this section yet; a site-code request is in the research note.",
+    "meta": "ConquestCapped gold-farming guide (updated 28 Nov 2026, mid-level prices 15 Nov EU); official hotfix post (Nov 10, 16–20, 19, 25 sections), read 30 Nov; warcraftmaps Heavy Leather prices, read 30 Nov",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
+    "_date": "2026-11-30"
+   },
+   {
     "lead": "Nov 25",
     "title": "Official hotfixes Nov 23-25: Warlock pet crit and Succubus/Incubus fixes, Feralheart 4-piece, Chain Lightning Clearcasting, Revelation enchant",
     "detail": "Blizzard's WoW: Forever hotfix post (read Nov 30). Nov 25: Warlock pets no longer have 0% critical strike on melee basic attacks, and Succubus and Incubus no longer have 5% more crit than intended (Corvin and Drazhul's demons); Paladins and Warlocks now learn Journeyman Riding when they finish their class mount quest (Dreadsteed of Xoroth for Warlocks), and Warlocks who already did can speak to Zevrost in Orgrimmar or Ursula Deline in Stormwind for it free; Shaman: Chain Lightning now consumes Clearcasting when Clearcasting and 5 Maelstrom Weapon stacks are both up (Zanjiro, not relevant at 33); Enchanting: the Revelation weapon enchant rolls once per wave of an area spell and no longer covers the whole length of channeled spells (Corvin's Demonology notes call Revelation worth it); Totem of the Storm renamed Totem of the Maelstrom (Nov 24); Druid Balance talents were reworked (Starlight Wrath, Moon and Stars, Dreamstate; Improved Starfire 5 → 2 points with a free reset), nothing for Feral. Nov 23: Destruction Intensity now works on Incinerate; Kestrik: the Feralheart 4-piece now gives 4 Energy every 1 sec for 5 sec as intended (no Feralheart item is in his picks); Fengus' Ferocity spell power halved (230 → 115, datamined). Nothing in these sections for Undead or Orc racials, Leatherworking skills or Tailoring (Leatherworking only: Pattern: Centaur Hoofwarmers learnable again, Nov 23). Kaivax's list is cumulative. Nov 27 datamined hotfix (1mw, build 71139): Rogue Vanish only.",
@@ -25061,11 +25073,11 @@
   }
  },
  "_meta": {
-  "version": 66,
-  "generated_at": "2026-11-30T08:52-05:00",
-  "source": "WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 67,
+  "generated_at": "2026-11-30T09:17-05:00",
+  "source": "WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Nov 30: Official Nov 23-25 hotfixes (Warlock pet crit, Feralheart 4-piece, Revelation); MythicSim Enhancement #14 → #11 (B → A); voidsim Nov 27 no tier changes; Crix, Icy Veins, Mobalytics Feral/Nicktew, Wowhead Feral unchanged."
+  "notes": "Nov 30: Horde gold farms added (Arathi Burning Exiles, STV leather, Hinterlands owlbeasts, Tanaris rocs). Official Nov 23-25 hotfixes and MythicSim Enhancement #11 still current."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25081,5 +25093,474 @@
   "rotations": "Drazhul: Mobalytics (Crix) leveling rotation, the same as Corvin's: Affliction-style to 25, Demonic Brand Demonology from the 26 respec (Searing Pain, Bane, Immolate, Corruption, Curse of the Elements, Rank 1 Shadow Bolt filler; max rank on bosses and elites). Icy Veins rotations kept as reference.",
   "naga": "Drazhul: the warlock plates at your level, following the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Blood Fury has no Naga button yet; it is in the Macro book.",
   "macros": "Drazhul: the shared warlock macros (Mobalytics, Nov 10: Searing Pain + pet from 26, Succubus summon, Fel Domination resummon, Imp sacrifice at 41, Torment + attack) plus your Orc Blood Fury macro."
+ },
+ "gold": {
+  "last_checked": "2026-11-30",
+  "title": "Horde gold farms",
+  "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch.",
+  "watch": "On each weekly Monday meta watch, re-read the official Forever hotfix post and the ConquestCapped gold-farming guide. Replace or demote a farm if it is officially hotfixed, or if two independent sources agree a better Horde spot has taken its place. Keep conflicting figures, each with its source and date.",
+  "sell_rules": [
+   {
+    "rule": "Sell trade materials on the Auction House in small stacks. Vendor greys and vendor-trash.",
+    "detail": "Leather, Giant Eggs, elemental essences, warrior charms, cloth, herbs and ore go on the AH. ConquestCapped (updated 28 Nov 2026) says to sell Giant Eggs 20 at a time; dumping 200 crashes the price. Official Nov 10: the minimum AH deposit is 1 copper (was 1 silver), so listing a small stack is cheap. AH prices vary by realm and faction: check your own house before you list.",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/ ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6",
+    "_date": "2026-11-30",
+    "_tag": "Unofficial (what to list); Official (deposit)"
+   },
+   {
+    "rule": "Do not mass-craft Leatherworking, Tailoring or Blacksmithing armor to vendor.",
+    "detail": "Official Nov 10: vendors pay less for some crafted armor from those three professions. Developer note: the adjusted items were Bind-on-Pickup pieces a player was meant to craft only once for themselves.",
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6 ; https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+    "_date": "2026-11-30",
+    "_tag": "Official"
+   },
+   {
+    "rule": "From level 48, most quests also pay gold. At 60, do the weekly from Pix Xizzix and vendor the satchel treasure.",
+    "detail": "Official Nov 10: most quests level 48 and higher now additionally reward gold (not repeatable or already-valuable quests). Forever does not convert leftover quest XP to gold at 60. Pix Xizzix in Booty Bay (28.4, 75.8, neutral, both factions, level 60 only) gives a weekly 'In Demand' quest; the Undermine Satchel holds one vendor item worth 10, 20, 40 or 100 gold at random. Official Nov 23: the weekly is removed from the log on weekly reset, so hand it in first. Week of 25 Nov (26 Nov in Europe): In Demand - Titan Relics (Sunken Temple, Blackmaw Hold, Shaper's Terrace).",
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6 ; https://www.icy-veins.com/wow-forever/news/most-higher-level-quests-are-getting-an-added-or-buffed-gold-reward/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-weekly-quest/",
+    "_date": "2026-11-30",
+    "_tag": "Official (quest gold and weekly reset); Unofficial (satchel contents and this week's quest, ConquestCapped 26 Nov 2026)"
+   },
+   {
+    "rule": "Warlocks do not need to save 100 gold for the level 40 mount. Shaman and Druid do.",
+    "detail": "ConquestCapped (updated 28 Nov 2026): about 100 gold covers Apprentice Riding and the first mount; Paladins and Warlocks get the class mount and the riding skill for free. Official Nov 25: Paladins and Warlocks now learn Journeyman Riding when they finish their class mount quest (Dreadsteed of Xoroth for Warlocks). Corvin and Drazhul follow that Warlock path. Zanjiro and Kestrik still need the 100 gold at 40 (Kestrik is already 40).",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026",
+    "_date": "2026-11-30",
+    "_tag": "Unofficial (the 100 gold figure); Official (Journeyman Riding on the class-mount quest)"
+   }
+  ],
+  "farms": [
+   {
+    "key": "gf_arathi_burning",
+    "name": "Burning Exiles",
+    "zone": "Arathi Highlands",
+    "place": "Circle of West Binding, western Arathi near Thoradin's Wall",
+    "coords": [
+     {
+      "text": "18.8, 31",
+      "_source": "https://warcraft.wiki.gg/wiki/Circle_of_West_Binding",
+      "_date": "2026-11-30",
+      "_note": "Classic map coordinates for Circle of West Binding"
+     },
+     {
+      "text": "25.6, 30.4",
+      "_source": "https://gamingcy.com/blog/wow-forever-gold-farming-guide",
+      "_date": "2026-11-29",
+      "_tag": "Unofficial, single source",
+      "_note": "Same camp, different figure; guide last updated 29 Nov 2026"
+     }
+    ],
+    "levels": "Mobs 38–39. Comfortable from about 36 to 42.",
+    "horde": "Contested. Fly to Hammerfall (Horde flight path). The camp is in the north-west of the zone, toward Thoradin's Wall. ConquestCapped: on a PvP realm this zone is busy; Tanaris is the safer mid-level alternative.",
+    "loot": "Burning Charm (34%), Elemental Fire (11%), Coal (12%), plus coins and greys.",
+    "items": [
+     {
+      "name": "Burning Charm",
+      "sell": "AH",
+      "why": "Warriors buy these for the Whirlwind Axe quest. EU price about 22 silver on 15 Nov 2026, but it was only 7 silver two days earlier. Check your house before you camp here; charm prices swing.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Elemental Fire",
+      "sell": "AH",
+      "why": "Crafter material. Ranked in the same ConquestCapped kill-value on 15 Nov 2026 EU.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Coal, coins, greys",
+      "sell": "Vendor greys and coin; check AH vs vendor for Coal",
+      "why": "Coin and greys come on top of the per-kill AH value. Coal is a drop; no separate sell price was published in the guide.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     }
+    ],
+    "gph": "About 10–14 gold an hour from loot at around 100 kills an hour, plus coins and greys. 14s 34c value per kill on EU, 15 Nov 2026 (the top mid-level camp that day). Charm prices can move this farm up or down a long way in a day.",
+    "gph_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+    "gph_date": "2026-11-15",
+    "gph_note": "ConquestCapped guide itself was updated 28 Nov 2026, but the 30–45 ranking still uses those 15 Nov EU prices, volume items only, 20+ listed, recipes and rare gear left out. Not a US Horde-realm figure.",
+    "fits": [
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "Best fit right now. Last confirmed level 40 (Jason, 28 Nov 2026). Mobs are 38–39, slightly below him. No Skinning bonus here (elementals). Skyborne travel helps the run from Hammerfall."
+     },
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Soon. Last confirmed level 34 (Jason Training screenshot, 29 Nov 2026). Mobs are 38–39, a few levels high today. Come back around 36–38."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "Fits whenever he is in this bracket. Undead, Eastern Kingdoms, Warlock pet handles elementals well. No Skinning. Current level is the game-sync field (not confirmed in chat this week)."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "Same Warlock notes as Corvin once he reaches the bracket. Last confirmed level 21 (Jason, 21 Nov 2026)."
+     }
+    ],
+    "nearby": "The other three circles are weaker or similar: Thundering Exiles (Circle of Outer Binding, Elemental Air and Thundering Charm) 11s 38c a kill; Cresting Exiles (Circle of East Binding, Elemental Water and Cresting Charm) 8s 74c; Rumbling Exiles (south, Elemental Earth) weakest of the four. Same source and date. Gamingcy (29 Nov 2026, unofficial, single source) puts Thundering at 51.9, 50.6, Cresting at 66.7, 29.8 and Rumbling at 36.2, 58.3.",
+    "_tag": "Unofficial",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://warcraft.wiki.gg/wiki/Circle_of_West_Binding ; https://gamingcy.com/blog/wow-forever-gold-farming-guide",
+    "_date": "2026-11-30"
+   },
+   {
+    "key": "gf_stv_heavy_leather",
+    "name": "Stranglethorn Vale skinning (Heavy Leather)",
+    "zone": "Stranglethorn Vale",
+    "place": "Jungle Stalkers and Young Jungle Stalkers are the Heavy Leather camp in the current profession guide. Shadowmaw Panthers and Stranglethorn Tigresses also skin Heavy. Northern STV around Kurzen's Compound is the mid-30s cat area while leveling, not the published best Heavy camp.",
+    "coords": [
+     {
+      "text": "No published coordinate for the Jungle Stalker camp was read this run. Horde flight path: Grom'gol.",
+      "_source": "https://www.wow-professions.com/forever/heavy-leather-farming",
+      "_date": "2026-11-30"
+     }
+    ],
+    "levels": "Jungle Stalkers 40–41. Shadowmaw Panthers 37–38. Mid-30s cats around Kurzen's are lower.",
+    "horde": "Contested. Fly to Grom'gol (Horde). The jungle is open to both factions.",
+    "loot": "Heavy Leather from skinning, plus whatever the beasts drop. Heavy Leather needs Skinning 150.",
+    "items": [
+     {
+      "name": "Heavy Leather",
+      "sell": "AH, not vendor",
+      "why": "Vendors pay 1s 50c each (confirmed in Forever). warcraftmaps Horde prices labeled 'this hour' when read 30 Nov 2026: PvP listed 3s 76c / median 3s 85c; Normal listed 2s 80c / median 4s 20c; Roleplay PvP median 8s 40c. All of those beat the vendor. Recheck your own house; if the AH ever falls to 1s 50c, vendor instead.",
+      "_source": "https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
+      "_date": "2026-11-30",
+      "_tag": "Unofficial (AH figures); vendor 1s 50c from the same item page"
+     }
+    ],
+    "gph": "not published",
+    "gph_source": "https://warcraftmaps.com/gold/heavy-leather",
+    "gph_date": "2026-11-30",
+    "gph_note": "warcraftmaps (updated 17 Nov 2026, read 30 Nov) says it has no recorded gold-per-hour for Heavy Leather routes yet. wow-professions does not publish a g/h either. Do not invent one.",
+    "fits": [
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "Best fit. Level 40 Feral with Skinning and Leatherworking. Jungle Stalkers are on-level. He still has to be at Skinning 150 for Heavy; the feed skill (127) is stale. Until 150, skin what he can and put leather on the AH."
+     },
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Good while he quests northern STV at 34. Skin every beast; expect Medium more than Heavy until the mid-to-late 30s. Beast Slaying helps on the cats. He also has Skinning and Leatherworking."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "No Skinning (Tailoring and Enchanting). Skip this as a leather farm; elementals or cloth are a better use of his time."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "No Skinning (Tailoring and Enchanting). Same as Corvin."
+     }
+    ],
+    "note": "An earlier note pointed at panthers near Kurzen's Compound for Heavy Leather. The current wow-professions Heavy Leather guide (read 30 Nov 2026) names Jungle Stalkers / Young Jungle Stalkers (40–41, about 80% Heavy) as the STV Heavy farm, and says Dustwallow Stonemaul Ruins and the Feralas yeti cave are alternatives (more Thick mixed in). warcraftmaps (updated 17 Nov 2026) lists Stranglethorn Tigress (10 of 19 skins, small sample) and Shadowmaw Panther (6 of 18) among STV Heavy sources. Both guides agree: sell the leather on the AH, not to a vendor.",
+    "_tag": "Unofficial",
+    "_source": "https://www.wow-professions.com/forever/heavy-leather-farming ; https://warcraftmaps.com/gold/heavy-leather",
+    "_date": "2026-11-30"
+   },
+   {
+    "key": "gf_hinterlands_owlbeasts",
+    "name": "Hinterlands owlbeasts (Giant Eggs)",
+    "zone": "The Hinterlands",
+    "place": "West to east as you level: Vicious Owlbeasts, then Primitive, then Savage. Silvermane wolves share the hills and drop Tender Wolf Meat.",
+    "coords": [
+     {
+      "text": "Vicious Owlbeasts: about 19, 53.9 (west Hinterlands)",
+      "_source": "https://wowpedia.fandom.com/wiki/Vicious_Owlbeast",
+      "_date": "2026-11-30",
+      "_note": "Wowpedia location for Vicious Owlbeast"
+     }
+    ],
+    "levels": "Vicious 42–43 (west), Primitive 44–45 (middle of the zone), Savage 46–47 (east). Start at 42.",
+    "horde": "Contested. Fly to Revantusk Village (Horde). ConquestCapped: expect company from both factions on a PvP realm; this is a busier camp than Tanaris.",
+    "loot": "Giant Egg about 50% of kills, Cured Ham Steak 7%, Vibrant Plume 8%, occasional Superior Healing Potion, plus skinning. Owlbeasts are Humanoid; the skinning is from the beasts that share the hills and from any that still skin.",
+    "items": [
+     {
+      "name": "Giant Egg",
+      "sell": "AH, small stacks (about 20)",
+      "why": "Used for the Artisan Cooking quest and new Forever recipes. EU cheapest egg fell from about 1 gold on 7 Nov to 15 silver on 15 Nov 2026 as listings grew from 240 to more than 3,000. Sell 20 at a time; dumping 200 does not keep the price. Check your realm before a long session.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Vibrant Plume, Cured Ham Steak",
+      "sell": "AH (check vs vendor on food)",
+      "why": "Listed in the same per-kill value. No separate current price was published in the guide.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Leather from skinned beasts",
+      "sell": "AH, not vendor",
+      "why": "ConquestCapped: Skinning adds to every beast kill. Same AH-vs-vendor rule as Heavy Leather.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://warcraftmaps.com/gold/heavy-leather",
+      "_date": "2026-11-30",
+      "_tag": "Unofficial"
+     }
+    ],
+    "gph": "About 10–14 gold an hour from loot at around 100 kills an hour, plus coins, greys and Skinning. 11s 64c value per kill on EU, 15 Nov 2026, second among mid-level camps. ConquestCapped calls this the steadier level-42 choice because egg prices swing less than warrior charms.",
+    "gph_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+    "gph_date": "2026-11-15",
+    "gph_note": "Same 15 Nov EU table as the Burning Exiles, still the figure in the 28 Nov 2026 guide update.",
+    "fits": [
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "Next stop after Arathi, at 42. Level 40 today. Skinning is the reason to prefer this over another elemental camp. Feral handles the open world well."
+     },
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Later. He is 34. Come back at 42. Beast Slaying and Skinning will both apply if the pack still includes beasts."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "Fits at 42+ for the eggs and plumes, but he has no Skinning, so the leather bonus is missing."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "Same as Corvin once he reaches 42."
+     }
+    ],
+    "_tag": "Unofficial",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://wowpedia.fandom.com/wiki/Vicious_Owlbeast",
+    "_date": "2026-11-30"
+   },
+   {
+    "key": "gf_tanaris_rocs",
+    "name": "Tanaris rocs (Giant Eggs)",
+    "zone": "Tanaris",
+    "place": "Rocs (41–43) and Fire Rocs (43–45). Classic comments place them around the giant rib cages.",
+    "coords": [
+     {
+      "text": "Bone cages reported at 48, 43; 49, 35; and 43, 39",
+      "_source": "https://www.wowhead.com/classic/npc=5429/fire-roc",
+      "_date": "2026-11-30",
+      "_tag": "Unofficial, community comments on the Classic Fire Roc page",
+      "_note": "Not a Forever-measured route"
+     }
+    ],
+    "levels": "Roc 41–43, Fire Roc 43–45.",
+    "horde": "Tanaris is the mid-level camp ConquestCapped calls safest on a PvP realm: Gadgetzan is neutral, and the rocs sit away from faction towns. Both factions fly to Gadgetzan.",
+    "loot": "Giant Egg about 33%, Buzzard Wing 38%, Vibrant Plume 5%, plus skinning.",
+    "items": [
+     {
+      "name": "Giant Egg",
+      "sell": "AH, small stacks (about 20)",
+      "why": "Same egg market as the Hinterlands owlbeasts, with a lower drop rate (about a third of kills instead of half).",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Buzzard Wing, Vibrant Plume",
+      "sell": "AH (check vs vendor on food)",
+      "why": "Listed in the same per-kill value.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Leather",
+      "sell": "AH, not vendor",
+      "why": "Rocs can be skinned. Same AH-vs-vendor rule as other leather.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://warcraftmaps.com/gold/heavy-leather",
+      "_date": "2026-11-30",
+      "_tag": "Unofficial"
+     }
+    ],
+    "gph": "About 10 gold an hour from loot at around 100 kills an hour, plus coins, greys and Skinning. 10s 49c value per kill on EU, 15 Nov 2026, fourth among mid-level camps.",
+    "gph_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+    "gph_date": "2026-11-15",
+    "gph_note": "Use this when the Hinterlands are crowded, or when you want a quieter PvP-realm camp. Eggs plus skinning still pay; the drop rate is just lower.",
+    "fits": [
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "Ready at 41, a hair after his current 40. Skinning applies. Good if Hammerfall or the Hinterlands are camped."
+     },
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Later, at 41+. Skinning and Beast Slaying both apply."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "Fits at 41+ for the eggs; no Skinning."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "Same as Corvin once he reaches 41."
+     }
+    ],
+    "_tag": "Unofficial",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://www.wowhead.com/classic/npc=5429/fire-roc",
+    "_date": "2026-11-30"
+   },
+   {
+    "key": "gf_arathi_thundering",
+    "name": "Thundering Exiles",
+    "zone": "Arathi Highlands",
+    "place": "Circle of Outer Binding, middle of the zone",
+    "coords": [
+     {
+      "text": "51.9, 50.6",
+      "_source": "https://gamingcy.com/blog/wow-forever-gold-farming-guide",
+      "_date": "2026-11-29",
+      "_tag": "Unofficial, single source"
+     }
+    ],
+    "levels": "Mobs 38–39, same bracket as the Burning Exiles.",
+    "horde": "Contested. Same Hammerfall run as the Burning camp; this circle is more central.",
+    "loot": "Thundering Charm 39%, Elemental Air 13%.",
+    "items": [
+     {
+      "name": "Thundering Charm",
+      "sell": "AH",
+      "why": "Same warrior Whirlwind Axe demand. About 23 silver on EU, 15 Nov 2026. Prices swing; check before you camp.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Elemental Air",
+      "sell": "AH",
+      "why": "Crafter material.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-11-15",
+      "_tag": "Unofficial"
+     }
+    ],
+    "gph": "11s 38c value per kill on EU, 15 Nov 2026, third among mid-level camps. Hourly figure was not published separately; at 100 kills an hour it sits just under the Burning Exiles and the owlbeasts.",
+    "gph_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+    "gph_date": "2026-11-15",
+    "fits": [
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "A nearby swap if the Burning camp is taken or if Air/Thundering Charm are paying better than Fire/Burning Charm on his house."
+     },
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Same 'soon' note as the Burning Exiles, around 36–38."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "Fits in the same bracket as the Burning Exiles."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "Fits in the same bracket once he is there."
+     }
+    ],
+    "_tag": "Unofficial",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://gamingcy.com/blog/wow-forever-gold-farming-guide",
+    "_date": "2026-11-30"
+   }
+  ],
+  "later_60": {
+   "lead": "Not for Jason's current levels. Kept here so the section stays useful toward 60. Gold-per-hour is from ConquestCapped's level-60 table, late-November prices on a PvP realm, guide updated 28 Nov 2026.",
+   "farms": [
+    {
+     "name": "Fungal Vale and Noxious Glade",
+     "zone": "Eastern Plaguelands",
+     "levels": "57–60",
+     "gph": "About 40 gold an hour, 70–100 with Mining",
+     "who": "Any class; Mining adds the most",
+     "horde": "Horde can reach the Plaguelands through the Western / Eastern Plaguelands path from Undercity."
+    },
+    {
+     "name": "Scorpok Stingers",
+     "zone": "Blasted Lands",
+     "levels": "50–51",
+     "gph": "43–65 gold an hour",
+     "who": "Any class; Skinning adds more",
+     "horde": "Horde flight into the Blasted Lands / Swamp of Sorrows side."
+    },
+    {
+     "name": "Water elementals",
+     "zone": "Eastern Plaguelands",
+     "levels": "56–58",
+     "gph": "25–60 gold an hour",
+     "who": "Any class"
+    },
+    {
+     "name": "Blackrock Depths five-boss route",
+     "zone": "Blackrock Depths",
+     "levels": "60",
+     "gph": "50–60 with Enchanting, 35–40 without",
+     "who": "Feral Druid (Kestrik later). Corvin or Drazhul can use the Enchanting half if they are the one disenchanting."
+    },
+    {
+     "name": "Maraudon last bosses with the Scepter of Celebras",
+     "zone": "Maraudon",
+     "levels": "60",
+     "gph": "About 45, 50–55 with gathering",
+     "who": "Warlock, Shadow Priest, Hunter — Corvin and Drazhul later"
+    }
+   ],
+   "note": "Hunter Dire Maul tribute (55–90 g/h), Rogue Blackrock Depths pickpocketing (45–65) and Frost Mage hyena pulls are in that table but do not match Jason's classes. Official Nov 20: you can reset and enter each dungeon only 5 times an hour (was 10), so a route under about 12 minutes will hit the cap.",
+   "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.wowhead.com/forever/news/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf-383950",
+   "_date": "2026-11-30",
+   "_tag": "Unofficial (g/h); Official (the 5-reset cap)"
+  },
+  "avoid": [
+   {
+    "name": "Leatherworking, Tailoring or Blacksmithing vendor-crafting",
+    "when": "2026-11-10",
+    "why": "Official hotfix: vendors pay less for some crafted armor from those three professions. The adjusted items were Bind-on-Pickup and meant to be crafted once for yourself. This is no longer a way to print gold. Kestrik and Zanjiro both have Leatherworking.",
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6 ; https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+    "_tag": "Official"
+   },
+   {
+    "name": "Blackmaw Hold non-elite Devotee room",
+    "when": "2026-11-16",
+    "why": "Official: a large group of non-elite enemies in Blackmaw Hold were incorrectly dropping elite dungeon loot. Hotfixed early 16 Nov 2026; Kaivax said on 17 Nov that heavy farmers were economy-locked, the gold is being removed, and significant abusers are suspended. Wowhead (16 Nov): those mobs no longer drop any loot. Official 19 Nov: Motes of Unstable Magic are now soulbound. Do not farm this room. Ordinary Blackmaw Hold clears and the weekly boss are still allowed.",
+    "_source": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.wowhead.com/forever/news/100-gold-per-hour-farm-nerfed-in-wow-forever-383898",
+    "_tag": "Official"
+   },
+   {
+    "name": "Scarlet Monastery chest or Graveyard reset loops as a high-yield farm",
+    "when": "2026-11-20",
+    "why": "No separate official hotfix that emptied Scarlet Monastery chests was found as of 30 Nov 2026. What did change officially on 20 Nov is the dungeon reset cap: 5 entries per hour, was 10, so a loop shorter than about 12 minutes hits the cap. A Horde rogue still planned to farm Scarlet Monastery Graveyard for mount gold on 22 Nov 2026 (Unofficial, single source, US forums) and was waiting on that cap. Jason's characters are not Rogues, so a stealth chest route is a poor fit anyway. Do not treat SM chests as a current top farm.",
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.wowhead.com/forever/news/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf-383950 ; https://us.forums.blizzard.com/en/wow/t/dungeon-runs-nerfed-from-10-to-5/2426109",
+    "_tag": "Official (reset cap); Unofficial, single source (the 22 Nov Graveyard mention). No official chest-loot hotfix found on 30 Nov 2026."
+   },
+   {
+    "name": "Any clearly unintended gold source",
+    "when": "2026-11-17",
+    "why": "Kaivax, 17 Nov 2026: finding efficient farms is part of the game, but do not abuse mechanics that are clearly unintended. Blackmaw is the example they already acted on.",
+    "_source": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
+    "_tag": "Official"
+   }
+  ],
+  "conflicts": [
+   {
+    "what": "Live calculators disagree with ConquestCapped's mid-level gold-per-hour.",
+    "detail": "ConquestCapped's mid-level ranking is 10–14 gold an hour at about 100 kills, from volume AH items only, EU 15 Nov 2026. metabot.gg (read 30 Nov 2026, Americas PvP Horde prices, unofficial, single source) puts other top spots in front, for example Kurzen Jungle Fighter in STV at about 7g 26s an hour for levels 30–39, and Redstone Basilisk in the Blasted Lands at about 28g an hour for 40–49; its level-60 top is Jadefire Trickster in Felwood at about 48g an hour, a figure it says is driven in part by Pattern: Wicked Leather Headband. wowgoldfarms.com (read 30 Nov 2026, unofficial, single source) lists Whirlwind Shredder in Desolace near level 31 at about 36g 75s an hour. Those calculators were not given a second independent source, and the Desolace and pattern-inclusive figures can inflate a farm the ConquestCapped method would rank lower. Both sets are kept; the board uses ConquestCapped for the mid-level ranking and flags the others as unofficial, single source.",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://metabot.gg/en/wow-forever/gold-farming ; https://wowgoldfarms.com/farm/",
+    "_date": "2026-11-30",
+    "_tag": "Unofficial, single source (metabot, wowgoldfarms); Unofficial (ConquestCapped)"
+   }
+  ],
+  "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
+  "_date": "2026-11-30"
  }
 }
