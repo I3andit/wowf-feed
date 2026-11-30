@@ -3577,7 +3577,7 @@ export default function App() {
         {view !== "V" ? <Segmented options={(use12 && nagaSpec !== "enh" && !isK(nagaSpec) && lockOld ? [{ value: "aff", label: "Spec 1 · Affliction" }, { value: "demo", label: "Spec 2 · Demonology" }, { value: "enh", label: "Enhancement" }] : specOptions).filter((o: { value: string }) => view === "both" || (view === "K" ? isK(o.value) : o.value !== "enh" && !isK(o.value)))} value={nagaSpec} onChange={(v: string) => { setNagaSpec(v); setStagePick(null); }} /> : null}
         <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", padding: "8px 12px", borderRadius: 8, border: `1px solid ${use12 && !reached12 ? ORANGE : "#4a3d22"}`, background: use12 && !reached12 ? "rgba(255,128,0,.08)" : "rgba(0,0,0,.25)", color: INK, fontSize: 13 }}>
           <Icon icon={specIcon(nagaSpec)} size={24} ring={nagaColor} />
-          <span style={{ flex: "1 1 260px" }}>{nagaPrev !== null ? `Preview at level ${nagaLv} (${nagaWho} is ${nagaChar}). ` : `${nagaWho} is level ${nagaLv}. `}{use12 ? `12-button plate (from ${n12.from}).` : `6-button plate; the 12-button plate starts at ${n12.from}.`} {nAuto && nAuto.fixed ? "Each form keeps the same job on the same button, so nothing moves as you level; greyed buttons show the level they unlock." : "Every rotation spell you have now gets a button, in rotation order; greyed buttons show the level they unlock."}</span>
+          <span style={{ flex: "1 1 260px" }}>{nagaPrev !== null ? `Preview at level ${nagaLv} (${nagaWho} is ${nagaChar}). ` : `${nagaWho} is level ${nagaLv}. `}{use12 ? `12-button plate (from ${n12.from}).` : `6-button plate; the 12-button plate starts at ${n12.from}.`} {nAuto && nAuto.fixed ? (isK(nagaSpec) ? "Each form keeps the same job on the same button, so nothing moves as you level; greyed buttons show the level they unlock." : "Every button keeps its job, so nothing moves as you level; greyed buttons show the level they unlock.") : "Every rotation spell you have now gets a button, in rotation order; greyed buttons show the level they unlock."}</span>
           <label style={{ display: "flex", alignItems: "center", gap: 8, color: GOLD_HI, fontSize: 12 }}>Preview level
             <input type="range" min={1} max={60} value={nagaLv} onChange={(e: any) => { const v = Number(e.target.value); setNagaPrev(v === nagaChar ? null : v); }} style={{ accentColor: nagaColor }} />
             <b style={{ width: 22 }}>{nagaLv}</b>
@@ -3597,7 +3597,7 @@ export default function App() {
         ) : null}
         <Text>{(() => {
           const a: NAuto | undefined = nAuto;
-          if (a && a.fixed) return `Button order: ${a.src ? a.src : "fixed by hand"}. This plate is fixed: a button changes only when a better spell for the same job is learned, and the other forms keep the same job on the same button.`;
+          if (a && a.fixed) return `Button order: ${a.src ? a.src : "fixed by hand"}. This plate is fixed: a button changes only when a better spell for the same job is learned${isK(nagaSpec) ? ", and the other forms keep the same job on the same button" : ""}.`;
           const qseq = rotOf(nagaSpec, "quest").seq;
           const gs = guideSeq(qseq);
           const drops = (a ? a.pool : []).map((p: NPool) => {
