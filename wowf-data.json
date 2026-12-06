@@ -22282,7 +22282,7 @@
     "K": "Graveyard: Remove Curse on Azshir's Call of the Grave and Ironspine's Curse of Weakness; dodge or cleanse around Ironspine's Poison Cloud if it applies a poison.\nCathedral: Remove Curse on Fairbanks's Curse of Blood (increases physical damage taken; Icy Veins, 17 Nov 2026). Library and Armory: no curse or poison called out on the bosses.\nLoksey's three Scarlet Tracking Hounds are Beasts — Hibernate one or two and kill the pack safely. Scarlet humanoids are not Beasts.\nVishas Immolate, Doan's Polymorph and Silence, and Whitemane's Deep Sleep are magic (you cannot dispel them). Shapeshift breaks Doan's Polymorph on you. Cathedral fears are a shaman Tremor job; Whitemane's Deep Sleep is a sleep, not a fear. Rebirth is valuable on the Mograine/Whitemane double phase. Innervate (40) lands in time for Cathedral.\n(Icy Veins, 17-21 Oct/Nov 2026)",
     "C": "Succubus for Seduction on Scarlet Humanoids in every wing, in cleared rooms only. Felhunter is the Library and Cathedral caster pet (Doan, Whitemane, Fairbanks, Scarlet casters). Swap as the wing changes.\nBane of Agony plus CoE on Thalnos, Doan, Whitemane, Fairbanks. Tongues on those casters. Recklessness if a Scarlet flees. Weakness on Herod if needed.\nFear works on Humanoids, but every wing is pack-after-pack. Graveyard has Azshir AoE Fear. Use Fear only in a cleared room.\nNo demons or elementals named. Seduce Scarlet casters and healers. Loksey is Humanoid; the hounds are Beasts — Seduction fails on the dogs.\nLibrary: Spell Lock Doan's casts; Devour Magic on Doan's Polymorph and Silence if they are magic (Icy Veins, 21 Oct 2026, says both can be magic-dispelled). Graveyard: Spell Lock Thalnos Shadow Bolt; Devour Immolate on Vishas. Cathedral: Spell Lock Whitemane; Devour Magic will not remove Fairbanks's Curse of Blood (that's a curse). Deep Sleep may be magic — try Devour Magic, unverified.\n(Icy Veins, 17-21 Oct/Nov 2026)",
     "V": "Cleanse: you cannot decurse Fairbanks Curse of Blood, Azshir Call of the Grave or Ironspine Weakness (curse — the druid's job). Cure Poison around Ironspine's cloud if it applies a poison. Whitemane's Deep Sleep is a sleep, not a fear.\nInterrupt: Earth Shock Thalnos Shadow Bolt, Doan, Whitemane, Fairbanks heals and Scarlet healers in every wing.\nPurge: Doan's magic buffs if you see them; Devour Magic from the warlock also covers Doan's Polymorph and Silence if they are magic.\nKiting: Frost Shock or Earthbind only in a cleared hall. Fear only in a cleared room (Azshir AoE Fear in Graveyard).\nGrounding for Library and Cathedral casters. Tremor for Cathedral fears.\n(Icy Veins, 17-21 Oct/Nov 2026)",
-    "P": "Scarlet Monastery: Exorcism and Turn Undead in Graveyard. Holy damage threat is strong. Loot: Triune Amulet, Hand of Righteousness, Aegis of the Scarlet Commander (Cathedral), Painwalker Buckler."
+    "P": "Scarlet Monastery: Exorcism and Turn Undead in Graveyard. Holy damage threat is strong. Loot: Triune Amulet, Hand of Righteousness, Aegis of the Scarlet Commander (Cathedral), Painwalker Buckler. Prot dungeon notes (Paladin overview video, unofficial): Retribution Aura is uncapped AoE threat (any number of attackers) but low damage; keep Consecration up on packs of 2 or more (first 4 only); judge Seal of Fury every chance (taunt). Farm the Chain of the Scarlet Crusade mail set from 30 (creator: high Stamina and Strength, lasts about 10 levels; SM is the best paladin dungeon up to about 50). Aegis of the Scarlet Commander (Mograine, requires 39) deals 13 to 15 Holy damage when you block (Wowhead item 7726). Ravager (Herod, Armory) is a two-hand axe, not a Prot tank weapon. Hand of Righteousness (Whitemane) is +94 healing and +31 spell damage (Wowhead item 7721); the video treats it as a healer mace."
    },
    "9": {
     "K": "Abolish Poison on Min'loth's Poison Bolt Volley (whole party, phase 2; Tavern).\nZul'Alai's Rotted Strike \"should be dispelled\" (Tavern) — school unverified; \"Rotted\" sounds like a disease, which you cannot cleanse. Try a cleanse only if the debuff tooltip says Poison or Curse.\nMakrura and crabs may be Beasts (unverified type). Min'loth's serpent form is likely a Beast or Dragonkin in the second phase — Hibernate is unverified on the boss.\nMin'loth also Fears in phase 2; don't get feared into tight naga packs. Shapeshift breaks movement effects. Bring a Water Breathing potion if you don't have a lock for the underwater Primeval Elemental room. Innervate the healer on Deathless Marrow (large health pool, add waves).\n(Tavern, read 23 Nov 2026)",
@@ -23524,6 +23524,18 @@
    }
   ],
   "feed_rows": [
+   {
+    "lead": "Dec 6",
+    "title": "Osric notes from a paladin overview video",
+    "detail": "Prot-relevant claims from a paladin overview video transcript Jason pasted (creator opinion, unofficial, no title or URL) were folded into osric and watch.P. Fast 1H and shield stays the tank default; 2H questing is an option. Verified item names: Aegis of the Scarlet Commander, Hand of Righteousness, Ravager, Mograine's Might, Chain of the Scarlet Crusade, Forsaken Greataxe, Carrot on a Stick, The Desert Rose. The video's 'Forsaken Charger at 40 from the trainer' is the level 60 epic name; level 40 is Summon Warhorse from a short quest. Conflicts with prior Kings-default, Icy Veins' Hand of Righteousness listing, and the 400-700 gold epic-mount hearsay are logged. plate_plan unchanged.",
+    "meta": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial; cross-checked against the feed and Wowhead item pages",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial. Item checks: Wowhead Forever 7726, 7721, 7723, 274648, read 2026-12-06. Mount: ConquestCapped, ForG, Destructoid, read 2026-12-06.",
+    "_date": "2026-12-06"
+   },
    {
     "lead": "Dec 6",
     "title": "Buff and cooldown watch lists added for all five characters",
@@ -25185,11 +25197,11 @@
   }
  },
  "_meta": {
-  "version": 73,
-  "generated_at": "2026-12-06T15:02-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 74,
+  "generated_at": "2026-12-06T15:11-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: watch lists for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Page does not draw them yet. Levels are last confirmed in the feed."
+  "notes": "Dec 6: Osric Prot notes from a paladin overview video (unofficial), cross-checked against the feed and Wowhead item pages. plate_plan unchanged. Page does not draw watch or plate_plan."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25853,7 +25865,7 @@
      "lv": "22-26",
      "talent": "Redoubt (Prot)",
      "rank": "5/5",
-     "why": "10% chance on a melee hit taken for +30% block for 10 s / 5 blocks; Shield Specialization needs 5/5",
+     "why": "10% chance on a melee hit taken for +30% block for 10 s / 5 blocks; Shield Specialization needs 5/5. Later Shield Specialization (Icy Veins 32-33, Mobalytics 20-21) returns mana when you block (Paladin overview video, Mobalytics). The video: Holy Shield plus Redoubt up is 60% extra block chance (Redoubt in this feed is +30% when it procs; Holy Shield's own bonus was not re-read this run).",
      "icon": "ability_defend"
     },
     {
@@ -25916,7 +25928,8 @@
       "lv": "32-33",
       "talent": "Shield Specialization",
       "rank": "2/2",
-      "icon": "inv_shield_06"
+      "icon": "inv_shield_06",
+      "why": "Returns mana when you block (Paladin overview video, unofficial; Mobalytics: blocks return a percent of max mana). Exact percent was not re-read from a tooltip this run."
      },
      {
       "lv": "34",
@@ -26029,7 +26042,8 @@
       "lv": "20-21",
       "talent": "Shield Specialization",
       "rank": "2/2",
-      "icon": "inv_shield_06"
+      "icon": "inv_shield_06",
+      "why": "Returns mana when you block (Paladin overview video, unofficial; Mobalytics: blocks return a percent of max mana). Exact percent was not re-read from a tooltip this run."
      },
      {
       "lv": "22",
@@ -26138,7 +26152,7 @@
     "Righteous Fury on (30 min; tanks keep it up, solo too with Improved Righteous Fury).",
     "Seal of Fury up (30 s). With a shield, every swing also gives an absorb.",
     "Aura: Retribution Aura (16) while leveling, Devotion if another Paladin runs Retribution.",
-    "Blessing of Kings on yourself (20, lasts 1 hour)."
+    "Blessing of Kings on yourself (20, lasts 1 hour). Use Blessing of Wisdom instead while mana is tight, then swap back to Kings (Paladin overview video, unofficial; foreverdb and Mobalytics still default Kings)."
    ],
    "solo_single": [
     "Judgement on cooldown. It's off the GCD and doesn't consume the seal, so press it with Holy Strike.",
@@ -26155,11 +26169,11 @@
    "dungeon_single": [
     "Wowhead priority: Seal of Fury while tanking, then Judgement (off GCD), then Consecration if mana allows, then Holy Shield (once talented), then Holy Strike.",
     "Icy Veins (Nov 27): Righteous Fury always, Seal of Fury, Consecration as mana allows, Judgement as much as possible, Holy Shield as much as possible, Holy Strike on cooldown.",
-    "Open with a debuff seal's Judgement (Crusader or Wisdom) only on targets that live 20-30 s or more (Wowhead)."
+    "Open with a debuff seal's Judgement (Crusader or Wisdom) only on targets that live 20-30 s or more (Wowhead). The Crusader debuff increases Holy damage taken from everyone, not just you (Paladin overview video, unofficial)."
    ],
    "dungeon_aoe": [
-    "Consecration is the core of pack threat: keep it down.",
-    "Judgement and Swift Judgement (talent) are your taunts with Seal of Fury active.",
+    "Consecration is the core of pack threat: keep it down on packs of 2 or more (full bonus damage on the first 4 only). Retribution Aura is uncapped AoE threat (any number of attackers) but low damage (Paladin overview video, unofficial).",
+    "Judgement and Swift Judgement (talent) are your taunts with Seal of Fury active. The video: Swift Judgement is a second judgement, 1 minute cooldown, no mana, and also taunts (unofficial on the exact cooldown).",
     "When not actively tanking: Holy Wrath (50) on Undead and Demons, Exorcism on Undead and Demons.",
     "Out of mana: Seal of Wisdom (38) when you don't need to taunt, and Consecration only when you need it for AoE threat."
    ],
@@ -26177,7 +26191,7 @@
    {
     "name": "Seal of Fury",
     "lv": 10,
-    "use": "Default whenever you tank: Holy damage per swing, absorb with a shield, and its Judgement taunts (3 s).",
+    "use": "Default whenever you tank: Holy damage per swing, absorb with a shield, and its Judgement taunts (3 s). A fast one-hander deals more of this Holy damage, because the proc does not scale with weapon speed the way Seal of Righteousness does (Paladin overview video, 6 Dec 2026, unofficial; agrees with Wowhead and wowfdb). Judge it every chance you get when you tank: the Judgement is a taunt.",
     "icon": "spell_holy_sealoffury"
    },
    {
@@ -26195,7 +26209,7 @@
    {
     "name": "Seal of the Crusader",
     "lv": 6,
-    "use": "Debuff Judgement on long fights (Wowhead), then back to Fury.",
+    "use": "Debuff Judgement on long fights (Wowhead), then back to Fury. The debuff increases Holy damage the target takes from you and from anyone else who deals Holy damage (same video). Use it on bosses and other long fights, then swap back to Fury.",
     "icon": "spell_holy_holysmite"
    },
    {
@@ -26218,7 +26232,7 @@
    {
     "name": "Retribution Aura",
     "lv": 16,
-    "when": "Default for leveling and most dungeons: Holy damage back to every attacker.",
+    "when": "Default for leveling and most dungeons: Holy damage back to every attacker. A Paladin overview video (6 Dec 2026, unofficial): this is Prot's main uncapped AoE threat (any number of attackers) but the damage is low. Consecration hits harder and is limited to the first 4.",
     "icon": "spell_holy_auraoflight"
    },
    {
@@ -26241,7 +26255,7 @@
    }
   ],
   "blessings": {
-   "self": "Blessing of Kings (20) on yourself (foreverdb, Mobalytics). Kings is the default whenever you're unsure.",
+   "self": "Blessing of Kings (20) on yourself (foreverdb, Mobalytics). Kings is the default whenever you're unsure. A Paladin overview video (6 Dec 2026, unofficial) says run Blessing of Wisdom first while mana is tight, then swap to Kings for Prot once mana is comfortable.",
    "group": [
     {
      "name": "Blessing of Kings",
@@ -26274,7 +26288,7 @@
      "icon": "spell_holy_sealofprotection"
     }
    ],
-   "note": "One blessing per Paladin per target. Blessings and Greater Blessings last 1 hour in Forever.",
+   "note": "One blessing per Paladin per target. Blessings and Greater Blessings last 1 hour in Forever. Wisdom first while mana is tight, then Kings for Prot, is from a Paladin overview video (unofficial); it disagrees with the foreverdb/Mobalytics default of Kings.",
    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://foreverdb.net/class/Paladin/protection?ht=talents ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://gamer-guides.com/warcraft-forever/paladin-talents-changes/",
    "_date": "2026-12-06",
    "_tag": "Unofficial, guides"
@@ -26383,6 +26397,9 @@
     "icon": "spell_holy_crusaderstrike"
    },
    {
+    "_note": "The level 40 class mount is Summon Warhorse (the Forsaken skeletal horse), not the Forsaken Charger. Guides (ConquestCapped, ForG, Destructoid, read 6 Dec 2026): at 40 a paladin in the city or at the trainer sends you to Danitha Morr at Bandarion Keep in Tirisfal Glades for Report to Danitha and A Paladin's Steed, a short conversation with no gold fee, and you also get Apprentice Riding. A Paladin overview video (transcript Jason pasted, 6 Dec 2026, unofficial) called this a free trainer mount named Forsaken Charger; that name is the level 60 epic. Summon Forsaken Charger is a long class chain ending in Justice and Retribution. Guides list 350 gold in quest fees plus materials (40 Runecloth, 6 Arcanite Bars, 10 Arthas' Tears, 5 Stratholme Holy Water, horse feed, two diamonds). The video's 400 to 700 gold figure is hearsay from a creator who had not reached 60. In Zul'Farrak, the Gahz'rilla quest rewards Carrot on a Stick (+3% mount speed), and Sergeant Bly can drop The Desert Rose (+7% mount speed in desert areas, requires 42, Wowhead item 274648)."
+   },
+   {
     "lv": 42,
     "spells": "Cleanse (replaces Purify in macros)",
     "icon": "spell_holy_purify"
@@ -26463,6 +26480,13 @@
    ],
    "weapons": [
     {
+     "lv": 15,
+     "item": "Forsaken Greataxe",
+     "from": "Ruins of Lordaeron quest The Wrath of Rath'mael (Horde)",
+     "note": "Two-hand axe. Paladin overview video (unofficial): a strong Horde questing 2H. Not a Prot tank weapon; Seal of Fury wants a fast one-hander. Already listed on the shaman gear sheet as this quest's reward.",
+     "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://1mw.io/en/dungeons/ruins-of-lordaeron/quests ; feed gear.SHAM_GEAR gs1"
+    },
+    {
      "lv": 17,
      "item": "Scepter of the Abandoned",
      "from": "Ruins of Lordaeron (Horde dungeon)",
@@ -26505,10 +26529,18 @@
      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
     },
     {
+     "lv": 37,
+     "item": "Ravager",
+     "from": "Scarlet Monastery Armory, Herod",
+     "note": "Two-hand axe, requires 37. Paladin overview video (unofficial): a fun drop; for Ret the creator prefers Mograine's Might (Cathedral, Scarlet Commander Mograine, Wowhead item 7723). Not a Prot tank weapon.",
+     "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://www.wowhead.com/forever/guide/scarlet-monastery-armory-dungeon-overview-location-rewards ; https://www.wowhead.com/forever/item=7723/mograines-might"
+    },
+    {
      "lv": "SM Cath",
      "item": "Hand of Righteousness",
      "from": "Scarlet Monastery Cathedral",
-     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://www.wowhead.com/forever/item=7721/hand-of-righteousness",
+     "note": "Whitemane's main-hand mace, requires 39: +94 healing and +31 spell damage (Wowhead item 7721, Forever tooltip). Icy Veins lists it on the Prot leveling list; the paladin overview video treats it as a Holy healer weapon. The +94 healing does nothing for tanking (same as The Stitcher). Prefer a faster spell-power one-hander for Prot."
     },
     {
      "lv": "Uld",
@@ -26567,8 +26599,9 @@
      "lv": "SM",
      "item": "Painwalker Buckler / Aegis of the Scarlet Commander",
      "from": "Scarlet Monastery (Aegis in Cathedral)",
-     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
-     "icon": "inv_shield_06"
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://www.wowhead.com/forever/item=7726/aegis-of-the-scarlet-commander",
+     "icon": "inv_shield_06",
+     "note": "Aegis of the Scarlet Commander (Cathedral, Scarlet Commander Mograine, requires 39): +7 Strength, +8 Stamina, deals 13 to 15 Holy damage when you block (Wowhead item 7726, Forever tooltip). The video compared the on-block Holy damage to Holy Shield. Painwalker Buckler is the earlier SM shield (Vishas)."
     },
     {
      "lv": "Mara / ST",
@@ -26624,9 +26657,27 @@
      "item": "Enchant Weapon - Recovery",
      "note": "Heals 5% max health when a mob dodges or parries you (once per 10 s)",
      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    },
+    {
+     "item": "Chain of the Scarlet Crusade",
+     "from": "Scarlet Monastery (mail set, from about 30)",
+     "note": "Paladin overview video (unofficial): very strong Stamina and Strength for Ret and Prot, lasts about 10 levels; the creator calls SM the best paladin dungeon up to about 50. Official set name is Chain of the Scarlet Crusade (mail). Forever has new set bonuses (community guides); bonus values were not re-read this run.",
+     "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; community SM guides (ConquestCapped, mmonster), read 2026-12-06"
+    },
+    {
+     "item": "Carrot on a Stick",
+     "from": "Zul'Farrak, Gahz'rilla quest (Wizzle Brassbolts, Thousand Needles; requires 40)",
+     "note": "Unique-equipped trinket: +3% mount speed. Paladin overview video (unofficial) and Classic/Forever guides. More useful if you skipped Pursuit of Justice.",
+     "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://www.wowhead.com/classic/item=11122/carrot-on-a-stick ; https://theforeverguides.com/quests/gahzrilla/"
+    },
+    {
+     "item": "The Desert Rose",
+     "from": "Zul'Farrak, Sergeant Bly",
+     "note": "Trinket, requires 42 (Wowhead item 274648). +7% mount speed in desert areas (Tanaris, Silithus). The video mentioned a desert mount-speed trinket in ZF without naming it; this is the verified name.",
+     "_source": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial ; https://www.wowhead.com/forever/item=274648/the-desert-rose ; https://www.wowhead.com/forever/spell=1294646/the-desert-rose"
     }
    ],
-   "notes": "Horde only: Cloak of the Divine Storm and Verigan's Fist are Alliance-only and left out. Plate from 40 (Warder's Blacksmithing pieces from 42 per Mobalytics). Paladins get the riding skill free from the class mount quest at 40 (Official Nov 23: Forsaken Paladins via 'Justice and Retribution', or ask Danitha Morr in Bandarion Keep if already done).",
+   "notes": "Horde only: Cloak of the Divine Storm and Verigan's Fist are Alliance-only and left out. Plate from 40 (Warder's Blacksmithing pieces from 42 per Mobalytics). Paladins get the riding skill free from the class mount quest at 40 (Official Nov 23: Forsaken Paladins via 'Justice and Retribution', or ask Danitha Morr in Bandarion Keep if already done). Weapon note (Paladin overview video, 6 Dec 2026, unofficial): Prot is slower early. The creator quests in a two-hander and swaps to a one-hander and shield for dungeons (Righteous Fury at 10); sword-and-board leveling gets much better once Holy Shield unlocks. This feed still prefers a fast one-hander and a shield for Osric: Seal of Fury's Holy damage does not scale with weapon speed the way Seal of Righteousness does, so a fast 1H hits more often, and Prot AoE (Consecration, Retribution Aura, Holy Shield) is Holy damage that, from what the creator knows, does not scale with Strength or Attack Power (same direction as Official Nov 20 and the Wowhead stat guide: tanks favor Spell Power). A two-hander for open-world questing is an option, not the tank default. Prefer Spell Power (Intellect is a bonus); Strength, Stamina and Agility gear still works. From about 30, farm the Chain of the Scarlet Crusade mail set in Scarlet Monastery (video: high Stamina and Strength, lasts about 10 levels; SM is the best paladin dungeon up to about 50). See the trainer note at 40 for Summon Warhorse, the level 60 Forsaken Charger, and the two Zul'Farrak mount-speed trinkets.",
    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
    "_date": "2026-12-06",
    "_tag": "Unofficial, guides (Forever-confirmed drops per guides); Official (riding)"
@@ -26813,6 +26864,36 @@
     "a": "Tooltip (metabot, wowfdb): cooldown shared with Crusader Strike, which Forever does not have. wowfdb (one source) says that means it shares a cooldown with Holy Strike",
     "b": "Icy Veins and ConquestCapped simply omit it from the Protection rotation, and do not describe the shared cooldown",
     "_date": "2026-12-06"
+   },
+   {
+    "topic": "Prot leveling weapon (1H and shield vs a 2H for questing)",
+    "a": "This feed's prior advice, and Seal of Fury / Consecration math: stay on a fast one-hander and a shield. Spell Power is the tank damage stat. Official Nov 20: Paladin tanks favor Spell Power.",
+    "b": "Paladin overview video (6 Dec 2026, unofficial): Prot is slower early; quest in a two-hander and swap to sword and board for dungeons; sword and board gets much better once Holy Shield unlocks. The same video also says Seal of Fury does significantly more damage with a fast one-hander, and that Prot AoE is Holy damage that does not scale with Strength or Attack Power. This run keeps the 1H and shield as the tank default and treats 2H questing as an option, not a flip.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Blessing of Kings vs Wisdom while leveling Prot",
+    "a": "foreverdb and Mobalytics: Blessing of Kings is the default on yourself.",
+    "b": "Paladin overview video (unofficial): Wisdom early while mana is a problem on all three specs; swap to Kings for Prot once mana is comfortable. The feed keeps Kings as the default and notes Wisdom first as early advice.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Level 40 mount name and the level 60 epic cost",
+    "a": "Guides (ConquestCapped, ForG, Destructoid, read 6 Dec 2026): level 40 is Summon Warhorse from a short class quest (Report to Danitha, A Paladin's Steed at Bandarion Keep), no gold fee. Level 60 is Summon Forsaken Charger, a long chain ending in Justice and Retribution, 350 gold in fees plus materials.",
+    "b": "Paladin overview video (unofficial): free class mount at 40 from the trainer, named Forsaken Charger; epic at 60 costs about 400 to 700 gold (hearsay; the creator had not reached 60). The feed's gear.notes still quotes Official Nov 23 as 'Justice and Retribution' on the level 40 riding sentence; that quest name is the 60 ending in the guides, and was not re-read from the Nov 23 post this run.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Hand of Righteousness for Prot",
+    "a": "Icy Veins Prot leveling list includes Hand of Righteousness (SM Cathedral). It has +31 spell damage as well as +94 healing (Wowhead item 7721).",
+    "b": "Paladin overview video (unofficial): Whitemane's mace is the best healer weapon into the late 50s, 94 healing, not a Prot pick. This run keeps the item on the list with a note: healing does nothing for tanking; prefer a faster spell-power one-hander.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Holy Shield block math and mana return",
+    "a": "This feed: Redoubt is +30% block for 10 s / 5 blocks when it procs (primary talent why). Shield Specialization returns mana on a block (Mobalytics: a percent of max mana; exact tooltip not re-read this run).",
+    "b": "Paladin overview video (unofficial): Holy Shield plus Redoubt up is 60% extra block chance, almost always two blocks on a single target; at higher levels the creator needed two blocks to repay Holy Shield's mana, and had four Holy Shield charges. Charge count and Holy Shield's own block bonus were not re-read from a spell page this run.",
+    "_date": "2026-12-06"
    }
   ],
   "sources": [
@@ -26896,6 +26977,53 @@
     "href": "https://www.wowhead.com/forever/spell=1310897/voice-of-truth",
     "date": "2026-12-06",
     "note": "Tooltip and spell data, read 6 Dec via search excerpt"
+   },
+   {
+    "title": "Paladin overview video transcript Jason pasted",
+    "date": "2026-12-06",
+    "note": "Creator opinion, unofficial. No title or URL was given. Prot-relevant claims only; cross-checked against the feed and Wowhead item pages."
+   },
+   {
+    "title": "Wowhead Forever: Aegis of the Scarlet Commander",
+    "href": "https://www.wowhead.com/forever/item=7726/aegis-of-the-scarlet-commander",
+    "date": "2026-12-06",
+    "note": "Item 7726: requires 39, +7 Strength, +8 Stamina, 13 to 15 Holy damage on block, Mograine in SM Cathedral."
+   },
+   {
+    "title": "Wowhead Forever: Hand of Righteousness",
+    "href": "https://www.wowhead.com/forever/item=7721/hand-of-righteousness",
+    "date": "2026-12-06",
+    "note": "Item 7721: Whitemane mace, requires 39, +94 healing and +31 spell damage."
+   },
+   {
+    "title": "Wowhead Forever: Mograine's Might",
+    "href": "https://www.wowhead.com/forever/item=7723/mograines-might",
+    "date": "2026-12-06",
+    "note": "Item 7723 exists in Forever (Ret 2H the video preferred over Ravager)."
+   },
+   {
+    "title": "Wowhead Forever: The Desert Rose",
+    "href": "https://www.wowhead.com/forever/item=274648/the-desert-rose",
+    "date": "2026-12-06",
+    "note": "Item 274648; spell 1294646 is +7% mount speed in desert areas. Guides: drops from Sergeant Bly in Zul'Farrak, requires 42."
+   },
+   {
+    "title": "ConquestCapped Paladin mount guide",
+    "href": "https://conquestcapped.com/guides/wow-forever/wow-forever-paladin-mount/",
+    "date": "2026-12-06",
+    "note": "Updated 29 Nov 2026: Summon Warhorse at 40 (Forsaken quest, no fee); Summon Forsaken Charger at 60, 350 gold in fees plus materials."
+   },
+   {
+    "title": "ForG class mounts",
+    "href": "https://forg.gg/en/forever/tips/class-mounts",
+    "date": "2026-12-06",
+    "note": "Undead paladin level 40 is Summon Warhorse from Report to Danitha and A Paladin's Steed."
+   },
+   {
+    "title": "ConquestCapped Paladin AoE farming gear",
+    "href": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming-gear/",
+    "date": "2026-12-06",
+    "note": "Updated 3 Dec 2026: Aegis of the Scarlet Commander 13 to 15 Holy on block; Shield Specialization returns mana on a block."
    }
   ],
   "icon": "classicon_paladin",
@@ -27661,7 +27789,7 @@
    "spec": "Undead Protection Paladin, Wowhead 0/32/19 path",
    "level": 23,
    "level_source": "Game sync and osric.at_level, 6 Dec 2026. CHARS[4].level 23 matches.",
-   "coming_later": "Turn Undead at 24. Divine Shield at 34. Swift Judgement at 37 on the Wowhead path. Seal of Wisdom at 38 (mana when you do not need to taunt). Summon Warhorse at 40. Holy Shield at 42 on this path (Naga 12). Cleanse at 42 (replaces Purify). Hammer of Wrath at 44 and Holy Wrath at 50 stay click-only. Hammer of the Righteous at 40 stays off the main loop (shared cooldown with Holy Strike is wowfdb's reading, one source).",
+   "coming_later": "Turn Undead at 24. Divine Shield at 34. Swift Judgement at 37 on the Wowhead path. Seal of Wisdom at 38 (mana when you do not need to taunt). Summon Warhorse at 40. Holy Shield at 42 on this path (Naga 12). Cleanse at 42 (replaces Purify). Hammer of Wrath at 44 and Holy Wrath at 50 stay click-only. Hammer of the Righteous at 40 stays off the main loop (shared cooldown with Holy Strike is wowfdb's reading, one source). Carrot on a Stick (Zul'Farrak, Gahz'rilla quest, +3% mount speed) and The Desert Rose (Zul'Farrak, Sergeant Bly, +7% mount speed in deserts, requires 42) are trinkets from 40 and 42. Summon Warhorse at 40 is a short class quest, not the Forsaken Charger (that is the level 60 epic).",
    "rows": [
     {
      "name": "Righteous Fury",
@@ -27675,7 +27803,7 @@
     {
      "name": "Seal of Fury",
      "type": "buff",
-     "why": "Default tank seal from 10, 30 s. Holy damage per swing, absorb with a shield, and its Judgement taunts for 3 s from 10 yards. Forever: seals and Judgement stay up (Judgement does not consume the seal). Threat and absorb scale with the seal's Holy damage; the feed already notes Spell Power as a tank stat.",
+     "why": "Default tank seal from 10, 30 s. Holy damage per swing, absorb with a shield, and its Judgement taunts for 3 s from 10 yards. Forever: seals and Judgement stay up (Judgement does not consume the seal). Threat and absorb scale with the seal's Holy damage; the feed already notes Spell Power as a tank stat. A fast one-hander deals more of this Holy damage, because the proc does not scale with weapon speed the way Seal of Righteousness does (Paladin overview video, unofficial; agrees with Wowhead and wowfdb).",
      "action": "Keep it up whenever you tank. Press the Seal of Fury key; do not let the 30 s timer run out.",
      "from_level": 10,
      "icon": "spell_holy_sealoffury",
@@ -27684,7 +27812,7 @@
     {
      "name": "Retribution Aura",
      "type": "buff",
-     "why": "Default for leveling and most dungeons from 16: Holy damage back to every attacker. Devotion Aura if another Paladin already runs Retribution (auras do not stack). Concentration Aura from 22 when casters are taking pushback. Auras sit on the game's stance bar.",
+     "why": "Default for leveling and most dungeons from 16: Holy damage back to every attacker. Devotion Aura if another Paladin already runs Retribution (auras do not stack). Concentration Aura from 22 when casters are taking pushback. Auras sit on the game's stance bar. The same video: this is Prot's main uncapped AoE threat (any number of attackers) but the damage is low; Consecration hits harder and is limited to the first 4.",
      "action": "Leave Retribution on unless the group already has it or needs a resistance or Concentration Aura.",
      "from_level": 16,
      "icon": "spell_holy_auraoflight",
@@ -27693,11 +27821,21 @@
     {
      "name": "Blessing of Kings",
      "type": "buff",
-     "why": "From 20, lasts 1 hour. Foreverdb and Mobalytics: default on yourself. The default whenever you are unsure. Group blessings: Might on melee, Wisdom on mana users, Freedom on a rooted melee, Protection on a caster with aggro (never the tank).",
-     "action": "Keep Kings on yourself. In a group, assign one blessing per Paladin so they do not overwrite.",
+     "why": "From 20, lasts 1 hour. Foreverdb and Mobalytics: default on yourself. The default whenever you are unsure. Group blessings: Might on melee, Wisdom on mana users, Freedom on a rooted melee, Protection on a caster with aggro (never the tank). A Paladin overview video (unofficial) says run Blessing of Wisdom first while mana is tight, then swap to Kings for Prot once mana is comfortable.",
+     "action": "Keep Kings on yourself once mana is comfortable. Until then, Blessing of Wisdom is fine (Paladin overview video, unofficial). In a group, assign one blessing per Paladin so they do not overwrite.",
      "from_level": 20,
      "icon": "spell_magic_magearmor",
      "show": "icon"
+    },
+    {
+     "name": "Blessing of Wisdom",
+     "type": "buff",
+     "why": "From 14. Paladin overview video (unofficial): early on all three paladin specs, because mana is tight; swap to Kings for Prot once mana is comfortable. foreverdb and Mobalytics still default Kings from 20.",
+     "action": "Use it on yourself while mana is dropping. Swap to Kings when you have mana to spare. In a group, Wisdom still belongs on mana users who run dry.",
+     "from_level": 14,
+     "icon": "spell_holy_sealofwisdom",
+     "show": "list",
+     "note": "Early mana blessing; not a replacement of the Kings default in this feed."
     },
     {
      "name": "Judgement of Fury",
@@ -27711,7 +27849,7 @@
     {
      "name": "Judgement of the Crusader",
      "type": "debuff",
-     "why": "The Judgement of Seal of the Crusader: a Magic debuff that increases Holy damage the target takes, 40 s in Forever (foreverdb). Wowhead and ConquestCapped: only if the target will live 20 to 30 s or more, then swap back to Seal of Fury. Only one of your Judgement debuffs can be on a target at a time (Mobalytics).",
+     "why": "The Judgement of Seal of the Crusader: a Magic debuff that increases Holy damage the target takes, 40 s in Forever (foreverdb). Wowhead and ConquestCapped: only if the target will live 20 to 30 s or more, then swap back to Seal of Fury. Only one of your Judgement debuffs can be on a target at a time (Mobalytics). The debuff increases Holy damage the target takes from you and from anyone else who deals Holy damage (Paladin overview video, unofficial).",
      "action": "On a long fight, judge Crusader once, then go back to Seal of Fury and keep judging Fury.",
      "from_level": 12,
      "icon": "spell_holy_holysmite",
@@ -27729,17 +27867,27 @@
     {
      "name": "Redoubt",
      "type": "proc",
-     "why": "Protection talent on the Wowhead path at 22-26 (he is at Redoubt 2/5 at 23). 10% chance on a melee hit taken for more block chance for 10 s / 5 blocks (feed talent why).",
+     "why": "Protection talent on the Wowhead path at 22-26 (he is at Redoubt 2/5 at 23). 10% chance on a melee hit taken for more block chance for 10 s / 5 blocks (feed talent why). The feed talent why is +30% block. A Paladin overview video (unofficial): Holy Shield plus Redoubt up is 60% extra block chance, almost always two blocks on one target; Holy Shield's own bonus was not re-read this run.",
      "action": "No button. It should appear when you are being hit in melee; you do not press it.",
      "from_level": 22,
      "icon": "ability_defend",
      "show": "list"
     },
     {
+     "name": "Shield Specialization",
+     "type": "proc",
+     "why": "Protection talent. Icy Veins / the Wowhead-style path at 32-33 (2/2); Mobalytics tank-first at 20-21. Returns mana when you block (Paladin overview video, unofficial; Mobalytics: a percent of max mana). Exact percent was not re-read from a tooltip this run. Pairs with Holy Shield later.",
+     "action": "No button. Mana comes back when you block; you do not press it.",
+     "from_level": 33,
+     "icon": "inv_shield_06",
+     "show": "list",
+     "note": "Level 33 on the path this feed follows (Icy Veins 32-33). Mobalytics takes it at 20-21."
+    },
+    {
      "name": "Consecration",
      "type": "cooldown",
-     "why": "Trained at 20, baseline in Forever. Full bonus damage on the first 4 enemies only. Core of pack threat. Skip it on a single mob (same mana, about a quarter of the damage). Spell Power helps it.",
-     "action": "Drop it under packs and stand in it. Hold it on a single target if mana is tight.",
+     "why": "Trained at 20, baseline in Forever. Full bonus damage on the first 4 enemies only. Core of pack threat. Skip it on a single mob (same mana, about a quarter of the damage). Spell Power helps it. Paladin overview video (unofficial): keep it in the rotation on packs of 2 or more, not only big pulls.",
+     "action": "Drop it under packs of 2 or more and stand in it. Hold it on a single target if mana is tight.",
      "from_level": 20,
      "icon": "spell_holy_innerfire",
      "show": "icon"
@@ -27865,7 +28013,7 @@
     {
      "name": "Swift Judgement",
      "type": "cooldown",
-     "why": "Talent on the Wowhead, Timesaver and Icy Veins 0/32/19 path at 37 (Mobalytics at 25). Second taunt on its own cooldown, no mana, does not consume the seal.",
+     "why": "Talent on the Wowhead, Timesaver and Icy Veins 0/32/19 path at 37 (Mobalytics at 25). Second taunt on its own cooldown, no mana, does not consume the seal The video: 1 minute cooldown, no mana, and it also taunts (unofficial on the exact cooldown).",
      "action": "Use it on a loose mob, or right after a resisted Judgement taunt.",
      "from_level": 37,
      "icon": "spell_holy_righteousfury",
@@ -27875,11 +28023,29 @@
     {
      "name": "Holy Shield",
      "type": "cooldown",
-     "why": "Protection 21-point talent: level 42 on the Wowhead 0/32/19 path (the one this feed follows), or 30 if you go Protection first. Icy Veins, Wowhead, ConquestCapped and Mobalytics all put it in the tank loop. plate_plan: it takes Naga 12 at 42.",
+     "why": "Protection 21-point talent: level 42 on the Wowhead 0/32/19 path (the one this feed follows), or 30 if you go Protection first. Icy Veins, Wowhead, ConquestCapped and Mobalytics all put it in the tank loop. plate_plan: it takes Naga 12 at 42 Paladin overview video (unofficial): with Redoubt up this is 60% extra block chance, almost always two blocks on a single target; at higher levels the creator needed two blocks to repay its mana, and had four charges. Charge count and the spell's own block bonus were not re-read from a spell page this run.",
      "action": "Once you have it, press it on cooldown, even just before the pull.",
      "from_level": 42,
      "icon": "spell_holy_blessingofprotection",
      "show": "icon"
+    },
+    {
+     "name": "Carrot on a Stick",
+     "type": "buff",
+     "why": "Zul'Farrak trinket from the Gahz'rilla quest: +3% mount speed (Classic/Forever guides; Paladin overview video, unofficial). Unique-equipped.",
+     "action": "Equip it in a trinket slot when you are mounted, if you want the extra speed.",
+     "from_level": 40,
+     "show": "list",
+     "note": "Quest requires 40. Not a combat buff."
+    },
+    {
+     "name": "The Desert Rose",
+     "type": "buff",
+     "why": "Zul'Farrak trinket from Sergeant Bly (Wowhead item 274648): +7% mount speed in desert areas. The video mentioned this trinket without naming it.",
+     "action": "Equip it in a trinket slot when you ride in Tanaris or Silithus.",
+     "from_level": 42,
+     "show": "list",
+     "note": "Requires 42. Not a combat buff."
     }
    ]
   }
