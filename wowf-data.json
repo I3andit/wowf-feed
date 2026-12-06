@@ -23526,6 +23526,18 @@
   "feed_rows": [
    {
     "lead": "Dec 6",
+    "title": "Buff and cooldown watch lists added for all five characters",
+    "detail": "New top-level watch key, one list each for Corvin, Zanjiro, Kestrik, Drazhul and Osric: buffs to keep up, debuffs to keep on the target, procs to react to, and cooldowns to track. Compiled from the feed's rotations, trainer rows, racials and talent orders. Levels used: Zanjiro 34 (29 Nov screenshot), Kestrik 40 (28 Nov), Drazhul 21 (21 Nov), Osric 23 (6 Dec sync). Corvin's level was not confirmed in chat this week, so his rows are tagged by from_level only. The page does not draw this section yet.",
+    "meta": "From the feed's own rotations and trainers, 6 Dec 2026",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "Feed rotations, trainer rows, racials and talent orders in wowf-data.json, read 2026-12-06. Levels are last confirmed in the feed (gold fits, Osric at_level, trainer screenshot notes), not stale CHARS fallbacks.",
+    "_date": "2026-12-06"
+   },
+   {
+    "lead": "Dec 6",
     "title": "Osric: Seal of Fury macro uses Ctrl; Voice of Truth needs a button; Holy Shield is the 40-50 key",
     "detail": "The Seal of Fury / Righteous Fury macro now uses Ctrl, not Shift, because Shift + Naga 1-6 presses a different button on the plate. Flash of Light still uses Alt. Voice of Truth (already trained at 20) is a 6 second Silence and Interrupt immunity on a 3 minute cooldown: press it when casters interrupt you. It needs a button; click-only is enough. Judgement of the Crusader, Judgement of Command and Judgement of Fury are not separate keys; they are the Judgement effects of those seals (Judgement of Fury is the taunt). From 40 to 50, put Holy Shield on a key (Naga 12, pushing Seal of Righteousness to click-only). Leave Hammer of the Righteous, Hammer of Wrath and Holy Wrath off the main loop. The built-in plate stays; this is a plan, not a new osric.plate.",
     "meta": "foreverdb, Icy Veins (Nov 27), ConquestCapped (5 Dec), wowfdb, Wowhead spell pages, read 6 Dec 2026",
@@ -25173,11 +25185,11 @@
   }
  },
  "_meta": {
-  "version": 72,
-  "generated_at": "2026-12-06T13:19-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 73,
+  "generated_at": "2026-12-06T15:02-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: Osric plate follow-up after page/addon commit for the built-in bar. Seal/RF macro uses Ctrl. Built-in plate stays; plate_plan recommends Holy Shield on a key from 42."
+  "notes": "Dec 6: watch lists for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Page does not draw them yet. Levels are last confirmed in the feed."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -26937,6 +26949,939 @@
    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-rotation/ ; https://mobalytics.gg/wow-forever/classes/protection-paladin-guide ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://metabot.gg/en/wow-forever/abilities/paladin-hammer-of-the-righteous ; https://foreverdb.net/class/Paladin/talents",
    "_date": "2026-12-06",
    "_tag": "Unofficial, guides"
+  }
+ },
+ "watch": {
+  "title": "Buffs and cooldowns to watch",
+  "lead": "What each character should keep up, keep on the target, and watch for, at the last confirmed level in this feed. Every row is a spell, talent, racial or pet already in the rotations, trainer lists or racials. from_level is when he learns it (trainer or the talent order in this feed). show is a hint only: icon means it belongs on a tracker bar, list means check it when the situation comes up. The page does not draw this section yet.",
+  "_source": "Feed rotations, trainer rows, racials and talent orders in wowf-data.json, read 2026-12-06. Levels are last confirmed in the feed (gold fits, Osric at_level, trainer screenshot notes), not stale CHARS fallbacks.",
+  "_date": "2026-12-06",
+  "_tag": "Unofficial, compiled from the feed; Official tags on individual facts stay with those facts",
+  "C": {
+   "key": "C",
+   "name": "Corvin Ashmourne",
+   "spec": "Undead Warlock, Affliction now, Mobalytics Demonology respec at 26",
+   "level": null,
+   "level_source": "CHARS[1].level is 1, the page fallback only. The gold section says his current level is the game-sync field and was not confirmed in chat the week of Nov 30. Do not treat 1 as his real level. Rows use from_level so a later sync can hide what he has not learned yet.",
+   "coming_later": "Mobalytics Demonology respec at 26 (plan unchanged): Demonic Brand via Searing Pain, then Soul Link at 30, Felhunter trained at 30, Hellfire at 30, Howl of Terror at 40, Demonic Pact sacrifice patterns at 41, Death Coil at 42, Bane of Doom at 60. Rain of Fire is trained at 20 (Icy Veins dungeon AoE; not in Mobalytics' rotation).",
+   "rows": [
+    {
+     "name": "Demon Skin / Demon Armor",
+     "type": "buff",
+     "why": "Feed prep: keep it up. Demon Skin early; Demon Armor from 20 replaces it.",
+     "action": "Refresh whenever it falls off. Do this before you pull.",
+     "from_level": 1,
+     "icon": "spell_shadow_ragingscream",
+     "show": "icon",
+     "until_level": 20
+    },
+    {
+     "name": "Demon Armor",
+     "type": "buff",
+     "why": "Trained at 20; replaces Demon Skin. Keep it up.",
+     "action": "Refresh whenever it falls off.",
+     "from_level": 20,
+     "icon": "spell_shadow_ragingscream",
+     "show": "icon"
+    },
+    {
+     "name": "Imp",
+     "type": "buff",
+     "why": "Only demon until the level 10 Voidwalker quest. In groups before 20, Blood Pact Stamina.",
+     "action": "Quest the Imp at once and keep it attacking until 10, then swap as the plan says.",
+     "from_level": 1,
+     "icon": "spell_shadow_summonimp",
+     "show": "icon",
+     "until_level": 10
+    },
+    {
+     "name": "Voidwalker",
+     "type": "buff",
+     "why": "Level 10 class quest: holds mobs while you DoT. Official Nov 6: Voidwalker base health about +40. Official Nov 10: Imp, Voidwalker and Succubus/Incubus base health about +15%. Mobalytics plan uses it until 20; Icy Veins Affliction keeps it longer.",
+     "action": "Send it in first so it holds threat, until you move to the Succubus.",
+     "from_level": 10,
+     "icon": "spell_shadow_summonvoidwalker",
+     "show": "icon",
+     "until_level": 20
+    },
+    {
+     "name": "Succubus / Incubus",
+     "type": "buff",
+     "why": "Mobalytics: highest-damage demon and the leveling demon from 20. Keep her out of AoE in dungeons.",
+     "action": "Leave her out from 20 on this plan. Move her out of pack AoE.",
+     "from_level": 20,
+     "icon": "spell_shadow_summonsuccubus",
+     "show": "icon"
+    },
+    {
+     "name": "Corruption",
+     "type": "debuff",
+     "why": "Keep it up on mobs that live (quest and dungeon rotations). Press it near the end of the Immolate cast so the queue fires it right after (Crix, Nov 20).",
+     "action": "Refresh it before it drops on any target that will live.",
+     "from_level": 4,
+     "icon": "spell_shadow_abominationexplosion",
+     "show": "icon"
+    },
+    {
+     "name": "Immolate",
+     "type": "debuff",
+     "why": "One of the two early workhorse DoTs; keep it up on mobs that live. After the 26 respec, do not open with it before Demonic Brand: its burst is what uses the Brand stacks (feed demo quest tip).",
+     "action": "Keep it ticking on durable mobs and bosses.",
+     "from_level": 1,
+     "icon": "spell_fire_immolation",
+     "show": "icon"
+    },
+    {
+     "name": "Bane of Agony",
+     "type": "debuff",
+     "why": "From 8. Low threat, good for pulling the next mob. In dungeons, on several mobs in the pack.",
+     "action": "Keep it up; in packs, spread it while you move in.",
+     "from_level": 8,
+     "icon": "spell_shadow_curseofsargeras",
+     "show": "icon"
+    },
+    {
+     "name": "Curse of the Elements",
+     "type": "debuff",
+     "why": "From 20: up to 10% more spell damage taken (by rank), if the target will not die right away. Crix's Nov 20 order casts it after Immolate. Only one curse at a time.",
+     "action": "Use it on longer fights. Curse of Weakness (4) is the low-level pick on mobs that hit hard.",
+     "from_level": 20,
+     "icon": "spell_shadow_chilltouch",
+     "show": "icon"
+    },
+    {
+     "name": "Searing Pain (Demonic Brand)",
+     "type": "debuff",
+     "why": "After the Mobalytics Demonology respec at 26: Searing Pain plus a /petattack macro brands the pet's target. Watch the Brand timer and stacks and recast when it is used up. In dungeons, brand a high-health mob, preferably the tank's target, and re-brand if the Succubus would rip threat.",
+     "action": "Respec at 26, then keep Brand up on the pet's target.",
+     "from_level": 26,
+     "icon": "spell_fire_soulburn",
+     "show": "icon"
+    },
+    {
+     "name": "Touch of the Grave",
+     "type": "proc",
+     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Osric's card (same racial) gives a 20% chance to drain, at most once every 15 s, from Mobalytics; those numbers are unofficial.",
+     "action": "No button. Do not expect it to proc on rooted or crowd-controlled targets.",
+     "from_level": 1,
+     "icon": "spell_shadow_lifedrain",
+     "show": "icon"
+    },
+    {
+     "name": "Fear",
+     "type": "cooldown",
+     "why": "Trained at 8. Your hard crowd control.",
+     "action": "Use it on an extra mob or a runner. It is not an interrupt.",
+     "from_level": 8,
+     "icon": "spell_shadow_possession",
+     "show": "list"
+    },
+    {
+     "name": "Life Tap",
+     "type": "cooldown",
+     "why": "From 6. Convert health to mana. With Demonic Energies (on the post-26 plan) it also feeds the demon's mana.",
+     "action": "Only when you have health to spare, or when a healer has you covered in a dungeon.",
+     "from_level": 6,
+     "icon": "spell_shadow_burningspirit",
+     "show": "list"
+    },
+    {
+     "name": "Healthstone",
+     "type": "cooldown",
+     "why": "Create Healthstone from 10. Dungeon prep: offer stones to the group. Mid-AoE heal when Hellfire is out (from 30).",
+     "action": "Keep one in your bags. Use it when you would otherwise die or during Hellfire.",
+     "from_level": 10,
+     "icon": "inv_stone_04",
+     "show": "icon"
+    },
+    {
+     "name": "Soulstone",
+     "type": "cooldown",
+     "why": "Create Soulstone from 18.",
+     "action": "In dungeons, Soulstone the healer before the run.",
+     "from_level": 18,
+     "icon": "spell_shadow_soulgem",
+     "show": "icon"
+    },
+    {
+     "name": "Will of the Forsaken",
+     "type": "cooldown",
+     "why": "Undead racial: breaks fear, charm and sleep. The feed does not publish a cooldown number on Corvin's card.",
+     "action": "Press it when you are feared, charmed or slept.",
+     "from_level": 1,
+     "icon": "spell_shadow_raisedead",
+     "show": "icon"
+    },
+    {
+     "name": "Cannibalize",
+     "type": "cooldown",
+     "why": "Undead racial: health and up to 35% mana (Corvin's card). Stand still on a Humanoid or Undead corpse.",
+     "action": "Use it between pulls instead of eating or drinking when a corpse is available.",
+     "from_level": 1,
+     "icon": "ability_racial_cannibalize",
+     "show": "list"
+    },
+    {
+     "name": "Hellfire",
+     "type": "cooldown",
+     "why": "Trained at 30. Dungeon AoE once the tank has threat; it damages you and pulls a lot of threat.",
+     "action": "Stand a few yards from the pack after the tank has it. Have a Healthstone ready.",
+     "from_level": 30,
+     "icon": "spell_fire_incinerate",
+     "show": "list"
+    },
+    {
+     "name": "Soul Link",
+     "type": "buff",
+     "why": "Demonology talent on the Mobalytics respec path, from 30 in the rotation (reapply after changing demons).",
+     "action": "Turn it on after the 26 respec once you have the talent, and recast it when you swap pets.",
+     "from_level": 30,
+     "icon": "spell_shadow_gathershadows",
+     "show": "icon"
+    },
+    {
+     "name": "Demonic Sacrifice / Demonic Pact",
+     "type": "buff",
+     "why": "From 41 with Demonic Pact: sacrifice the Imp, then Succubus, and the 15% Shadow damage buff stays. Hellfire packs (Crix, Nov 20): sacrifice the Succubus (+15% Fire) and fight with the Imp for 25% Fire; swap back for 25% Shadow on bosses.",
+     "action": "This is a later Demonology tool, not something to track before 41.",
+     "from_level": 41,
+     "icon": "spell_shadow_psychicscream",
+     "show": "icon"
+    }
+   ]
+  },
+  "V": {
+   "key": "V",
+   "name": "Zanjiro Tidetusk",
+   "spec": "Troll Enhancement Shaman",
+   "level": 34,
+   "level_source": "Last confirmed level 34 (Jason Training screenshot, 29 Nov 2026). CHARS[0].level 25 is a stale fallback.",
+   "coming_later": "Maelstrom Weapon: Icy Veins spends the first point at 43 (Lightning Bolt free and instant at 5 stacks); Nicktew spends one point at 35. The feed calls both a guide plan, not his learned state. Water Shield at 46 on the Icy Veins order (replaces Lightning Shield). Grace of Air Totem at 42. Lava Burst rank 2 is on the trainer at 40. Mana Tide is on the trainer at 38.",
+   "rows": [
+    {
+     "name": "Windfury Weapon",
+     "type": "buff",
+     "why": "Main-hand imbue from 30. Icy Veins (Nov 21, re-read Nov 29): 20% per swing for two extra hits, lasts one hour, always on. Official Nov 10: it stacks with Windfury Totem.",
+     "action": "Keep it on your weapon. Recast when the hour is up. No Rockbiter in dungeons (Mobalytics).",
+     "from_level": 30,
+     "icon": "spell_nature_cyclone",
+     "show": "icon"
+    },
+    {
+     "name": "Lightning Shield",
+     "type": "buff",
+     "why": "Feed dungeon prep: keep it up. Quest prep: refresh between pulls. Water Shield replaces it only at 46 on the Icy Veins order, not yet.",
+     "action": "Refresh before you pull, and between pulls.",
+     "from_level": 8,
+     "icon": "spell_nature_lightningshield",
+     "show": "icon"
+    },
+    {
+     "name": "Strength of Earth Totem",
+     "type": "buff",
+     "why": "Earth totem for melee groups (dungeon prep, from 10). The Earth slot stays Strength of Earth; Grace of Air is 42.",
+     "action": "Drop it for melee groups and refresh when it dies or you move.",
+     "from_level": 10,
+     "icon": "spell_nature_strengthofearthtotem02",
+     "show": "icon"
+    },
+    {
+     "name": "Windfury Totem",
+     "type": "buff",
+     "why": "Air totem from 32 when the group has other melee. Official Nov 10: works with your own Windfury Weapon. Official Nov 16: the totem's extra attacks respect armor and have an internal cooldown. Official Nov 17: Flurry no longer loses stacks when those attacks land.",
+     "action": "Put it in the Air slot of Call of the Ancestors (dungeon preset), not on a Naga button. Refresh with the group.",
+     "from_level": 32,
+     "icon": "spell_nature_windfury",
+     "show": "icon"
+    },
+    {
+     "name": "Searing Totem",
+     "type": "buff",
+     "why": "Fire totem from 10. Nicktew: Searing from 10; Magma only from 26, and only on 3 or more long-lived enemies with spare mana.",
+     "action": "Drop Searing for most pulls. Use Magma only on durable packs.",
+     "from_level": 10,
+     "icon": "spell_fire_searingtotem",
+     "show": "icon"
+    },
+    {
+     "name": "Flame Shock",
+     "type": "debuff",
+     "why": "Fire DoT from 10. Icy Veins alternates Flame and Earth Shock. Nicktew: skip Flame Shock if you need the shared Shock cooldown for an interrupt.",
+     "action": "Keep it ticking in groups unless you are holding the Shock cooldown for a kick.",
+     "from_level": 10,
+     "icon": "spell_fire_flameshock",
+     "show": "icon"
+    },
+    {
+     "name": "Improved Stormstrike reset",
+     "type": "proc",
+     "why": "Stormstrike is the main strike (Icy Veins order: talent around 25; Improved Stormstrike follows, around 31). The quest rotation says to react to Improved Stormstrike resets. Official Nov 10: Stormstrike is 100% weapon damage on an 8 s cooldown (was 150% on 6 s).",
+     "action": "Press Stormstrike on cooldown, and again when Improved Stormstrike resets it. In-combat mana from that talent is in the feed too.",
+     "from_level": 25,
+     "icon": "ability_shaman_stormstrike",
+     "show": "icon",
+     "note": "Talent levels follow the Icy Veins order in the feed, without Legacy Talented. Not a screenshot of his current talents."
+    },
+    {
+     "name": "Flurry",
+     "type": "proc",
+     "why": "Enhancement talent on the Icy Veins order (ranks around the mid-20s). Official Nov 17: Flurry no longer loses stacks when Windfury Totem attacks land.",
+     "action": "No extra button. Watch that it is actually stacking; it is a swing-speed buff after crits.",
+     "from_level": 25,
+     "icon": "spell_nature_bloodlust",
+     "show": "icon",
+     "note": "Exact rank at 34 is not confirmed in a screenshot."
+    },
+    {
+     "name": "Stormstrike",
+     "type": "cooldown",
+     "why": "Main melee strike. Official Nov 10: 8 s cooldown.",
+     "action": "Press it on cooldown in questing and dungeons.",
+     "from_level": 25,
+     "icon": "ability_shaman_stormstrike",
+     "show": "icon"
+    },
+    {
+     "name": "Earth Shock",
+     "type": "cooldown",
+     "why": "From 4. On cooldown for damage; it also interrupts. Frost Shock (20) instead if threat is an issue. Shocks share a cooldown (Nicktew).",
+     "action": "Use it for damage, or hold it to interrupt an important cast.",
+     "from_level": 4,
+     "icon": "spell_nature_earthshock",
+     "show": "icon"
+    },
+    {
+     "name": "Fire Nova",
+     "type": "cooldown",
+     "why": "From 12, off your Fire totem, on packs.",
+     "action": "Press it on 3 or more with a Fire totem down and spare mana.",
+     "from_level": 12,
+     "icon": "spell_fire_sealoffire",
+     "show": "list"
+    },
+    {
+     "name": "Chain Lightning",
+     "type": "cooldown",
+     "why": "Learned at 32. Official Nov 2: 2.5 s cast in Forever. The feed says do not assume Maelstrom Weapon affects it.",
+     "action": "Use it on packs. Maelstrom Weapon is not on the default Icy Veins order until 43.",
+     "from_level": 32,
+     "icon": "spell_nature_lightning",
+     "show": "list"
+    },
+    {
+     "name": "Grounding Totem",
+     "type": "cooldown",
+     "why": "Trained at 30. A pulse that can eat a spell aimed at the party.",
+     "action": "Drop it when a caster is targeting you or an ally with a dangerous spell.",
+     "from_level": 30,
+     "icon": "spell_nature_groundingtotem",
+     "show": "icon"
+    },
+    {
+     "name": "Ghost Wolf",
+     "type": "cooldown",
+     "why": "Trained at 20. Travel between packs.",
+     "action": "Use it to move; Improved Ghost Wolf is on the Icy Veins order after Stormstrike.",
+     "from_level": 20,
+     "icon": "spell_nature_spiritwolf",
+     "show": "list"
+    },
+    {
+     "name": "Berserking",
+     "type": "cooldown",
+     "why": "Troll racial. Official: +10% attack and casting speed for 15 s, flat, no low-health scaling. 3 min cooldown: Unofficial, client data.",
+     "action": "Press it on elites and tough packs.",
+     "from_level": 1,
+     "icon": "racial_troll_berserk",
+     "show": "icon"
+    },
+    {
+     "name": "Rapid Regeneration",
+     "type": "cooldown",
+     "why": "Troll racial. Official: regenerate 50% of max health over time. Unofficial, client: 6 s channel, 3 min cooldown; any movement, action or damage cancels it.",
+     "action": "Use it between pulls instead of eating, standing still.",
+     "from_level": 1,
+     "icon": "spell_nature_regenerate",
+     "show": "list"
+    }
+   ]
+  },
+  "K": {
+   "key": "K",
+   "name": "Kestrik Galecrest",
+   "spec": "Skyborne Feral Druid, cat / bear / caster",
+   "level": 40,
+   "level_source": "Last confirmed level 40 (Jason, 28 Nov 2026). CHARS[2].level 22 is a stale fallback.",
+   "coming_later": "Barkskin is trained at 44. Dire Bear Form is trained at 40 (already in range). Gift of the Wild is 50. Insect Swarm, Hurricane and Wild Growth only if those Restoration or Balance talents are taken; they are not on the main Feral leveling orders in this feed.",
+   "rows": [
+    {
+     "name": "Mark of the Wild",
+     "type": "buff",
+     "why": "Always on in every Feral and caster prep in the feed. F1 on his board.",
+     "action": "Keep it on yourself and the group. Refresh when it fades.",
+     "from_level": 1,
+     "icon": "spell_nature_regeneration",
+     "show": "icon"
+    },
+    {
+     "name": "Thorns",
+     "type": "buff",
+     "why": "Always on from 6. Ctrl + F1 on his board.",
+     "action": "Keep it on yourself, and on the tank in a group.",
+     "from_level": 6,
+     "icon": "spell_nature_thorns",
+     "show": "icon"
+    },
+    {
+     "name": "Omen of Clarity",
+     "type": "proc",
+     "why": "Trained at 20 as a passive. Clearcasting after a swing or spell; the feed lists it on the trainer row, not a separate rotation step.",
+     "action": "No button. Spend the clearcast on a heavy ability (Shred, Starfire, a heal) when it shows.",
+     "from_level": 20,
+     "icon": "spell_nature_crystalball",
+     "show": "icon",
+     "note": "The feed does not describe the proc window; treat the name as trained and watch for the buff."
+    },
+    {
+     "name": "Leader of the Pack",
+     "type": "buff",
+     "why": "Feral talent on both Icy Veins and Mobalytics leveling orders, around level 30 (21 talent points).",
+     "action": "Passive in Cat or Bear. Stay in a form if the group is relying on the crit buff.",
+     "from_level": 30,
+     "icon": "spell_nature_unyeildingstamina",
+     "show": "list",
+     "note": "Talent level follows the orders in the feed, not a talent screenshot."
+    },
+    {
+     "name": "Faerie Fire",
+     "type": "debuff",
+     "why": "From 18, in Cat, Bear and the pull. Costs nothing in a form. On the tank's target in a dungeon.",
+     "action": "Apply it to the target you or the tank are hitting, and refresh if it drops on a long fight.",
+     "from_level": 18,
+     "icon": "spell_nature_faeriefire",
+     "show": "icon"
+    },
+    {
+     "name": "Rake",
+     "type": "debuff",
+     "why": "Cat bleed from 24. Dungeon rotation: keep the bleed up on bosses.",
+     "action": "Refresh Rake on bosses and long fights before it falls off.",
+     "from_level": 24,
+     "icon": "ability_druid_disembowel",
+     "show": "icon"
+    },
+    {
+     "name": "Rip",
+     "type": "debuff",
+     "why": "Cat bleed finisher from 20, in the quest and dungeon rotations.",
+     "action": "Spend combo points on Rip on targets that will live long enough for the bleed.",
+     "from_level": 20,
+     "icon": "ability_ghoulfrenzy",
+     "show": "icon"
+    },
+    {
+     "name": "Lacerate",
+     "type": "debuff",
+     "why": "Bear threat bleed. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Icy Veins takes it; Mobalytics (yumytv) skips it.",
+     "action": "If you took the talent, stack it to 5 on bosses. If you followed Mobalytics, you may not have it.",
+     "from_level": 25,
+     "icon": "ability_druid_lacerate",
+     "show": "icon",
+     "note": "Unconfirmed which Feral path he is on today."
+    },
+    {
+     "name": "Demoralizing Roar",
+     "type": "debuff",
+     "why": "Bear, from 10. On melee mobs; skip it on casters.",
+     "action": "Keep it up on melee packs when you are in Bear.",
+     "from_level": 10,
+     "icon": "ability_druid_demoralizingroar",
+     "show": "icon"
+    },
+    {
+     "name": "Enrage",
+     "type": "cooldown",
+     "why": "Bear from 12. Starting Rage: press the Bear key a second time, or before the pull in a dungeon.",
+     "action": "Use it as you shift into Bear, or just before the pull.",
+     "from_level": 12,
+     "icon": "ability_druid_enrage",
+     "show": "list"
+    },
+    {
+     "name": "Feral Charge",
+     "type": "cooldown",
+     "why": "Talent on both Feral leveling orders, first available around 20 (11 talent points).",
+     "action": "Use it to close a gap in Bear (and in Cat if the build allows).",
+     "from_level": 20,
+     "icon": "ability_hunter_pet_bear",
+     "show": "list"
+    },
+    {
+     "name": "Dash",
+     "type": "cooldown",
+     "why": "Cat speed from 26.",
+     "action": "Use it to catch a runner or close a gap.",
+     "from_level": 26,
+     "icon": "ability_druid_dash",
+     "show": "list"
+    },
+    {
+     "name": "Bash",
+     "type": "cooldown",
+     "why": "Bear stun from 14. The closest thing to an interrupt in that form.",
+     "action": "Stun a caster or a dangerous add.",
+     "from_level": 14,
+     "icon": "inv_misc_monsterclaw_03",
+     "show": "icon"
+    },
+    {
+     "name": "Growl / Challenging Roar",
+     "type": "cooldown",
+     "why": "Growl from 10 (single-target taunt). Challenging Roar from 28 (AoE taunt).",
+     "action": "Growl the loose mob. Challenging Roar when several leave you.",
+     "from_level": 10,
+     "icon": "ability_physical_taunt",
+     "show": "icon"
+    },
+    {
+     "name": "Frenzied Regeneration",
+     "type": "cooldown",
+     "why": "Bear heal from 36.",
+     "action": "Press it when you are low in Bear and have Rage.",
+     "from_level": 36,
+     "icon": "ability_bullrush",
+     "show": "icon"
+    },
+    {
+     "name": "Primal Bite",
+     "type": "cooldown",
+     "why": "New Feral talent. Icy Veins spends the level 40 point on it (feed: Naga Bear 9). Mobalytics' listed order in this feed does not take it in the first 51 points.",
+     "action": "If you took Icy Veins, it is on the Bear bar now. If you followed Mobalytics, you may not have it.",
+     "from_level": 40,
+     "icon": "inv_misc_monsterfang_01",
+     "show": "icon",
+     "note": "Path unconfirmed."
+    },
+    {
+     "name": "Shifting Power",
+     "type": "cooldown",
+     "why": "In the Cat rotation from 40. On the Icy Veins order it is the point after Primal Bite (level 41). On Mobalytics it is the level 40 point.",
+     "action": "Use it as the rotation says once you have the talent.",
+     "from_level": 40,
+     "icon": "spell_nature_wispsplode",
+     "show": "list",
+     "note": "Icy Veins: next point after 40. Mobalytics: at 40."
+    },
+    {
+     "name": "Innervate",
+     "type": "cooldown",
+     "why": "Trained at 40. Caster and dungeon utility; on Shift + Naga 2 in the keybind review.",
+     "action": "Use it on the healer, or on yourself if you are the one going out of mana.",
+     "from_level": 40,
+     "icon": "spell_nature_lightning",
+     "show": "icon"
+    },
+    {
+     "name": "Rebirth",
+     "type": "cooldown",
+     "why": "In-combat res from 20.",
+     "action": "Battle-res the healer or a key damage dealer after a death.",
+     "from_level": 20,
+     "icon": "spell_nature_reincarnation",
+     "show": "icon"
+    },
+    {
+     "name": "Tranquility",
+     "type": "cooldown",
+     "why": "Group heal from 30. A long channel.",
+     "action": "Use it when several people are low and you can stand still.",
+     "from_level": 30,
+     "icon": "spell_nature_tranquility",
+     "show": "list"
+    },
+    {
+     "name": "Prowl",
+     "type": "cooldown",
+     "why": "Cat stealth from 20. Press the Cat key twice: Cat Form, then Prowl. Open with Shred until 32, Ravage from 32.",
+     "action": "Stealth before the pull when you can get behind the target.",
+     "from_level": 20,
+     "icon": "ability_ambush",
+     "show": "list"
+    },
+    {
+     "name": "Hibernate",
+     "type": "cooldown",
+     "why": "From 18, sleeps a beast or dragonkin. Ctrl on the Roots key.",
+     "action": "Sleep an extra beast or dragonkin in a pack.",
+     "from_level": 18,
+     "icon": "spell_nature_sleep",
+     "show": "list"
+    },
+    {
+     "name": "Skysight",
+     "type": "cooldown",
+     "why": "Skyborne racial. Official: +15% movement speed for 15 s; at an elemental convergence it also grants Charged for 1 hour, which makes it +30%; Charged lasts through death and drops when you enter a raid. Castable while moving. 2 min cooldown: Unofficial, client. The client tooltip says 30 s and mounted speed too, where Blizzard's notes say 15 s: both kept until checked in game.",
+     "action": "Use it to travel. At a convergence, get Charged first when you can.",
+     "from_level": 1,
+     "icon": "spell_nature_eyeofthestorm",
+     "show": "list"
+    },
+    {
+     "name": "Walk on Air",
+     "type": "cooldown",
+     "why": "Skyborne racial. Official: glide downward for 10 s while you steer. 90 s cooldown (was 2 min, Official Oct 15). Usable without leaving Cat or Bear Form (druid deep dive).",
+     "action": "Use it to avoid fall damage or to cross a gap, including in form.",
+     "from_level": 1,
+     "icon": "spell_frost_windwalkon",
+     "show": "list"
+    }
+   ]
+  },
+  "D": {
+   "key": "D",
+   "name": "Drazhul Fellbrand",
+   "spec": "Orc Warlock, Affliction until the Mobalytics Demonology respec at 26",
+   "level": 21,
+   "level_source": "Last confirmed level 21 (Jason, 21 Nov 2026). Same as CHARS[3].level.",
+   "coming_later": "Mobalytics Demonology respec at 26: Searing Pain applies Demonic Brand (watch the timer). Soul Link, Felhunter and Hellfire at 30. Howl of Terror at 40. Demonic Pact sacrifice patterns at 41. Death Coil at 42. Command is a passive (+5% pet damage; Official Nov 6 stopped some pet abilities benefiting too much). Hardiness is a passive stun reduction.",
+   "rows": [
+    {
+     "name": "Demon Armor",
+     "type": "buff",
+     "why": "Trained at 20; replaces Demon Skin. Keep it up (same warlock prep as Corvin).",
+     "action": "Refresh whenever it falls off, before you pull.",
+     "from_level": 20,
+     "icon": "spell_shadow_ragingscream",
+     "show": "icon"
+    },
+    {
+     "name": "Succubus / Incubus",
+     "type": "buff",
+     "why": "Mobalytics: the leveling demon from 20. Official Nov 10: about +15% base health. He is 21, so this is the current pet on that plan. Icy Veins Affliction would still use the Voidwalker; both are in the feed.",
+     "action": "Leave her out unless you need the Voidwalker to tank. Keep her out of AoE.",
+     "from_level": 20,
+     "icon": "spell_shadow_summonsuccubus",
+     "show": "icon"
+    },
+    {
+     "name": "Corruption",
+     "type": "debuff",
+     "why": "Keep it up. Queue it at the end of Immolate (Crix, Nov 20).",
+     "action": "Refresh it on every target that will live.",
+     "from_level": 4,
+     "icon": "spell_shadow_abominationexplosion",
+     "show": "icon"
+    },
+    {
+     "name": "Immolate",
+     "type": "debuff",
+     "why": "Workhorse DoT. Keep it up on mobs that live.",
+     "action": "Refresh it with Corruption on durable targets. Wand to finish until 26 (Crix, Nov 20: wand levels 1-25).",
+     "from_level": 1,
+     "icon": "spell_fire_immolation",
+     "show": "icon"
+    },
+    {
+     "name": "Bane of Agony",
+     "type": "debuff",
+     "why": "From 8. Low threat, good for pulling the next mob.",
+     "action": "Keep it up as you start a fight.",
+     "from_level": 8,
+     "icon": "spell_shadow_curseofsargeras",
+     "show": "icon"
+    },
+    {
+     "name": "Curse of the Elements",
+     "type": "debuff",
+     "why": "From 20, if the target will not die right away. Only one curse at a time. Curse of Weakness is the low-level pick on hard-hitting mobs.",
+     "action": "Use Elements on longer fights; Weakness when you are getting hit hard.",
+     "from_level": 20,
+     "icon": "spell_shadow_chilltouch",
+     "show": "icon"
+    },
+    {
+     "name": "Fear",
+     "type": "cooldown",
+     "why": "Trained at 8.",
+     "action": "Fear an extra mob or a runner.",
+     "from_level": 8,
+     "icon": "spell_shadow_possession",
+     "show": "list"
+    },
+    {
+     "name": "Life Tap",
+     "type": "cooldown",
+     "why": "From 6. After the 26 respec, Demonic Energies also feeds the demon's mana.",
+     "action": "Tap only with health to spare.",
+     "from_level": 6,
+     "icon": "spell_shadow_burningspirit",
+     "show": "list"
+    },
+    {
+     "name": "Healthstone",
+     "type": "cooldown",
+     "why": "From 10. Create Healthstone R2 is at 22, one level away.",
+     "action": "Keep one in your bags.",
+     "from_level": 10,
+     "icon": "inv_stone_04",
+     "show": "icon"
+    },
+    {
+     "name": "Soulstone",
+     "type": "cooldown",
+     "why": "From 18.",
+     "action": "In a dungeon, Soulstone the healer.",
+     "from_level": 18,
+     "icon": "spell_shadow_soulgem",
+     "show": "icon"
+    },
+    {
+     "name": "Blood Fury",
+     "type": "cooldown",
+     "why": "Orc racial. Official Oct 27, repeated Nov 2: +10% Attack Power and Spell Power for 15 s, instant, 2 min cooldown (was 3 min). No Classic healing penalty. Press it with Demonic Brand up on elites and dangerous pulls (his card; Brand itself is after the 26 respec).",
+     "action": "Press it on elites and dangerous pulls. Until 26 there is no Brand yet; still use it on those pulls.",
+     "from_level": 1,
+     "icon": "racial_orc_berserkerstrength",
+     "show": "icon"
+    },
+    {
+     "name": "Shatter Curse",
+     "type": "cooldown",
+     "why": "Orc racial, new in Forever: instantly removes all Curses and Banes on you and cuts magic damage taken by 5% for 8 s, 3 min cooldown. Unofficial, client data (client 71037 / 70888).",
+     "action": "Press it when you are cursed or taking heavy magic damage.",
+     "from_level": 1,
+     "icon": "spell_nature_removecurse",
+     "show": "icon"
+    }
+   ]
+  },
+  "P": {
+   "key": "P",
+   "name": "Osric Palebrand",
+   "spec": "Undead Protection Paladin, Wowhead 0/32/19 path",
+   "level": 23,
+   "level_source": "Game sync and osric.at_level, 6 Dec 2026. CHARS[4].level 23 matches.",
+   "coming_later": "Turn Undead at 24. Divine Shield at 34. Swift Judgement at 37 on the Wowhead path. Seal of Wisdom at 38 (mana when you do not need to taunt). Summon Warhorse at 40. Holy Shield at 42 on this path (Naga 12). Cleanse at 42 (replaces Purify). Hammer of Wrath at 44 and Holy Wrath at 50 stay click-only. Hammer of the Righteous at 40 stays off the main loop (shared cooldown with Holy Strike is wowfdb's reading, one source).",
+   "rows": [
+    {
+     "name": "Righteous Fury",
+     "type": "buff",
+     "why": "From 10, 30 min. Tanks keep it up, and solo too with Improved Righteous Fury (later on the Wowhead path). The current live bonus is in the feed as 33% threat plus 90% more from Holy, with a Dec 4-7 change to 80% announced and not confirmed live as of Dec 6 11:30 AM ET.",
+     "action": "Check it before every pull. Recast if it is missing. Ctrl-press the Seal of Fury macro.",
+     "from_level": 10,
+     "icon": "spell_holy_sealoffury",
+     "show": "icon"
+    },
+    {
+     "name": "Seal of Fury",
+     "type": "buff",
+     "why": "Default tank seal from 10, 30 s. Holy damage per swing, absorb with a shield, and its Judgement taunts for 3 s from 10 yards. Forever: seals and Judgement stay up (Judgement does not consume the seal). Threat and absorb scale with the seal's Holy damage; the feed already notes Spell Power as a tank stat.",
+     "action": "Keep it up whenever you tank. Press the Seal of Fury key; do not let the 30 s timer run out.",
+     "from_level": 10,
+     "icon": "spell_holy_sealoffury",
+     "show": "icon"
+    },
+    {
+     "name": "Retribution Aura",
+     "type": "buff",
+     "why": "Default for leveling and most dungeons from 16: Holy damage back to every attacker. Devotion Aura if another Paladin already runs Retribution (auras do not stack). Concentration Aura from 22 when casters are taking pushback. Auras sit on the game's stance bar.",
+     "action": "Leave Retribution on unless the group already has it or needs a resistance or Concentration Aura.",
+     "from_level": 16,
+     "icon": "spell_holy_auraoflight",
+     "show": "icon"
+    },
+    {
+     "name": "Blessing of Kings",
+     "type": "buff",
+     "why": "From 20, lasts 1 hour. Foreverdb and Mobalytics: default on yourself. The default whenever you are unsure. Group blessings: Might on melee, Wisdom on mana users, Freedom on a rooted melee, Protection on a caster with aggro (never the tank).",
+     "action": "Keep Kings on yourself. In a group, assign one blessing per Paladin so they do not overwrite.",
+     "from_level": 20,
+     "icon": "spell_magic_magearmor",
+     "show": "icon"
+    },
+    {
+     "name": "Judgement of Fury",
+     "type": "debuff",
+     "why": "The Judgement of Seal of Fury: Holy damage and a 3 s taunt from 10 yards. Not a separate button; press Judgement (already on Naga 1 with Holy Strike). Do not spam it while off-tanking; swap off Seal of Fury first.",
+     "action": "Press Judgement on cooldown while Seal of Fury is up and you need the taunt or the damage.",
+     "from_level": 10,
+     "icon": "spell_holy_righteousfury",
+     "show": "icon"
+    },
+    {
+     "name": "Judgement of the Crusader",
+     "type": "debuff",
+     "why": "The Judgement of Seal of the Crusader: a Magic debuff that increases Holy damage the target takes, 40 s in Forever (foreverdb). Wowhead and ConquestCapped: only if the target will live 20 to 30 s or more, then swap back to Seal of Fury. Only one of your Judgement debuffs can be on a target at a time (Mobalytics).",
+     "action": "On a long fight, judge Crusader once, then go back to Seal of Fury and keep judging Fury.",
+     "from_level": 12,
+     "icon": "spell_holy_holysmite",
+     "show": "list"
+    },
+    {
+     "name": "Touch of the Grave",
+     "type": "proc",
+     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Mobalytics: 20% chance to drain, at most once every 15 s (unofficial numbers).",
+     "action": "No button. Do not count on it against rooted or crowd-controlled targets.",
+     "from_level": 1,
+     "icon": "spell_shadow_lifedrain",
+     "show": "list"
+    },
+    {
+     "name": "Redoubt",
+     "type": "proc",
+     "why": "Protection talent on the Wowhead path at 22-26 (he is at Redoubt 2/5 at 23). 10% chance on a melee hit taken for more block chance for 10 s / 5 blocks (feed talent why).",
+     "action": "No button. It should appear when you are being hit in melee; you do not press it.",
+     "from_level": 22,
+     "icon": "ability_defend",
+     "show": "list"
+    },
+    {
+     "name": "Consecration",
+     "type": "cooldown",
+     "why": "Trained at 20, baseline in Forever. Full bonus damage on the first 4 enemies only. Core of pack threat. Skip it on a single mob (same mana, about a quarter of the damage). Spell Power helps it.",
+     "action": "Drop it under packs and stand in it. Hold it on a single target if mana is tight.",
+     "from_level": 20,
+     "icon": "spell_holy_innerfire",
+     "show": "icon"
+    },
+    {
+     "name": "Holy Strike",
+     "type": "cooldown",
+     "why": "From 6, on cooldown in every Prot rotation in the feed.",
+     "action": "Press it every time it is ready, with Judgement (off the GCD) on the same key.",
+     "from_level": 6,
+     "icon": "spell_holy_crusaderstrike",
+     "show": "icon"
+    },
+    {
+     "name": "Hammer of Justice",
+     "type": "cooldown",
+     "why": "From 8. Closest thing to an interrupt: a stun on a caster or runner.",
+     "action": "Stun the caster or the runner. Mouseover macro is already in the feed.",
+     "from_level": 8,
+     "icon": "spell_holy_sealofmight",
+     "show": "icon"
+    },
+    {
+     "name": "Voice of Truth",
+     "type": "cooldown",
+     "why": "Trained at 20. Instant, 3 min cooldown, 6 s of Silence and Interrupt immunity. Press it when dungeon casters interrupt or silence you, or just before a heal that must land. Click-only on the built-in plate (feed v72 plate_plan).",
+     "action": "Save it for a kick or a silence, or for a heal that has to land.",
+     "from_level": 20,
+     "icon": "inv_misc_horn_03",
+     "show": "icon"
+    },
+    {
+     "name": "Divine Protection",
+     "type": "cooldown",
+     "why": "From 6. Immune for a short time but you cannot attack, so you lose threat. Shares Forbearance with Blessing of Protection, Divine Shield and Templar's Bulwark.",
+     "action": "Use it to survive a spike when you can afford not to hit. Almost never mid-tank if you would lose the pack.",
+     "from_level": 6,
+     "icon": "spell_holy_restoration",
+     "show": "icon"
+    },
+    {
+     "name": "Lay on Hands",
+     "type": "cooldown",
+     "why": "From 10. Full heal that drains your mana. 20 min cooldown in Forever (Mobalytics).",
+     "action": "Emergency heal on you or an ally. Mouseover macro is in the feed.",
+     "from_level": 10,
+     "icon": "spell_holy_layonhands",
+     "show": "icon"
+    },
+    {
+     "name": "Blessing of Protection",
+     "type": "cooldown",
+     "why": "From 10. Physical immunity; the target cannot attack. Never on the tank. Shares Forbearance.",
+     "action": "Put it on a healer or caster who has aggro, not on yourself while tanking.",
+     "from_level": 10,
+     "icon": "spell_holy_sealofprotection",
+     "show": "icon"
+    },
+    {
+     "name": "Blessing of Freedom",
+     "type": "cooldown",
+     "why": "From 18. Clears roots and stops snares.",
+     "action": "Press it on a rooted melee, or on yourself.",
+     "from_level": 18,
+     "icon": "spell_holy_sealofvalor",
+     "show": "list"
+    },
+    {
+     "name": "Purify",
+     "type": "cooldown",
+     "why": "From 8: poison and disease. Cleanse replaces it at 42.",
+     "action": "Clean poison and disease off the group. Change the macro to Cleanse at 42.",
+     "from_level": 8,
+     "icon": "spell_holy_purify",
+     "show": "list",
+     "until_level": 42
+    },
+    {
+     "name": "Exorcism",
+     "type": "cooldown",
+     "why": "From 20, 30 yd, 15 s cooldown, Undead and Demons only.",
+     "action": "Use it on Undead and Demons. Skip it on everything else.",
+     "from_level": 20,
+     "icon": "spell_holy_excorcism_02",
+     "show": "list"
+    },
+    {
+     "name": "Cannibalize",
+     "type": "cooldown",
+     "why": "Undead racial. Mobalytics: 7% health and 7% mana every 2 s for 10 s on a Humanoid or Undead corpse. Official: food, bandage and potion healing +25%, drinks +25% mana (Dec 1), which also helps between pulls.",
+     "action": "Eat a corpse between pulls so you rarely drink.",
+     "from_level": 1,
+     "icon": "ability_racial_cannibalize",
+     "show": "list"
+    },
+    {
+     "name": "Will of the Forsaken",
+     "type": "cooldown",
+     "why": "Removes Fear, Charm and Sleep. The feed does not publish a cooldown number on his card.",
+     "action": "Press it when you are feared, charmed or slept.",
+     "from_level": 1,
+     "icon": "spell_shadow_raisedead",
+     "show": "icon"
+    },
+    {
+     "name": "Turn Undead",
+     "type": "cooldown",
+     "why": "Trained at 24, one level away. On Shift + Naga 4 in the built-in plate.",
+     "action": "Fear an Undead target when you learn it tomorrow.",
+     "from_level": 24,
+     "icon": "spell_holy_turnundead",
+     "show": "list"
+    },
+    {
+     "name": "Divine Shield",
+     "type": "cooldown",
+     "why": "Trained at 34. Immune, but it halves your damage in Forever. Shares Forbearance. Cancel-aura macro is already in the feed (Divine Shield on / off).",
+     "action": "Emergency immunity; taunt back immediately if enemies leave you, then cancel the bubble when it is safe.",
+     "from_level": 34,
+     "icon": "spell_holy_divineintervention",
+     "show": "icon"
+    },
+    {
+     "name": "Swift Judgement",
+     "type": "cooldown",
+     "why": "Talent on the Wowhead, Timesaver and Icy Veins 0/32/19 path at 37 (Mobalytics at 25). Second taunt on its own cooldown, no mana, does not consume the seal.",
+     "action": "Use it on a loose mob, or right after a resisted Judgement taunt.",
+     "from_level": 37,
+     "icon": "spell_holy_righteousfury",
+     "show": "icon",
+     "note": "Level 37 on the path this feed follows."
+    },
+    {
+     "name": "Holy Shield",
+     "type": "cooldown",
+     "why": "Protection 21-point talent: level 42 on the Wowhead 0/32/19 path (the one this feed follows), or 30 if you go Protection first. Icy Veins, Wowhead, ConquestCapped and Mobalytics all put it in the tank loop. plate_plan: it takes Naga 12 at 42.",
+     "action": "Once you have it, press it on cooldown, even just before the pull.",
+     "from_level": 42,
+     "icon": "spell_holy_blessingofprotection",
+     "show": "icon"
+    }
+   ]
   }
  }
 }
