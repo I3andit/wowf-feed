@@ -22234,32 +22234,38 @@
    "1": {
     "K": "Cure Poison on spider trash, Witherfang and Viktor.\nGhoul Plague is a disease (30 min, slower and weaker) — you cannot cleanse it; a Priest or Shaman must.\nWailing Banshees apply a curse that cuts hit chance; Remove Curse is 24, so only if you come back later. Skeletal Mage Frost Armor is magic (you cannot purge it).\nSpiders are Beasts: Hibernate from 18, Soothe from 22, on Deep Widows or Venom Lurkers if a pack is too wide.\nDense and patrol-heavy. Bash (14) interrupts The Abandoned's Drain Life and Rath'mael's Flamestrike. Shapeshift breaks Frost Nova on you.\n(Tavern, read 23 Nov 2026)",
     "C": "Voidwalker for the dense undead and Viktor / Abandoned waves. Succubus from 20 only if you want Seduction on a Humanoid — most of this instance is Undead or Beast, so Seduction will often fail.\nBane of Agony. CoE from 20 on Rath'mael and The Abandoned. Weakness on The Baron if melee is heavy.\nNo Fear. Dense and patrol-heavy.\nNo demons or elementals named. Stone Watchers are gargoyles (physical-immune during Stone Slumber; Shadow still works).\nFelhunter is not trained. You cannot eat The Abandoned's Frost Armor (undispellable). Interrupt Drain Life and Flamestrike instead. Wand through Bjork's 3 s Anti-Magic Shield.\n(Tavern, read 23 Nov 2026)",
-    "V": "Cleanse: Cure Poison for Leech Poison (Witherfang, Viktor, early spiders). Cure Disease (22) for Ghoul Plague. You cannot Remove Curse (Wailing Banshee hit-curse).\nInterrupt: Earth Shock Rath'mael's Flamestrike and The Abandoned's Drain Life.\nPurge: Skeletal Mage Frost Armor (enemy buff). Wait out Bjork's Anti-Magic Shield — do not waste a Purge on it.\nKiting: no Fear. Dense and patrol-heavy; don't Earthbind or Frost Shock into the next pack. Grounding is 30, after this bracket.\n(Tavern, read 23 Nov 2026)"
+    "V": "Cleanse: Cure Poison for Leech Poison (Witherfang, Viktor, early spiders). Cure Disease (22) for Ghoul Plague. You cannot Remove Curse (Wailing Banshee hit-curse).\nInterrupt: Earth Shock Rath'mael's Flamestrike and The Abandoned's Drain Life.\nPurge: Skeletal Mage Frost Armor (enemy buff). Wait out Bjork's Anti-Magic Shield — do not waste a Purge on it.\nKiting: no Fear. Dense and patrol-heavy; don't Earthbind or Frost Shock into the next pack. Grounding is 30, after this bracket.\n(Tavern, read 23 Nov 2026)",
+    "P": "Ruins of Lordaeron: Purify Leech Poison (Witherfang, Viktor) and Ghoul Plague (disease). You can't remove curses. Exorcism on undead. Scepter of the Abandoned (24 spell power) drops here."
    },
    "2": {
     "K": "Cure Poison on viper and serpent trash. Fang-druid Sleep is magic — you cannot dispel it.\nThis is a Beast dungeon: raptors, pythons, turtles (Kresh), basilisks. Hibernate freely on non-boss Beasts. The rare Deviate Faerie Dragon is Dragonkin — Hibernate is the right CC if it is not immune. Roots a runner, or hold a pack while you burn a Fang Druid.\nFear is a wipe (Mutanus Terrify, tight tunnels). Interrupt Healing Touch and Sleep on Anacondra, Cobrahn, Pythas and Serpentis. Verdan's Grasping Vines root the melee — shapeshift to break them on yourself. Rebirth is trained at 20.\n(Icy Veins, 19 Oct 2026)",
     "C": "Voidwalker for the winding tunnels. Succubus from 20 can Seduce Fang Druids (Humanoids) if you have a safe corner — still risky.\nBane of Agony. CoE from 20 on Fang Druid bosses. Recklessness if something flees.\nFear is a wipe. Sleep and patrols everywhere; Mutanus Terrifies.\nVerdan may be an elemental (unverified type). No reliable Banish until 28, after this bracket. Seduce Fang Druids only in cleared rooms.\nFelhunter is not trained. You cannot dispel Sleep.\n(Icy Veins, 19 Oct 2026)",
-    "V": "Cleanse: Poison Cleansing (22) or Cure Poison for vipers and serpent trash. Sleep is magic — it is on you (Tremor), not a Purge. You cannot Remove Curse.\nInterrupt: Earth Shock Shambler Wild Regeneration and Cobrahn Healing Touch (also Anacondra, Pythas, Serpentis heals and Sleep).\nKiting: Earthbind or Frost Shock on runners in a cleared tunnel only. Fear is a wipe.\nTotem: Tremor for the whole run (sleeps and fears). At 18-19 click Tremor instead of the macro's Strength of Earth; from 20 put Tremor in Elements' Earth slot and swap Strength of Earth back after.\n(Icy Veins, 19 Oct 2026)"
+    "V": "Cleanse: Poison Cleansing (22) or Cure Poison for vipers and serpent trash. Sleep is magic — it is on you (Tremor), not a Purge. You cannot Remove Curse.\nInterrupt: Earth Shock Shambler Wild Regeneration and Cobrahn Healing Touch (also Anacondra, Pythas, Serpentis heals and Sleep).\nKiting: Earthbind or Frost Shock on runners in a cleared tunnel only. Fear is a wipe.\nTotem: Tremor for the whole run (sleeps and fears). At 18-19 click Tremor instead of the macro's Strength of Earth; from 20 put Tremor in Elements' Earth slot and swap Strength of Earth back after.\n(Icy Veins, 19 Oct 2026)",
+    "P": "Wailing Caverns: Purify viper and serpent poison. Sleep is magic, so you can't remove it before Cleanse at 42. Hammer of Justice on Druid of the Fang heals. Shields: Worn Turtle Shell, Kresh's Back, Seedcloud Buckler. Sporid Cape."
    },
    "3": {
     "K": "Remove Curse (24) on Baron Silverlaine's Veil of Shadow. Wowhead Forever lists it as Dispel type Curse; it cuts healing by 75% for 15 s.\nFenrus's Toxic Saliva is treated as poison on the War Table shaman notes; the 19 Oct Icy Veins guide does not restate the school — cleanse it as poison until proven otherwise.\nWorgs and Fenrus are Beasts: Hibernate or Soothe the non-boss wolves in Nandos's room (pull them separately). Odo's Vile Bats — type not re-checked; do not assume Hibernate.\nTight rooms; don't root into unpulled packs. Bash Rethilgore's Soul Drain and Springvale's Holy Light. The Wailing Guardsman's AoE silence is magic (you cannot dispel it). Moonwalker Anti-Magic Shield is a shaman Purge. A 10 s mind control on Arugal is on the board but not in Icy Veins (19 Oct) — treat it as unverified in the current guide.\n(Icy Veins, 19 Oct 2026; Wowhead Forever Veil of Shadow, 23 Nov 2026)",
     "C": "Succubus for Humanoid worgen and officers (Seduction). Voidwalker if the group is shaky in the tight rooms.\nBane of Agony plus CoE on Arugal and other casters. Weakness on melee bosses (Razorclaw, Springvale) if the tank needs it.\nTight rooms and patrols: Fear is a pull risk. Skip it.\nFenrus summons Voidwalkers at 50% (demons). Banish is 28 and Subjugate is 30, at the end of or after the board's 20-26 range (Icy Veins lists 20-30). If you have them, Banish or Subjugate a leftover voidwalker — unverified whether they accept it mid-fight. Fel Steeds may be Demons (unverified).\nFelhunter is not quite online on a first run. Veil of Shadow is a Curse in Forever, so it is the druid's job, not Devour Magic.\n(Icy Veins, 19 Oct 2026; Wowhead Forever Veil of Shadow, 23 Nov 2026)",
-    "V": "Cleanse: Cure Poison for Fenrus Toxic Saliva (board treats it as poison; school not restated in Icy Veins 19 Oct 2026). You cannot decurse Silverlaine's Veil of Shadow (Wowhead Forever: Curse, -75% healing, 23 Nov 2026) — that is the druid's job.\nInterrupt: Earth Shock Rethilgore Soul Drain and Springvale Holy Light.\nPurge: Moonwalker's Anti-Magic Shield.\nKiting: Frost Shock or Earthbind only in a cleared room. Tight rooms — no Fear.\nGrounding is 30, just after this bracket on a first run.\n(Icy Veins, 19 Oct 2026; Wowhead Forever Veil of Shadow, 23 Nov 2026)"
+    "V": "Cleanse: Cure Poison for Fenrus Toxic Saliva (board treats it as poison; school not restated in Icy Veins 19 Oct 2026). You cannot decurse Silverlaine's Veil of Shadow (Wowhead Forever: Curse, -75% healing, 23 Nov 2026) — that is the druid's job.\nInterrupt: Earth Shock Rethilgore Soul Drain and Springvale Holy Light.\nPurge: Moonwalker's Anti-Magic Shield.\nKiting: Frost Shock or Earthbind only in a cleared room. Tight rooms — no Fear.\nGrounding is 30, just after this bracket on a first run.\n(Icy Veins, 19 Oct 2026; Wowhead Forever Veil of Shadow, 23 Nov 2026)",
+    "P": "Shadowfang Keep: Purify Fenrus poison. You can't remove Silverlaine's Veil of Shadow (curse). Hammer of Justice Rethilgore's Soul Drain and Springvale's Holy Light. Exorcism and Turn Undead (24) on the undead. Loot: Commander's Crest, Butcher's Cleaver, Blade of Silverlaine, Debt Collector, Worgenbane Talisman."
    },
    "4": {
     "K": "Cure Poison or Abolish Poison (26) if Aku'mai's Poison Clouds apply a poison; Icy Veins only says to dodge the clouds, so the debuff school is unverified. Sarevess's Frost Nova is typically magic (you cannot dispel it).\nGhamoo-ra and the Snapjaw / Softshell / Crustacean waves, plus Old Serra'kis, are Beasts. Hibernate the brazier-wave turtles and crabs. Soothe a Beast patrol if you need to walk past.\nKelris Sleep is magic and melee-range; stand out. Shapeshift breaks Gelihast's Net and Sarevess's Frost Nova on you. Water pulls: Rebirth if someone drowns.\n(Icy Veins, 19 Oct 2026)",
     "C": "Succubus for naga (Humanoids) and Twilight humanoids. Voidwalker for Ghamoo-ra's melee and Aku'mai. Swap toward Felhunter only if you already dinged 30 (Icy Veins lists 24-32).\nBane of Agony plus CoE on Sarevess, Lorgus, Kelris. Tongues (26) on Kelris and other casters.\nWater pulls and Kelris Sleep: no Fear.\nTwilight and water elementals, plus satyrs (Demons): Banish comes online at 28, at the top of the board's range. Subjugate satyrs from 30 if you stay late. Old Serra'kis is underwater — Unending Breath.\nFrom 30: Devour Magic on Lorgus Jett's Lightning Shield and on magic buffs. Spell Lock is 36, after this bracket; interrupt Kelris Mind Blast with whatever you have.\n(Icy Veins, 19 Oct 2026)",
-    "V": "Cleanse: Cure Poison if Aku'mai's cloud applies a poison (Icy Veins only says to dodge it). You cannot Remove Curse. Kelris Sleep is magic — Tremor, not a Purge.\nInterrupt: Earth Shock Kelris Mind Blast and Twilight Lord Kelris-adjacent Hellcaller Mana Burn, plus Sarevess and Lorgus casts.\nPurge: Lorgus Jett's Lightning Shield.\nKiting: no Fear in the water rooms. Don't Earthbind into unpulled naga.\nGrounding (30) for caster packs, at the top of this bracket.\nTotem: Tremor in Earth for Kelris sleeps.\n(Icy Veins, 19 Oct 2026)"
+    "V": "Cleanse: Cure Poison if Aku'mai's cloud applies a poison (Icy Veins only says to dodge it). You cannot Remove Curse. Kelris Sleep is magic — Tremor, not a Purge.\nInterrupt: Earth Shock Kelris Mind Blast and Twilight Lord Kelris-adjacent Hellcaller Mana Burn, plus Sarevess and Lorgus casts.\nPurge: Lorgus Jett's Lightning Shield.\nKiting: no Fear in the water rooms. Don't Earthbind into unpulled naga.\nGrounding (30) for caster packs, at the top of this bracket.\nTotem: Tremor in Earth for Kelris sleeps.\n(Icy Veins, 19 Oct 2026)",
+    "P": "Blackfathom Deeps: Kelris' Sleep is magic. Before 42, Will of the Forsaken removes it from you only. Hammer of Justice Kelris and Lorgus casts. Horde quest Blackfathom Villainy gives Arctic Buckler."
    },
    "5": {
     "K": "Remove Curse on Dragonmaw Thaumaturgists' Curse of Weakness. Cure or Abolish Poison on Highland Spiders.\nDo not confuse diseases with poisons: Infected Wound, Muculent Rot and Highland Venom are diseases (Tavern). You cannot cleanse them — the group needs a Shaman or Priest. Thicket Hunter bleeds are not dispellable.\nCrocolisks, turtles and raptors are Beasts. Hibernate or Soothe in the marsh and the thicket. Shadetooth's two Thicket Hunter adds can be CC'd (Icy Veins). Roots help if a raptor pack starts to run.\nShadetooth AoE fear: never stand in the grass. Highland Horror's Entangling Roots — shapeshift off yourself. Relic Guardian is mechanical; Icy Veins says it is still susceptible to most CC (unverified which). This is a heal-check; Innervate is not up yet.\n(Tavern / Icy Veins, read 23 Nov 2026)",
     "C": "Succubus for Dragonmaw orcs (Seduce the Thaumaturgists). Voidwalker if Shadetooth or Relic Guardian is flattening the tank.\nBane of Agony plus CoE. Weakness already comes from the Thaumaturgists — don't stack a second Weakness unless you replace it with CoE. Tongues on Thaumaturgists.\nNever Fear toward the grass. Shadetooth's Terrifying Roar already does that.\nThaumaturgists summon fire elementals — Banish at 28. Relic Guardian is mechanical (Icy Veins); Banish does not apply. Subjugate is not useful here.\nIf you are 30: Devour Magic on magic buffs, and you still cannot cure the diseases. Spell Lock is 36.\n(Tavern / Icy Veins, read 23 Nov 2026)",
-    "V": "Cleanse: Cure Disease for Infected Wound, Muculent Rot and Highland Venom (disease despite the name). Cure Poison or Poison Cleansing on Highland Spiders. You cannot Remove Curse (Dragonmaw Thaumaturgist Weakness) — that is the druid's job.\nInterrupt: Earth Shock Thaumaturgist casts.\nKiting: Earthbind the Relic Guardian. Never Fear or get feared into the grass.\nTotem: Tremor in Earth for Shadetooth. Grounding is 30, just after this bracket on a first run.\n(Tavern / Icy Veins, read 23 Nov 2026)"
+    "V": "Cleanse: Cure Disease for Infected Wound, Muculent Rot and Highland Venom (disease despite the name). Cure Poison or Poison Cleansing on Highland Spiders. You cannot Remove Curse (Dragonmaw Thaumaturgist Weakness) — that is the druid's job.\nInterrupt: Earth Shock Thaumaturgist casts.\nKiting: Earthbind the Relic Guardian. Never Fear or get feared into the grass.\nTotem: Tremor in Earth for Shadetooth. Grounding is 30, just after this bracket on a first run.\n(Tavern / Icy Veins, read 23 Nov 2026)",
+    "P": "Excavation Site: Purify Infected Wound, Muculent Rot and Highland Venom (all disease) and spider poison. You can't remove Thaumaturgist curses."
    },
    "6": {
     "K": "Remove Curse on Lyn the Ignored's Curse of Thorns (50% chance to take damage on attack; Tavern). Try it; the dispel school was not independently confirmed on Wowhead this pass. No poisons called out.\nUnholy Frenzy, Manamorph, Mass Polymorph and Frost Armor-type buffs are magic — you cannot dispel them.\nFel Ancient is a corrupted ancient, not a Beast; Hibernate does not apply. No Beast or Dragonkin packs were named in the Tavern or Icy Veins guides.\nShapeshift breaks Fel Ancient's Entangle and the Shade of the Archmage's Mass Polymorph on you. Mindless Horrors fear — don't stand so a fear pulls the next pack. Stay out of Arcanic Enigma's AoE silence.\n(Tavern, read 23 Nov 2026)",
     "C": "Felhunter from 30 is the pick. The streets are arcane elementals, golems and caster undead. Succubus only for a Humanoid in the sewers if you still need Seduction.\nBane of Agony plus CoE on every caster and elemental boss (Mana Devourer, Arcane Anomaly, Arcanic Enigma, Shade of the Archmage). Tongues on the Shade and Enigma.\nMindless Horrors already fear; tight sewer and citadel rooms. Fear is a pull risk.\nArcane elementals and anomalies are Banish targets (28). Unstable Sentry is a golem (not a Demon or Elemental — no Banish). Fel Ancient's type is unverified (fel-corrupted ancient); do not assume Banish or Subjugate until you see the tooltip.\nDevour Magic is huge here: Unholy Frenzy on Atrexis and necromancers, enemy magic buffs, and magic debuffs on allies (Manamorph or polymorph if they are magic). Spell Lock is 36, just after this bracket — until then, interrupt Mana Burn and Flamestrike-style casts with party kicks. Reflection Field can bounce DoTs: watch your own dots.\n(Tavern, read 23 Nov 2026)",
-    "V": "Cleanse: you cannot cleanse Lyn's Curse of Thorns (curse — the druid's job). No poisons called out. Tremor for Mindless Horror fears.\nInterrupt: Earth Shock Mana Phantom Mana Burn, and other caster packs.\nPurge: Unholy Frenzy (Atrexis, necromancers) and Manamorph.\nKiting: no Fear in tight sewer and citadel rooms. Don't Earthbind into the next street pull.\nGrounding is already the Air slot from 30. Shocks can reflect off Phantasm Reflection Field — watch what you throw.\n(Tavern, read 23 Nov 2026)"
+    "V": "Cleanse: you cannot cleanse Lyn's Curse of Thorns (curse — the druid's job). No poisons called out. Tremor for Mindless Horror fears.\nInterrupt: Earth Shock Mana Phantom Mana Burn, and other caster packs.\nPurge: Unholy Frenzy (Atrexis, necromancers) and Manamorph.\nKiting: no Fear in tight sewer and citadel rooms. Don't Earthbind into the next street pull.\nGrounding is already the Air slot from 30. Shocks can reflect off Phantasm Reflection Field — watch what you throw.\n(Tavern, read 23 Nov 2026)",
+    "P": "City of Dalaran: Concentration Aura for heavy caster packs, Hammer of Justice the Mana Phantom."
    },
    "gnomer": {
     "K": "Poison Cleansing is the shaman default, so expect irradiated or poison debuffs on troggs and slimes; Forever Icy Veins (21 Oct 2026) does not name a specific poison on the bosses. Cleanse whatever poison you actually see.\nAlmost everything after the troggs is mechanical. Do not Hibernate machines.\nFar Alliance trip; Horde use the Booty Bay transponder (Rig Wars / Scooty). Crowd Pummeler interrupts casters who stand too close.\n(Icy Veins, 21 Oct 2026)",
@@ -22269,17 +22275,20 @@
    "7": {
     "K": "Poison Cleansing is the shaman default for the run; Forever Icy Veins (20 Oct 2026) does not name a specific poison on the bosses. Cleanse poisons you see on quilboar packs.\nAgathelos is a boar (Beast); Hibernate on the boss is unlikely to stick, but boars and the Boar Spirit from Aggem are the right type. Roogug and Halmgar's Earth Elementals are not Beasts (warlock Banish).\nJargba Dominate Mind: do not kill the mind-controlled player. Interrupt Charlga. Roots or Hibernate to hold an add while you burn a healer.\n(Icy Veins, 20 Oct 2026)",
     "C": "Succubus for quilboar Humanoids (Seduce healers and Jargba's caster adds). Felhunter once you want Spell Lock on Charlga.\nBane of Agony plus CoE or Tongues on Jargba and Charlga. Recklessness if boars flee.\nPacks are tight; Fear is a pull risk.\nRoogug and Earthcaller Halmgar summon Earth Elementals — Banish them. No demons named.\nSpell Lock (36) on Charlga and Death Speaker packs. Devour Magic on Bloodlust-style magic buffs if they appear.\n(Icy Veins, 20 Oct 2026)",
-    "V": "Cleanse: Poison Cleansing, plus Cure Poison on quilboar packs you actually see. Icy Veins (20 Oct 2026) does not name a boss poison. You cannot Remove Curse.\nInterrupt: Earth Shock Charlga and quilboar healers.\nPurge: try Bloodlust-style magic buffs if they appear.\nKiting: Earthbind or Frost Shock on runners, in a cleared room only. Tight packs — no Fear into the next pull.\nRoogug and Halmgar Earth Elementals are a warlock Banish, not a Purge. Grounding for Charlga's caster room if you have it (30).\n(Icy Veins, 20 Oct 2026)"
+    "V": "Cleanse: Poison Cleansing, plus Cure Poison on quilboar packs you actually see. Icy Veins (20 Oct 2026) does not name a boss poison. You cannot Remove Curse.\nInterrupt: Earth Shock Charlga and quilboar healers.\nPurge: try Bloodlust-style magic buffs if they appear.\nKiting: Earthbind or Frost Shock on runners, in a cleared room only. Tight packs — no Fear into the next pull.\nRoogug and Halmgar Earth Elementals are a warlock Banish, not a Purge. Grounding for Charlga's caster room if you have it (30).\n(Icy Veins, 20 Oct 2026)",
+    "P": "Razorfen Kraul: Purify poison. Hammer of Justice Charlga and quilboar healers. Seal of Justice on runners. Geomancer Headdress drops here."
    },
    "8": {
     "K": "Graveyard: Remove Curse on Azshir's Call of the Grave and Ironspine's Curse of Weakness; dodge or cleanse around Ironspine's Poison Cloud if it applies a poison.\nCathedral: Remove Curse on Fairbanks's Curse of Blood (increases physical damage taken; Icy Veins, 17 Nov 2026). Library and Armory: no curse or poison called out on the bosses.\nLoksey's three Scarlet Tracking Hounds are Beasts — Hibernate one or two and kill the pack safely. Scarlet humanoids are not Beasts.\nVishas Immolate, Doan's Polymorph and Silence, and Whitemane's Deep Sleep are magic (you cannot dispel them). Shapeshift breaks Doan's Polymorph on you. Cathedral fears are a shaman Tremor job; Whitemane's Deep Sleep is a sleep, not a fear. Rebirth is valuable on the Mograine/Whitemane double phase. Innervate (40) lands in time for Cathedral.\n(Icy Veins, 17-21 Oct/Nov 2026)",
     "C": "Succubus for Seduction on Scarlet Humanoids in every wing, in cleared rooms only. Felhunter is the Library and Cathedral caster pet (Doan, Whitemane, Fairbanks, Scarlet casters). Swap as the wing changes.\nBane of Agony plus CoE on Thalnos, Doan, Whitemane, Fairbanks. Tongues on those casters. Recklessness if a Scarlet flees. Weakness on Herod if needed.\nFear works on Humanoids, but every wing is pack-after-pack. Graveyard has Azshir AoE Fear. Use Fear only in a cleared room.\nNo demons or elementals named. Seduce Scarlet casters and healers. Loksey is Humanoid; the hounds are Beasts — Seduction fails on the dogs.\nLibrary: Spell Lock Doan's casts; Devour Magic on Doan's Polymorph and Silence if they are magic (Icy Veins, 21 Oct 2026, says both can be magic-dispelled). Graveyard: Spell Lock Thalnos Shadow Bolt; Devour Immolate on Vishas. Cathedral: Spell Lock Whitemane; Devour Magic will not remove Fairbanks's Curse of Blood (that's a curse). Deep Sleep may be magic — try Devour Magic, unverified.\n(Icy Veins, 17-21 Oct/Nov 2026)",
-    "V": "Cleanse: you cannot decurse Fairbanks Curse of Blood, Azshir Call of the Grave or Ironspine Weakness (curse — the druid's job). Cure Poison around Ironspine's cloud if it applies a poison. Whitemane's Deep Sleep is a sleep, not a fear.\nInterrupt: Earth Shock Thalnos Shadow Bolt, Doan, Whitemane, Fairbanks heals and Scarlet healers in every wing.\nPurge: Doan's magic buffs if you see them; Devour Magic from the warlock also covers Doan's Polymorph and Silence if they are magic.\nKiting: Frost Shock or Earthbind only in a cleared hall. Fear only in a cleared room (Azshir AoE Fear in Graveyard).\nGrounding for Library and Cathedral casters. Tremor for Cathedral fears.\n(Icy Veins, 17-21 Oct/Nov 2026)"
+    "V": "Cleanse: you cannot decurse Fairbanks Curse of Blood, Azshir Call of the Grave or Ironspine Weakness (curse — the druid's job). Cure Poison around Ironspine's cloud if it applies a poison. Whitemane's Deep Sleep is a sleep, not a fear.\nInterrupt: Earth Shock Thalnos Shadow Bolt, Doan, Whitemane, Fairbanks heals and Scarlet healers in every wing.\nPurge: Doan's magic buffs if you see them; Devour Magic from the warlock also covers Doan's Polymorph and Silence if they are magic.\nKiting: Frost Shock or Earthbind only in a cleared hall. Fear only in a cleared room (Azshir AoE Fear in Graveyard).\nGrounding for Library and Cathedral casters. Tremor for Cathedral fears.\n(Icy Veins, 17-21 Oct/Nov 2026)",
+    "P": "Scarlet Monastery: Exorcism and Turn Undead in Graveyard. Holy damage threat is strong. Loot: Triune Amulet, Hand of Righteousness, Aegis of the Scarlet Commander (Cathedral), Painwalker Buckler."
    },
    "9": {
     "K": "Abolish Poison on Min'loth's Poison Bolt Volley (whole party, phase 2; Tavern).\nZul'Alai's Rotted Strike \"should be dispelled\" (Tavern) — school unverified; \"Rotted\" sounds like a disease, which you cannot cleanse. Try a cleanse only if the debuff tooltip says Poison or Curse.\nMakrura and crabs may be Beasts (unverified type). Min'loth's serpent form is likely a Beast or Dragonkin in the second phase — Hibernate is unverified on the boss.\nMin'loth also Fears in phase 2; don't get feared into tight naga packs. Shapeshift breaks movement effects. Bring a Water Breathing potion if you don't have a lock for the underwater Primeval Elemental room. Innervate the healer on Deathless Marrow (large health pool, add waves).\n(Tavern, read 23 Nov 2026)",
     "C": "Succubus for naga, trolls and pirates (Seduce the Brinescale Priestess heals). Felhunter for caster packs and the elemental bosses. Unending Breath for the underwater room.\nBane of Agony plus CoE on Deathless Marrow, Primeval Elemental, Captain Dreadrise, Min'loth. Tongues on priestesses, sorcerers and Waterbolt casters.\nTight naga packs. Min'loth Fears in phase 2. Fear only in a cleared room.\nDeathless Marrow and Primeval Elemental are Elementals — Banish them (or Banish an add if the boss is immune; unverified on the bosses themselves). Naga and trolls Seduce. No demons named.\nSpell Lock Waterbolt Volley (Dreadrise), Waterbolt (Primeval), priestess heals, and Deathless Sorcerer Fireballs. Devour Magic on magic buffs and on Rotted Strike only if that debuff is magic (school unverified).\n(Tavern, read 23 Nov 2026)",
-    "V": "Cleanse: Poison Cleansing for naga, plus Abolish or Cure Poison on Min'loth's Poison Bolt Volley (phase 2). Zul'Alai's Rotted Strike school is unverified — \"Rotted\" may be a disease (Cure Disease if the tooltip says so). You cannot Remove Curse.\nInterrupt: Earth Shock Waterbolt Volley (Dreadrise), Waterbolt (Primeval Elemental) and Brinescale Priestess heals.\nPurge: magic buffs on naga or troll casters if you see them.\nKiting: Frost Shock or Earthbind only in a cleared room — packs are tight. No Fear.\nGrounding for naga casters. Tremor already on the row for Min'loth's phase 2 Fear.\n(Tavern, read 23 Nov 2026)"
+    "V": "Cleanse: Poison Cleansing for naga, plus Abolish or Cure Poison on Min'loth's Poison Bolt Volley (phase 2). Zul'Alai's Rotted Strike school is unverified — \"Rotted\" may be a disease (Cure Disease if the tooltip says so). You cannot Remove Curse.\nInterrupt: Earth Shock Waterbolt Volley (Dreadrise), Waterbolt (Primeval Elemental) and Brinescale Priestess heals.\nPurge: magic buffs on naga or troll casters if you see them.\nKiting: Frost Shock or Earthbind only in a cleared room — packs are tight. No Fear.\nGrounding for naga casters. Tremor already on the row for Min'loth's phase 2 Fear.\n(Tavern, read 23 Nov 2026)",
+    "P": "Drowned City: Purify poison. Hammer of Justice naga casters. Heart of the Primeval trinket drops here."
    },
    "blackmaw": {
     "K": "No curse or poison was named in the PhaseShifter Mobalytics guide (21 Nov 2026). Satyrs and imps are magic/fel; you cannot dispel those buffs.\nWithermaw is a large Beast (summons maggots, AoE Fear) — Hibernate is the right type, but this is a boss, so treat CC as unverified. Bloodmane's two spectral wolves are the right type if they are Beasts (likely; unverified). Bonesnout is an undead furbolg, not a Beast.\nDo not Fear, and don't get feared, near uncleared packs (Withermaw and Varrox both Fear). Furbolg are Humanoids if they are not tagged Undead. Innervate on Varrox (final: Fear + Shadow Bolt Volley + mind control).\n(Mobalytics, 21 Nov 2026)",
@@ -23517,6 +23526,18 @@
   "feed_rows": [
    {
     "lead": "Dec 6",
+    "title": "Osric follow-up: real skills (Mining 42, Herbalism 64), gathering plan, dungeon notes, icons",
+    "detail": "After the page went live: Osric's gathering advice now matches Mining 42 and Herbalism 64 (Barrens for Copper, Mageroyal and Briarthorn at 70; train Journeyman Herbalism now; Hillsbrad nodes need Tin 65, Silver 75, Bruiseweed 100, Kingsblood 125). The talent math is fixed (12 Retribution points then Redoubt from level 22). Dungeon notes moved to the shared per-dungeon list under key P, row icons added, Swift Judgement macro is now level 37. Paladin tank tuning is still announced for Monday Dec 7, not live (re-checked Dec 6 about 11:30 AM ET).",
+    "meta": "Jason's skill numbers (Dec 6), guide sources dated Dec 6, Blizzard hotfix notes re-read Dec 6",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://botwowforever.com/ ; https://bytetavern.com/",
+    "_date": "2026-12-06"
+   },
+   {
+    "lead": "Dec 6",
     "title": "Osric Palebrand (Undead Prot Paladin, 23) added; Paladin tank tuning pending Monday",
     "detail": "New character data (key P) in the feed: Wowhead Prot leveling (0/32/19) with Icy Veins and Mobalytics as references, rotation, seals, auras, blessings, trainer levels, Horde gear, macros, dungeon utility, plus Mining + Herbalism gold notes. Official Dec 4 announcement for 'today and Monday Dec 7': Righteous Fury threat 33% to 80%, Seal/Judgement of Fury and Holy Shield damage about -18%, Seal of Fury absorb 50% to 100%, Improved Righteous Fury 4/8/12%. Not in the hotfix notes as of Dec 6 (the Dec 4 section lists Hunter only).",
     "meta": "Blizzard forums (Kaivax, Dec 4 2026) and hotfix notes, read Dec 6 2026",
@@ -23530,7 +23551,7 @@
    {
     "lead": "Nov 30",
     "title": "Horde gold farms added: Burning Exiles, STV Heavy Leather, Hinterlands owlbeasts and Tanaris rocs",
-    "detail": "New gold section on the feed (gold, last checked 30 Nov 2026). Mid-level ranking is still ConquestCapped's 15 Nov 2026 EU table (guide updated 28 Nov): Burning Exiles in Arathi Highlands about 10–14 gold an hour (14s 34c a kill, mostly Burning Charms — prices swing; check your house), Hinterlands owlbeasts about 12 silver a kill from Giant Eggs (sell in stacks of 20 on the AH), Tanaris rocs a quieter backup, Thundering Exiles if Air/charms pay better. Heavy Leather from STV Jungle Stalkers (40–41) and other STV cats goes on the AH, not to a vendor (vendor 1s 50c; Horde AH was well above that on 30 Nov). Official avoids: Leatherworking/Tailoring/Blacksmithing vendor-crafting (10 Nov), the Blackmaw Hold non-elite room (loot hotfixed 16 Nov, mote soulbound 19 Nov), and dungeon reset loops under the 5-an-hour cap (20 Nov). No official Scarlet Monastery chest-loot hotfix was found. Kestrik (40) can start on the Arathi camp now and move to eggs at 41–42; Zanjiro (34) skins STV while he levels and picks up Arathi around 36–38. Warlocks skip the leather camps (no Skinning) and do not need 100 gold for the level 40 mount. The page does not draw this section yet; a site-code request is in the research note.",
+    "detail": "New gold section on the feed (gold, last checked 30 Nov 2026). Mid-level ranking is still ConquestCapped's 15 Nov 2026 EU table (guide updated 28 Nov): Burning Exiles in Arathi Highlands about 10–14 gold an hour (14s 34c a kill, mostly Burning Charms, prices swing; check your house), Hinterlands owlbeasts about 12 silver a kill from Giant Eggs (sell in stacks of 20 on the AH), Tanaris rocs a quieter backup, Thundering Exiles if Air/charms pay better. Heavy Leather from STV Jungle Stalkers (40–41) and other STV cats goes on the AH, not to a vendor (vendor 1s 50c; Horde AH was well above that on 30 Nov). Official avoids: Leatherworking/Tailoring/Blacksmithing vendor-crafting (10 Nov), the Blackmaw Hold non-elite room (loot hotfixed 16 Nov, mote soulbound 19 Nov), and dungeon reset loops under the 5-an-hour cap (20 Nov). No official Scarlet Monastery chest-loot hotfix was found. Kestrik (40) can start on the Arathi camp now and move to eggs at 41–42; Zanjiro (34) skins STV while he levels and picks up Arathi around 36–38. Warlocks skip the leather camps (no Skinning) and do not need 100 gold for the level 40 mount. The page does not draw this section yet; a site-code request is in the research note.",
     "meta": "ConquestCapped gold-farming guide (updated 28 Nov 2026, mid-level prices 15 Nov EU); official hotfix post (Nov 10, 16–20, 19, 25 sections), read 30 Nov; warcraftmaps Heavy Leather prices, read 30 Nov",
     "status": {
      "label": "Unofficial",
@@ -24206,7 +24227,7 @@
    },
    {
     "lead": "Nov 7",
-    "title": "Live build 70862; item waves only — no Shaman/Warlock class hits",
+    "title": "Live build 70862; item waves only, no Shaman/Warlock class hits",
     "detail": "1mw: new live build 1.60.1.70862 detected ~04:43 UTC Nov 7 (was 70790), with morning hotfix/item waves through ~13:54 UTC. Class analyzer vs 70790: no Shaman or Warlock spell/talent changes. Noted non-class hits include Druid Ravage/Bear Form tooltip flips and Warrior Gore Drinker; Abominable Head required level 15↔16. Nov 7 EU \"Hotfixes - November 7\" blue-post index points at the same Nov 6 Official list (no new Sham/WL lines). Unofficial, single source for build/waves. Read Nov 7 ~9:25 AM ET.",
     "meta": "1mw.io news + patch notes, Nov 7",
     "status": {
@@ -24218,9 +24239,9 @@
    },
    {
     "lead": "Nov 6",
-    "title": "Official: Class Tuning Incoming — November 10 (Affliction, Voidwalker, Enhancement)",
-    "detail": "Kaivax (US/EU forums, ~4:11 PM ET / 21:11 UTC): hotfixes planned Tuesday Nov 10. (1) Hunter pets and Warlock Voidwalkers will have stats adjusted toward Classic Era tank durability. (2) Affliction: Siphon Life, Corruption, and Bane of Agony will be made worthwhile alongside Wrack (reports: Wrack-only channeling beats multi-DoT); Affliction total DPS unchanged. (3) Enhancement: Strength will be the strongest stat (ahead of Intellect/Spell Power); best items should be Str or Attack Power with some Int/SP — Blizzard tells leveling Enh to collect Strength and Attack Power gear from now on. May find more issues over the weekend; plans Tuesday class balance thereafter as needed. No numbers posted yet. No Orc/Undead racial or LW/Skinning/Tailoring/Enchanting lines. Raids still Dec 9. Read Nov 6 ~6:20 PM ET.",
-    "meta": "Official Kaivax Nov 6 — Class Tuning Incoming November 10",
+    "title": "Official: Class Tuning Incoming, November 10 (Affliction, Voidwalker, Enhancement)",
+    "detail": "Kaivax (US/EU forums, ~4:11 PM ET / 21:11 UTC): hotfixes planned Tuesday Nov 10. (1) Hunter pets and Warlock Voidwalkers will have stats adjusted toward Classic Era tank durability. (2) Affliction: Siphon Life, Corruption, and Bane of Agony will be made worthwhile alongside Wrack (reports: Wrack-only channeling beats multi-DoT); Affliction total DPS unchanged. (3) Enhancement: Strength will be the strongest stat (ahead of Intellect/Spell Power); best items should be Str or Attack Power with some Int/SP, Blizzard tells leveling Enh to collect Strength and Attack Power gear from now on. May find more issues over the weekend; plans Tuesday class balance thereafter as needed. No numbers posted yet. No Orc/Undead racial or LW/Skinning/Tailoring/Enchanting lines. Raids still Dec 9. Read Nov 6 ~6:20 PM ET.",
+    "meta": "Official Kaivax Nov 6, Class Tuning Incoming November 10",
     "status": {
      "label": "Official",
      "tone": "success"
@@ -24254,7 +24275,7 @@
    },
    {
     "lead": "Nov 6",
-    "title": "Official Nov 5 Forever hotfixes (also listed under Nov 6 article) — NPC/PvP/quests",
+    "title": "Official Nov 5 Forever hotfixes (also listed under Nov 6 article), NPC/PvP/quests",
     "detail": "November 5 section of the Forever Hotfixes article (and the Nov 6 Kaivax post that also carries Nov 6 class/profession lines — see newer feed row): Yarrog Baneshadow / Deathstalker Erland respawns, Zephras Druid trainer, Dustwallow murlocs, Pelluk, Zephras trade bags, Mild Spices 1c, Plainsrunning BG fixes, Sisterhood of Elune text. No Sham/WL in the Nov 5 section. Corrected Nov 7 9 AM after the Nov 6 Warlock/LW/Orc lines were missed in catch-up.",
     "meta": "Blizzard news + Kaivax, Nov 5 section (corrected Nov 7)",
     "status": {
@@ -25128,11 +25149,11 @@
   }
  },
  "_meta": {
-  "version": 68,
-  "generated_at": "2026-12-06T09:53-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 69,
+  "generated_at": "2026-12-06T11:29-05:00",
+  "source": "WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: Osric Palebrand (Undead Prot Paladin, 23) added to the data, waiting on page code. Paladin tank tuning is announced for Monday Dec 7."
+  "notes": "Dec 6: Osric follow-up data after page commit 22e2d5c: gathering advice for Mining 42 / Herbalism 64, dungeon notes moved to DUN_MORE.P, icons on his rows. Paladin tank tuning is still announced, not live."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25258,6 +25279,11 @@
       "who": "D",
       "name": "Drazhul",
       "note": "Same Warlock notes as Corvin once he reaches the bracket. Last confirmed level 21 (Jason, 21 Nov 2026)."
+     },
+     {
+      "who": "P",
+      "name": "Osric",
+      "note": "Not yet. Last confirmed level 23 (Jason, 6 Dec 2026); mobs are 38-39, about 15 levels above him. Come back around 36. Arathi also has Iron (125) and Gold (155) veins for him later, once Mining is 125+."
      }
     ],
     "nearby": "The other three circles are weaker or similar: Thundering Exiles (Circle of Outer Binding, Elemental Air and Thundering Charm) 11s 38c a kill; Cresting Exiles (Circle of East Binding, Elemental Water and Cresting Charm) 8s 74c; Rumbling Exiles (south, Elemental Earth) weakest of the four. Same source and date. Gamingcy (29 Nov 2026, unofficial, single source) puts Thundering at 51.9, 50.6, Cresting at 66.7, 29.8 and Rumbling at 36.2, 58.3.",
@@ -25523,6 +25549,11 @@
       "who": "D",
       "name": "Drazhul",
       "note": "Fits in the same bracket once he is there."
+     },
+     {
+      "who": "P",
+      "name": "Osric",
+      "note": "Not yet. Last confirmed level 23 (Jason, 6 Dec 2026); mobs are 38-39, about 15 levels above him. Come back around 36. Arathi also has Iron (125) and Gold (155) veins for him later, once Mining is 125+."
      }
     ],
     "_tag": "Unofficial",
@@ -25620,18 +25651,18 @@
   "gathering": {
    "for": "P",
    "title": "Mining + Herbalism (Osric)",
-   "lead": "Gathering is the gold plan before 30 and still adds as much as mob loot from 30-45 (ConquestCapped, 4 Dec). Mine and pick on your questing route instead of stopping to farm. Train Journeyman (character 10), Expert (character 20) and Artisan (character 35); the skill stops at 75 / 150 / 225 without the next rank.",
+   "lead": "Osric's real skills (Jason, 6 Dec 2026): Mining 42, Herbalism 64 (First Aid 85, Cooking 1). Gathering is the gold plan before 30 and still adds as much as mob loot from 30-45 (ConquestCapped, 4 Dec). Mine and pick on your questing route instead of stopping to farm. Journeyman needs skill 50 and character level 10 (Apprentice stops at 75), Expert needs skill 125 and level 20, Artisan level 35.",
    "mining": [
     {
-     "skill": "1-65",
-     "nodes": "Copper (1)",
-     "horde": "Durotar, Tirisfal Glades, Mulgore, then The Barrens / Silverpine",
+     "skill": "42-65 (you are 42)",
+     "nodes": "Copper (1, gives skill to about 100); train Journeyman at 50",
+     "horde": "The Barrens (safe from about 18), Silverpine; Durotar, Mulgore and Tirisfal are below your level",
      "best": "Copper Ore ~1s 98c"
     },
     {
      "skill": "65-125",
-     "nodes": "Tin (65), Silver (75)",
-     "horde": "The Barrens, Stonetalon, Hillsbrad Foothills, Ashenvale, Silverpine",
+     "nodes": "Tin (65), Silver (75); Iron at 125",
+     "horde": "The Barrens, Stonetalon, Hillsbrad Foothills (Tin 65, Silver 75, Iron 125), Ashenvale, Silverpine; Stonetalon and Hillsbrad are kinder from 22",
      "best": "Silver Ore ~9s 89c"
     },
     {
@@ -25655,21 +25686,21 @@
    ],
    "herbalism": [
     {
-     "skill": "1-50",
-     "nodes": "Peacebloom, Silverleaf (1), Earthroot (15)",
-     "horde": "Mulgore (north), Durotar, Tirisfal Glades",
+     "skill": "64-70 (you are 64)",
+     "nodes": "Mageroyal (50) and Earthroot (15); Peacebloom and Silverleaf (1) are green; Briarthorn unlocks at 70",
+     "horde": "The Barrens, Silverpine; Mulgore (north) is below your level",
      "best": "Earthroot ~1s 29c"
     },
     {
-     "skill": "50-115",
-     "nodes": "Mageroyal (50), Briarthorn (70), Stranglekelp (85)",
-     "horde": "The Barrens (north low, south higher), Silverpine",
+     "skill": "70-115",
+     "nodes": "Briarthorn (70), Stranglekelp (85, underwater), Bruiseweed (100), Wild Steelbloom (115)",
+     "horde": "The Barrens (north low, south higher; Stranglekelp on the east coast, Wild Steelbloom in the southern hills), Silverpine",
      "best": "Briarthorn ~2s 80c"
     },
     {
      "skill": "115-170",
-     "nodes": "Bruiseweed (100), Wild Steelbloom (115), Grave Moss (120), Kingsblood (125), Liferoot (150)",
-     "horde": "Hillsbrad Foothills (Method's Horde pick), Stonetalon, Arathi",
+     "nodes": "Wild Steelbloom (115), Grave Moss (120), Kingsblood (125), Liferoot (150)",
+     "horde": "Hillsbrad Foothills (Bruiseweed, Kingsblood, Wild Steelbloom, Liferoot; 49 / 49 / 33 / 10 spawns), Stonetalon, Arathi",
      "best": "Kingsblood ~3s 90c; Grave Moss is on ConquestCapped's best-seller list"
     },
     {
@@ -25691,7 +25722,7 @@
      "best": "Dreamfoil ~41s; Black Lotus ~14g"
     }
    ],
-   "at_his_level": "At 22-25, Hillsbrad Foothills covers both: Tin/Silver veins (mining 65-125) and Bruiseweed/Kingsblood (herbalism 100-170). Mobalytics' Prot grind spot for 22-25 is the Hillsbrad human farms (Cannibalize corpses). Silver Ore is the best early mining seller. Then Arathi Highlands and Thousand Needles from about 30 for Iron and Gold.",
+   "at_his_level": "Herbalism 64: train Journeyman Herbalism now (you have the skill 50 and level 10 it needs); Apprentice stops at 75. Pick Mageroyal (50, still a skill-up) and Briarthorn the moment you reach 70, only 6 points away. Peacebloom and Silverleaf are green from 50 and Earthroot from 65, so skip them for skill and sell them only if they are on your path. Stranglekelp is at 85 and grows underwater along the eastern Barrens coast. The Barrens is the best zone (safe from level 15, densest Mageroyal and Briarthorn); Silverpine is the backup. Mining 42: keep mining every Copper vein you pass, since Copper gives skill up to about 100, so it carries you right through 65. Barrens or Silverpine at your level (the Barrens is safe from about 18). Train Journeyman Mining at skill 50, 8 points away. Tin appears at 65 and Silver at 75, so the Tin and Silver veins you see in Hillsbrad or Stonetalon are not minable yet. Hillsbrad Foothills (Mobalytics' 22-25 grind spot) has Mining Tin 65, Silver 75 and Iron 125, and herbs Bruiseweed 100, Wild Steelbloom 115, Kingsblood 125 and Liferoot 150. At 42 and 64 you can pick almost nothing there, so level in Hillsbrad and gather in the Barrens until Mining reaches about 65 and Herbalism about 100. Silver Ore is the best early mining seller once you can mine it; Briarthorn and Earthroot sell now.",
    "best_sellers_30_45": "ConquestCapped (EU, 4 Dec), best first: Sungrass (Herb 230), Truesilver Ore (Mining 230), Firebloom (205), Gold Ore (155), Mithril Ore (175), Goldthorn (170), Fadeleaf (160), Grave Moss (120). The Hinterlands and Tanaris have the most Truesilver; Arathi and the Badlands the most Gold.",
    "sell": [
     {
@@ -25725,18 +25756,37 @@
      "a": "ConquestCapped (25 Nov): smelting alone raises Mining to 185",
      "b": "wowsod.pro (game data 9 Nov): smelting barely helps (Iron grey at 140, Mithril and Thorium grey on learn)",
      "_date": "2026-12-06"
+    },
+    {
+     "topic": "When to train the next rank",
+     "a": "space4games and botwowforever: Journeyman can be learned from skill 50 (and level 10), Expert from 125 (level 20)",
+     "b": "WarcraftMaps: train the next rank when the current one caps (75 / 150 / 225); ConquestCapped: Artisan needs level 35, space4games: Artisan at skill 200",
+     "_date": "2026-12-06"
+    },
+    {
+     "topic": "Briarthorn price",
+     "a": "WarcraftMaps (4 Dec, EU Normal Alliance median): about 2s 80c each",
+     "b": "Timesaver tool (5 Dec, region and faction not stated): about 13s 47c per node gathered (includes more than one herb per node)",
+     "_date": "2026-12-06"
+    },
+    {
+     "topic": "How long Copper gives skill",
+     "a": "LFCarry (21 Nov): Copper counts to about 100",
+     "b": "ConquestCapped (25 Nov) and WarcraftMaps (4 Dec) lists give Copper for 1-65 and move you to Tin at 65",
+     "_date": "2026-12-06"
     }
    ],
-   "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-mining/ ; https://warcraftmaps.com/professions/mining/leveling ; https://warcraftmaps.com/professions/herbalism/leveling ; https://wowsod.pro/wow-forever/professions/mining ; https://lfcarry.com/guides/wow-forever-mining ; https://www.method.gg/wow-forever/herbalism-in-wow-forever-leveling-guide-herbalism-items-enchants-trainers ; https://timesaver.gg/tools/wow-forever/professions/herbalism ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+   "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-mining/ ; https://warcraftmaps.com/professions/mining/leveling ; https://warcraftmaps.com/professions/herbalism/leveling ; https://wowsod.pro/wow-forever/professions/mining ; https://lfcarry.com/guides/wow-forever-mining ; https://www.method.gg/wow-forever/herbalism-in-wow-forever-leveling-guide-herbalism-items-enchants-trainers ; https://timesaver.gg/tools/wow-forever/professions/herbalism ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://botwowforever.com/ (Mining and Herbalism routes, read 6 Dec) ; https://www.space4games.com/ (profession ranks, 6 Dec) ; https://bytetavern.com/ (herb levels and Hillsbrad spawn counts, 6 Dec) ; https://wow.gg/ (profession trainers, 6 Dec)",
    "_date": "2026-12-06",
-   "_tag": "Unofficial, guides (AH prices EU, not his realm); Official (AH deposit)"
+   "_tag": "Unofficial, guides (AH prices EU, not his realm); Official (AH deposit)",
+   "trainers": "Journeyman and higher Herbalism: Martha Alliestar (Undercity), Jandi (Orgrimmar), Komin Winterhoof (Thunder Bluff). Apprentice-only Herbalism trainer in Hillsbrad is Aranae Venomblood (Tarren Mill). wow.gg, foreverspec, read 6 Dec. Any Mining trainer teaches Journeyman at skill 50."
   }
  },
  "osric": {
   "key": "P",
   "last_checked": "2026-12-06",
   "title": "Osric Palebrand · Protection Paladin",
-  "lead": "Undead Prot Paladin, level 23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
+  "lead": "Undead Prot Paladin, level 22-23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
   "status": {
    "text": "Wowhead's reader page (r.jina.ai) refused reads on Dec 6 (401). The Wowhead order below comes from search-index excerpts of the guide plus a video that follows it. Not a full read. Re-read next run.",
    "_tag": "Read gap",
@@ -25773,7 +25823,8 @@
      "lv": "22-26",
      "talent": "Redoubt (Prot)",
      "rank": "5/5",
-     "why": "YOU ARE HERE at 23. 10% chance on a melee hit taken for +30% block for 10 s / 5 blocks; Shield Specialization needs 5/5"
+     "why": "10% chance on a melee hit taken for +30% block for 10 s / 5 blocks; Shield Specialization needs 5/5",
+     "icon": "ability_defend"
     },
     {
      "lv": "27-29",
@@ -25817,7 +25868,8 @@
      {
       "lv": "22-26",
       "talent": "Redoubt",
-      "rank": "5/5"
+      "rank": "5/5",
+      "icon": "ability_defend"
      },
      {
       "lv": "27-29",
@@ -25827,32 +25879,38 @@
      {
       "lv": "30-31",
       "talent": "Sacred Duty",
-      "rank": "2/2"
+      "rank": "2/2",
+      "icon": "spell_holy_divineintervention"
      },
      {
       "lv": "32-33",
       "talent": "Shield Specialization",
-      "rank": "2/2"
+      "rank": "2/2",
+      "icon": "inv_shield_06"
      },
      {
       "lv": "34",
       "talent": "Templar's Bulwark",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_divineintervention"
      },
      {
       "lv": "35-36",
       "talent": "Toughness",
-      "rank": "2/5"
+      "rank": "2/5",
+      "icon": "spell_holy_devotionaura"
      },
      {
       "lv": "37",
       "talent": "Swift Judgement",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_righteousfury"
      },
      {
       "lv": "38-40",
       "talent": "Improved Righteous Fury",
-      "rank": "3/3"
+      "rank": "3/3",
+      "icon": "spell_holy_righteousfury"
      },
      {
       "lv": "41",
@@ -25862,7 +25920,8 @@
      {
       "lv": "42",
       "talent": "Holy Shield",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_blessingofprotection"
      },
      {
       "lv": "43-47",
@@ -25872,7 +25931,8 @@
      {
       "lv": "48-50",
       "talent": "Iron Creed",
-      "rank": "3/3"
+      "rank": "3/3",
+      "icon": "ability_defend"
      },
      {
       "lv": "51",
@@ -25882,7 +25942,8 @@
      {
       "lv": "52",
       "talent": "Shieldsworn",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_crusaderstrike"
      },
      {
       "lv": "53-55",
@@ -25902,7 +25963,8 @@
      {
       "lv": "60",
       "talent": "Toughness",
-      "rank": "3/5"
+      "rank": "3/5",
+      "icon": "spell_holy_devotionaura"
      }
     ],
     "note": "Icy Veins: Benediction (cheaper Consecration early) or Deflection (better later) is personal preference.",
@@ -25919,7 +25981,8 @@
      {
       "lv": "10-14",
       "talent": "Redoubt",
-      "rank": "5/5"
+      "rank": "5/5",
+      "icon": "ability_defend"
      },
      {
       "lv": "15-17",
@@ -25929,32 +25992,38 @@
      {
       "lv": "18-19",
       "talent": "Sacred Duty",
-      "rank": "2/2"
+      "rank": "2/2",
+      "icon": "spell_holy_divineintervention"
      },
      {
       "lv": "20-21",
       "talent": "Shield Specialization",
-      "rank": "2/2"
+      "rank": "2/2",
+      "icon": "inv_shield_06"
      },
      {
       "lv": "22",
       "talent": "Templar's Bulwark",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_divineintervention"
      },
      {
       "lv": "23-24",
       "talent": "Toughness",
-      "rank": "2/5"
+      "rank": "2/5",
+      "icon": "spell_holy_devotionaura"
      },
      {
       "lv": "25",
       "talent": "Swift Judgement",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_righteousfury"
      },
      {
       "lv": "26-28",
       "talent": "Improved Righteous Fury",
-      "rank": "3/3"
+      "rank": "3/3",
+      "icon": "spell_holy_righteousfury"
      },
      {
       "lv": "29-30",
@@ -25964,7 +26033,8 @@
      {
       "lv": "31",
       "talent": "Holy Shield",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_blessingofprotection"
      },
      {
       "lv": "32-34",
@@ -25974,7 +26044,8 @@
      {
       "lv": "35-37",
       "talent": "Iron Creed",
-      "rank": "3/3"
+      "rank": "3/3",
+      "icon": "ability_defend"
      },
      {
       "lv": "38-39",
@@ -25984,7 +26055,8 @@
      {
       "lv": "40",
       "talent": "Shieldsworn",
-      "rank": "1/1"
+      "rank": "1/1",
+      "icon": "spell_holy_crusaderstrike"
      },
      {
       "lv": "41-45",
@@ -26024,9 +26096,9 @@
    }
   ],
   "at_level": {
-   "lv": 23,
-   "text": "On Wowhead's path you have 13 points in Retribution (Benediction 5, Sanctified Judgement 3, Conviction 2, Pursuit of Justice 2) and 1 in Redoubt. Points 24-26 finish Redoubt, then Precision 27-29. If you followed Icy Veins instead, 15-19 went to Conviction 3 + Improved Judgement 2. Both paths agree from 20 on. Official Dec 3: Sanctified Judgement no longer returns extra mana when combined with Benediction (bug fix, so the Wowhead combo returns less than before).",
-   "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://gamer-guides.com/warcraft-forever/paladin-talents-changes/ ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+   "lv": 22,
+   "text": "Level 22-23 note. A level has (level - 9) talent points, so you have 13 at 22 and 14 at 23. On Wowhead's 0/32/19 path the first 12 are all Retribution (Benediction 5, Sanctified Judgement 3, Conviction 2, Pursuit of Justice 2), so level 22 is Redoubt 1/5 and level 23 is Redoubt 2/5. Points at 24, 25 and 26 finish Redoubt, then Precision at 27-29. If you followed Icy Veins instead, levels 15-19 went to Conviction 3 and Improved Judgement 2, and both paths agree from 20 on. Trainer at 22: Concentration Aura; at 24: Turn Undead. Official Dec 3: Sanctified Judgement no longer returns extra mana with Benediction (bug fix, so the Wowhead combo returns less than before). The game sync reports level 22 and the card says 23, so this note opens at 22 and stays open as a fold at 23.",
+   "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://timesaver.gg/guides/wow-forever/paladin/protection/talents ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
    "_date": "2026-12-06"
   },
   "rotation": {
@@ -26073,32 +26145,38 @@
    {
     "name": "Seal of Fury",
     "lv": 10,
-    "use": "Default whenever you tank: Holy damage per swing, absorb with a shield, and its Judgement taunts (3 s)."
+    "use": "Default whenever you tank: Holy damage per swing, absorb with a shield, and its Judgement taunts (3 s).",
+    "icon": "spell_holy_sealoffury"
    },
    {
     "name": "Seal of Righteousness",
     "lv": 1,
-    "use": "Quick damage swap when you don't need taunt or mana. Swap back to Fury for taunts (Icy Veins)."
+    "use": "Quick damage swap when you don't need taunt or mana. Swap back to Fury for taunts (Icy Veins).",
+    "icon": "ability_thunderbolt"
    },
    {
     "name": "Seal of Justice",
     "lv": 22,
-    "use": "Judge runners so they can't flee (Mobalytics)."
+    "use": "Judge runners so they can't flee (Mobalytics).",
+    "icon": "spell_holy_sealofwrath"
    },
    {
     "name": "Seal of the Crusader",
     "lv": 6,
-    "use": "Debuff Judgement on long fights (Wowhead), then back to Fury."
+    "use": "Debuff Judgement on long fights (Wowhead), then back to Fury.",
+    "icon": "spell_holy_holysmite"
    },
    {
     "name": "Seal of Light",
     "lv": 30,
-    "use": "Solo: swings can heal you. It doesn't taunt, so never use it while tanking a group."
+    "use": "Solo: swings can heal you. It doesn't taunt, so never use it while tanking a group.",
+    "icon": "spell_holy_healingaura"
    },
    {
     "name": "Seal of Wisdom",
     "lv": 38,
-    "use": "Solo or off-tank: hits can return mana. It doesn't taunt."
+    "use": "Solo or off-tank: hits can return mana. It doesn't taunt.",
+    "icon": "spell_holy_righteousnessaura"
    },
    {
     "_note": "Only one of your Judgement debuffs can be on a target at a time (Mobalytics). Official Nov 11/13: Judgements count as ranged attacks (ranged hit), except Judgement of Command."
@@ -26108,22 +26186,26 @@
    {
     "name": "Retribution Aura",
     "lv": 16,
-    "when": "Default for leveling and most dungeons: Holy damage back to every attacker."
+    "when": "Default for leveling and most dungeons: Holy damage back to every attacker.",
+    "icon": "spell_holy_auraoflight"
    },
    {
     "name": "Devotion Aura",
     "lv": 1,
-    "when": "Next best default, or when another Paladin already runs Retribution (auras don't stack)."
+    "when": "Next best default, or when another Paladin already runs Retribution (auras don't stack).",
+    "icon": "spell_holy_devotionaura"
    },
    {
     "name": "Concentration Aura",
     "lv": 22,
-    "when": "When the party's casters are taking a lot of pushback."
+    "when": "When the party's casters are taking a lot of pushback.",
+    "icon": "spell_holy_mindsooth"
    },
    {
     "name": "Shadow / Frost / Fire Resistance Aura",
     "lv": "28 / 32 / 36",
-    "when": "Fights that deal that school. In Forever resistance auras reach every raid member within 30 yd."
+    "when": "Fights that deal that school. In Forever resistance auras reach every raid member within 30 yd.",
+    "icon": "spell_holy_magicalsentry"
    }
   ],
   "blessings": {
@@ -26132,27 +26214,32 @@
     {
      "name": "Blessing of Kings",
      "lv": 20,
-     "on": "Anyone, the strongest default. Lasts 1 hour."
+     "on": "Anyone, the strongest default. Lasts 1 hour.",
+     "icon": "spell_magic_magearmor"
     },
     {
      "name": "Blessing of Might",
      "lv": 4,
-     "on": "Melee DPS (Warriors, Rogues, Enhancement Shaman, Ferals)."
+     "on": "Melee DPS (Warriors, Rogues, Enhancement Shaman, Ferals).",
+     "icon": "spell_holy_fistofjustice"
     },
     {
      "name": "Blessing of Wisdom",
      "lv": 14,
-     "on": "Healers and mana users who run dry."
+     "on": "Healers and mana users who run dry.",
+     "icon": "spell_holy_sealofwisdom"
     },
     {
      "name": "Blessing of Freedom",
      "lv": 18,
-     "on": "Rooted or slowed melee. Clears roots."
+     "on": "Rooted or slowed melee. Clears roots.",
+     "icon": "spell_holy_sealofvalor"
     },
     {
      "name": "Blessing of Protection",
      "lv": 10,
-     "on": "Casters or healers with aggro. Never the tank (they can't attack). Shares Forbearance with Divine Protection, Divine Shield and Templar's Bulwark."
+     "on": "Casters or healers with aggro. Never the tank (they can't attack). Shares Forbearance with Divine Protection, Divine Shield and Templar's Bulwark.",
+     "icon": "spell_holy_sealofprotection"
     }
    ],
    "note": "One blessing per Paladin per target. Blessings and Greater Blessings last 1 hour in Forever.",
@@ -26163,59 +26250,73 @@
   "trainer": [
    {
     "lv": 1,
-    "spells": "Seal of Righteousness, Holy Light, Devotion Aura"
+    "spells": "Seal of Righteousness, Holy Light, Devotion Aura",
+    "icon": "ability_thunderbolt"
    },
    {
     "lv": 4,
-    "spells": "Judgement, Blessing of Might"
+    "spells": "Judgement, Blessing of Might",
+    "icon": "spell_holy_righteousfury"
    },
    {
     "lv": 6,
-    "spells": "Holy Strike, Divine Protection, Seal of the Crusader"
+    "spells": "Holy Strike, Divine Protection, Seal of the Crusader",
+    "icon": "spell_holy_crusaderstrike"
    },
    {
     "lv": 8,
-    "spells": "Hammer of Justice, Purify"
+    "spells": "Hammer of Justice, Purify",
+    "icon": "spell_holy_sealofmight"
    },
    {
     "lv": 10,
-    "spells": "Seal of Fury, Righteous Fury, Blessing of Protection, Lay on Hands"
+    "spells": "Seal of Fury, Righteous Fury, Blessing of Protection, Lay on Hands",
+    "icon": "spell_holy_sealoffury"
    },
    {
     "lv": 12,
-    "spells": "Redemption (class quest), Judgement of the Crusader"
+    "spells": "Redemption (class quest), Judgement of the Crusader",
+    "icon": "spell_holy_holysmite"
    },
    {
     "lv": 14,
-    "spells": "Blessing of Wisdom"
+    "spells": "Blessing of Wisdom",
+    "icon": "spell_holy_sealofwisdom"
    },
    {
     "lv": 16,
-    "spells": "Retribution Aura"
+    "spells": "Retribution Aura",
+    "icon": "spell_holy_auraoflight"
    },
    {
     "lv": 18,
-    "spells": "Blessing of Freedom"
+    "spells": "Blessing of Freedom",
+    "icon": "spell_holy_sealofvalor"
    },
    {
     "lv": 20,
-    "spells": "Consecration, Blessing of Kings, Exorcism, Flash of Light, Voice of Truth, Judgement of Command; polearms"
+    "spells": "Consecration, Blessing of Kings, Exorcism, Flash of Light, Voice of Truth, Judgement of Command; polearms",
+    "icon": "spell_holy_innerfire"
    },
    {
     "lv": 22,
-    "spells": "Concentration Aura, Seal of Justice"
+    "spells": "Concentration Aura, Seal of Justice",
+    "icon": "spell_holy_mindsooth"
    },
    {
     "lv": 24,
-    "spells": "Turn Undead (+ new ranks: Hammer of Justice, Blessing of Protection, Blessing of Wisdom)"
+    "spells": "Turn Undead (+ new ranks: Hammer of Justice, Blessing of Protection, Blessing of Wisdom)",
+    "icon": "spell_holy_turnundead"
    },
    {
     "lv": 25,
-    "spells": "Judgement of Fury"
+    "spells": "Judgement of Fury",
+    "icon": "spell_holy_sealoffury"
    },
    {
     "lv": 26,
-    "spells": "Ranks: Seal of Fury 3, Retribution Aura, Flash of Light, Seal of Righteousness"
+    "spells": "Ranks: Seal of Fury 3, Retribution Aura, Flash of Light, Seal of Righteousness",
+    "icon": "spell_holy_flashheal"
    },
    {
     "lv": 28,
@@ -26223,7 +26324,8 @@
    },
    {
     "lv": 30,
-    "spells": "Divine Intervention, Seal of Light, Consecration 2"
+    "spells": "Divine Intervention, Seal of Light, Consecration 2",
+    "icon": "spell_holy_divineintervention"
    },
    {
     "lv": 32,
@@ -26231,7 +26333,8 @@
    },
    {
     "lv": 34,
-    "spells": "Divine Shield"
+    "spells": "Divine Shield",
+    "icon": "spell_holy_divineintervention"
    },
    {
     "lv": 36,
@@ -26239,15 +26342,18 @@
    },
    {
     "lv": 38,
-    "spells": "Seal of Wisdom"
+    "spells": "Seal of Wisdom",
+    "icon": "spell_holy_righteousnessaura"
    },
    {
     "lv": 40,
-    "spells": "Hammer of the Righteous, Summon Warhorse, dual spec"
+    "spells": "Hammer of the Righteous, Summon Warhorse, dual spec",
+    "icon": "spell_holy_crusaderstrike"
    },
    {
     "lv": 42,
-    "spells": "Cleanse (replaces Purify in macros)"
+    "spells": "Cleanse (replaces Purify in macros)",
+    "icon": "spell_holy_purify"
    },
    {
     "lv": 44,
@@ -26255,23 +26361,28 @@
    },
    {
     "lv": 46,
-    "spells": "Blessing of Sacrifice"
+    "spells": "Blessing of Sacrifice",
+    "icon": "spell_holy_sealofprotection"
    },
    {
     "lv": 50,
-    "spells": "Holy Wrath"
+    "spells": "Holy Wrath",
+    "icon": "spell_holy_excorcism_02"
    },
    {
     "lv": 52,
-    "spells": "Greater Blessing of Might"
+    "spells": "Greater Blessing of Might",
+    "icon": "spell_holy_fistofjustice"
    },
    {
     "lv": 54,
-    "spells": "Greater Blessing of Wisdom"
+    "spells": "Greater Blessing of Wisdom",
+    "icon": "spell_holy_sealofwisdom"
    },
    {
     "lv": 60,
-    "spells": "Greater Blessing of Kings"
+    "spells": "Greater Blessing of Kings",
+    "icon": "spell_holy_greaterblessingofkings"
    },
    {
     "_note": "Not trainable in the live client: Blessing of Light, Greater Blessing of Light, Salvation, Mass Salvation, Revoke (foreverdb). Blessing of Sanctuary is gone too (Mobalytics)."
@@ -26383,47 +26494,54 @@
      "lv": 16,
      "item": "Worn Turtle Shell Shield",
      "from": "Wailing Caverns (Kresh)",
-     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     },
     {
      "lv": "WC",
      "item": "Kresh's Back",
      "from": "Wailing Caverns",
      "note": "Rare early Defense",
-     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     },
     {
      "lv": 19,
      "item": "Seedcloud Buckler",
      "from": "Wailing Caverns",
      "note": "Mobalytics' pick for Redoubt",
-     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+     "icon": "inv_shield_06"
     },
     {
      "lv": 21,
      "item": "Commander's Crest",
      "from": "Shadowfang Keep",
      "note": "Strength + Stamina",
-     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     },
     {
      "lv": "BFD",
      "item": "Arctic Buckler",
      "from": "Quest Blackfathom Villainy (Horde only)",
-     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     },
     {
      "lv": "SM",
      "item": "Painwalker Buckler / Aegis of the Scarlet Commander",
      "from": "Scarlet Monastery (Aegis in Cathedral)",
-     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     },
     {
      "lv": "Mara / ST",
      "item": "Putridus Wall / Crest of Supremacy",
      "from": "Maraudon / Sunken Temple",
      "note": "Defense",
-     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+     "icon": "inv_shield_06"
     }
    ],
    "other": [
@@ -26484,70 +26602,80 @@
     "lvl": 6,
     "code": "#showtooltip Holy Strike\n/startattack\n/cast Judgement\n/cast Holy Strike",
     "does": "Judgement is off the GCD and keeps the seal, so one key fires both. With Seal of Fury the Judgement taunts, so don't spam it while off-tanking.",
-    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/"
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/",
+    "icon": "spell_holy_crusaderstrike"
    },
    {
     "title": "Hammer of Justice (mouseover > target)",
     "lvl": 8,
     "code": "#showtooltip Hammer of Justice\n/cast [@mouseover,harm,nodead][] Hammer of Justice",
     "does": "Stun a caster or runner without retargeting. It's your closest thing to an interrupt.",
-    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (modern client macro conditions)"
+    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (modern client macro conditions)",
+    "icon": "spell_holy_sealofmight"
    },
    {
     "title": "Blessing of Protection (mouseover > friendly target > you)",
     "lvl": 10,
     "code": "#showtooltip Blessing of Protection\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Protection",
     "does": "Saves a healer or caster with aggro. Never put it on yourself while tanking (you stop attacking, and Forbearance).",
-    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/"
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/",
+    "icon": "spell_holy_sealofprotection"
    },
    {
     "title": "Lay on Hands (mouseover > friendly target > you)",
     "lvl": 10,
     "code": "#showtooltip Lay on Hands\n/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands",
     "does": "Full heal that drains your mana. 20 minute cooldown in Forever (Mobalytics), so use it.",
-    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "icon": "spell_holy_layonhands"
    },
    {
     "title": "Purify (mouseover > friendly target > you)",
     "lvl": 8,
     "code": "#showtooltip Purify\n/cast [@mouseover,help,nodead][help,nodead][@player] Purify",
     "does": "Removes poison and disease. At 42 change both words to Cleanse.",
-    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)"
+    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)",
+    "icon": "spell_holy_purify"
    },
    {
     "title": "Flash of Light (Alt = self, else mouseover > friendly target > you)",
     "lvl": 20,
     "code": "#showtooltip Flash of Light\n/cast [mod:alt,@player][@mouseover,help,nodead][help,nodead][@player] Flash of Light",
     "does": "Heal without losing your enemy target. Don't cast into a full pack (no blocks while casting).",
-    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "icon": "spell_holy_flashheal"
    },
    {
     "title": "Blessing of Freedom (mouseover > friendly target > you)",
     "lvl": 18,
     "code": "#showtooltip Blessing of Freedom\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Freedom",
     "does": "Free a rooted melee or yourself.",
-    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)"
+    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)",
+    "icon": "spell_holy_sealofvalor"
    },
    {
     "title": "Seal of Fury / Shift: Righteous Fury",
     "lvl": 10,
     "code": "#showtooltip\n/cast [mod:shift] Righteous Fury; Seal of Fury",
     "does": "Your buff key: press for the seal, Shift-press for Righteous Fury.",
-    "_source": "Bot, built from spell names in https://foreverdb.net/class/Paladin/protection?ht=talents"
+    "_source": "Bot, built from spell names in https://foreverdb.net/class/Paladin/protection?ht=talents",
+    "icon": "spell_holy_sealoffury"
    },
    {
     "title": "Swift Judgement (mouseover > target)",
-    "lvl": "talent (37 Icy Veins / 25 Mobalytics)",
+    "lvl": 37,
     "code": "#showtooltip Swift Judgement\n/cast [@mouseover,harm,nodead][] Swift Judgement",
-    "does": "Second taunt on its own cooldown, aimed at a loose mob without retargeting.",
-    "_source": "https://timesaver.gg/guides/wow-forever/paladin/protection/talents ; https://foreverdb.net/class/Paladin/protection?ht=talents"
+    "does": "Second taunt on its own cooldown, aimed at a loose mob without retargeting. Level 37 is the talent on Wowhead's, Timesaver's and Icy Veins' 0/32/19 path; Mobalytics takes it at 25.",
+    "_source": "https://timesaver.gg/guides/wow-forever/paladin/protection/talents ; https://foreverdb.net/class/Paladin/protection?ht=talents",
+    "icon": "spell_holy_righteousfury"
    },
    {
     "title": "Divine Shield on / off",
     "lvl": 34,
     "code": "#showtooltip Divine Shield\n/cancelaura Divine Shield\n/cast Divine Shield",
     "does": "First press makes you immune. Second press cancels it so you hit at full strength (Divine Shield halves your damage in Forever).",
-    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "icon": "spell_holy_divineintervention"
    }
   ],
   "macros_note": {
@@ -26556,24 +26684,16 @@
    "_tag": "Unofficial, not tested in game"
   },
   "dungeons": {
-   "1": "Ruins of Lordaeron: Purify Leech Poison (Witherfang, Viktor) and Ghoul Plague (disease). You can't remove curses. Exorcism on undead. Scepter of the Abandoned (24 spell power) drops here.",
-   "2": "Wailing Caverns: Purify viper and serpent poison. Sleep is magic, so you can't remove it before Cleanse at 42. Hammer of Justice on Druid of the Fang heals. Shields: Worn Turtle Shell, Kresh's Back, Seedcloud Buckler. Sporid Cape.",
-   "3": "Shadowfang Keep: Purify Fenrus poison. You can't remove Silverlaine's Veil of Shadow (curse). Hammer of Justice Rethilgore's Soul Drain and Springvale's Holy Light. Exorcism and Turn Undead (24) on the undead. Loot: Commander's Crest, Butcher's Cleaver, Blade of Silverlaine, Debt Collector, Worgenbane Talisman.",
-   "4": "Blackfathom Deeps: Kelris' Sleep is magic. Before 42, Will of the Forsaken removes it from you only. Hammer of Justice Kelris and Lorgus casts. Horde quest Blackfathom Villainy gives Arctic Buckler.",
-   "5": "Excavation Site: Purify Infected Wound, Muculent Rot and Highland Venom (all disease) and spider poison. You can't remove Thaumaturgist curses.",
-   "6": "City of Dalaran: Concentration Aura for heavy caster packs, Hammer of Justice the Mana Phantom.",
-   "7": "Razorfen Kraul: Purify poison. Hammer of Justice Charlga and quilboar healers. Seal of Justice on runners. Geomancer Headdress drops here.",
-   "8": "Scarlet Monastery: Exorcism and Turn Undead in Graveyard. Holy damage threat is strong. Loot: Triune Amulet, Hand of Righteousness, Aegis of the Scarlet Commander (Cathedral), Painwalker Buckler.",
-   "9": "Drowned City: Purify poison. Hammer of Justice naga casters. Heart of the Primeval trinket drops here.",
    "_note": "Keyed by dungeons.DKEYS. Mechanics come from the board's existing notes for these rows (Icy Veins Oct 19-21 / Tavern Nov 23, read for Zanjiro), translated to Paladin tools from the foreverdb ability list. Loot comes from Icy Veins and Mobalytics. Purify removes poison and disease. Cleanse (42) adds magic.",
    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; existing feed dungeons.DUN_MORE (Icy Veins 19-21 Oct 2026, Tavern 23 Nov 2026)",
    "_date": "2026-12-06",
-   "_tag": "Unofficial, guides; Paladin-tool mapping by the Bot"
+   "_tag": "Unofficial, guides; Paladin-tool mapping by the Bot",
+   "_moved": "Per-dungeon notes moved to dungeons.DUN_MORE.<key>.P on 2026-12-06 (feed v69)."
   },
   "tuning": [
    {
     "text": "Righteous Fury threat bonus 33% to 80%. Seal of Fury, Judgement of Fury and Holy Shield damage about -18%. Seal of Fury absorb 50% to 100% of its damage. Improved Righteous Fury 3/6/9% to 4/8/12% damage reduction. Holy Shock heal +20%, Oath of Light +50% (Holy).",
-    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Not in the hotfix notes as of Dec 6 9:50 AM ET (the Dec 4 section lists Hunter only), so it should be the Monday batch. Pending confirmation.",
+    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 6 about 11:30 AM ET: the hotfix notes' Dec 4 section lists only Hunter, Blackmaw Hold and Reginald Windsor, and no Paladin change is in the notes, so it is not live. Left as announced until Blizzard's notes say it shipped.",
     "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
     "_date": "2026-12-06",
     "_tag": "Official, announced, not live"
@@ -26687,6 +26807,7 @@
     "href": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
     "date": "2026-12-06"
    }
-  ]
+  ],
+  "icon": "classicon_paladin"
  }
 }
