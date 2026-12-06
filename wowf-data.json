@@ -23526,6 +23526,18 @@
   "feed_rows": [
    {
     "lead": "Dec 6",
+    "title": "Osric: Seal of Fury macro uses Ctrl; Voice of Truth needs a button; Holy Shield is the 40-50 key",
+    "detail": "The Seal of Fury / Righteous Fury macro now uses Ctrl, not Shift, because Shift + Naga 1-6 presses a different button on the plate. Flash of Light still uses Alt. Voice of Truth (already trained at 20) is a 6 second Silence and Interrupt immunity on a 3 minute cooldown: press it when casters interrupt you. It needs a button; click-only is enough. Judgement of the Crusader, Judgement of Command and Judgement of Fury are not separate keys; they are the Judgement effects of those seals (Judgement of Fury is the taunt). From 40 to 50, put Holy Shield on a key (Naga 12, pushing Seal of Righteousness to click-only). Leave Hammer of the Righteous, Hammer of Wrath and Holy Wrath off the main loop. The built-in plate stays; this is a plan, not a new osric.plate.",
+    "meta": "foreverdb, Icy Veins (Nov 27), ConquestCapped (5 Dec), wowfdb, Wowhead spell pages, read 6 Dec 2026",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://foreverdb.net/class/Paladin/abilities ; https://foreverdb.net/class/Paladin/changes ; https://foreverdb.net/class/Paladin/builds ; https://foreverdb.net/guide/leveling-paladin ; https://www.wowhead.com/forever/spell=1310897/voice-of-truth ; https://www.wowhead.com/forever/spell=20271/judgement ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://foreverguide.net/classes/paladin/ ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-rotation/ ; https://mobalytics.gg/wow-forever/classes/protection-paladin-guide ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://metabot.gg/en/wow-forever/abilities/paladin-hammer-of-the-righteous ; https://foreverdb.net/class/Paladin/talents",
+    "_date": "2026-12-06"
+   },
+   {
+    "lead": "Dec 6",
     "title": "Osric is 23 (Redoubt 2/5); gathering refreshed for Mining 45 and Herbalism 72",
     "detail": "The game sync now has Osric at 23 with Mining 45 and Herbalism 72. The level note opens at 23: 14 talent points, Redoubt 2/5 on Wowhead's path, Redoubt finishes at 26. Briarthorn is now open and is the main herbalism skill-up; Mageroyal still gives skill; train Journeyman Herbalism before the Apprentice cap at 75 (3 points away). Mining is still Copper, with Journeyman Mining 5 points away at 50. Keep gathering in the Barrens; Hillsbrad nodes still need Tin 65 and Bruiseweed 100. Em dashes cleaned in four older feed details and one later gold-farm note. Paladin tank tuning is still announced for Monday Dec 7, not live.",
     "meta": "Game sync (Dec 6); gathering sources dated Dec 6; Blizzard hotfix notes last checked Dec 6 about 11:30 AM ET",
@@ -25161,11 +25173,11 @@
   }
  },
  "_meta": {
-  "version": 71,
-  "generated_at": "2026-12-06T12:33-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 72,
+  "generated_at": "2026-12-06T13:19-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: em dashes reworded in SHAM_GEAR and GEAR_SHEETS after page commit ff5e9aa. Remaining: talents.PATH_NODES_ICY, naga.NAGA12, macros, gear.GEAR_ACQUISITION, gear.GEAR_BLOCKED_LEADS, dungeon notes, one older feed_rows detail."
+  "notes": "Dec 6: Osric plate follow-up after page/addon commit for the built-in bar. Seal/RF macro uses Ctrl. Built-in plate stays; plate_plan recommends Holy Shield on a key from 42."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -26394,6 +26406,9 @@
    },
    {
     "_note": "Not trainable in the live client: Blessing of Light, Greater Blessing of Light, Salvation, Mass Salvation, Revoke (foreverdb). Blessing of Sanctuary is gone too (Mobalytics)."
+   },
+   {
+    "_note": "Voice of Truth (20) is an active button: 6 seconds of Silence and Interrupt immunity, 3 minute cooldown. Press it when dungeon casters interrupt or silence you, or just before a heal that must land. Judgement of the Crusader (12), Judgement of Command (20) and Judgement of Fury (25) are not separate keys. They are the Judgement effects of Seal of the Crusader, Seal of Command (a Ret talent) and Seal of Fury. Press Judgement (already on Naga 1). Judgement of Fury is your taunt. foreverdb's changes page and client trainer table (up to 30) say Judgement of Command is not taught by a trainer; its abilities list still names it at 20."
    }
   ],
   "trainer_src": {
@@ -26662,12 +26677,13 @@
     "icon": "spell_holy_sealofvalor"
    },
    {
-    "title": "Seal of Fury / Shift: Righteous Fury",
+    "title": "Seal of Fury / Ctrl: Righteous Fury",
     "lvl": 10,
-    "code": "#showtooltip\n/cast [mod:shift] Righteous Fury; Seal of Fury",
-    "does": "Your buff key: press for the seal, Shift-press for Righteous Fury.",
+    "code": "#showtooltip\n/cast [mod:ctrl] Righteous Fury; Seal of Fury",
+    "does": "Your buff key: press for the seal, Ctrl-press for Righteous Fury. Shift cannot be used on a plate key: Shift + Naga 1-6 presses a different button; Ctrl + key presses the same one.",
     "_source": "Bot, built from spell names in https://foreverdb.net/class/Paladin/protection?ht=talents",
-    "icon": "spell_holy_sealoffury"
+    "icon": "spell_holy_sealoffury",
+    "_date": "2026-12-06"
    },
    {
     "title": "Swift Judgement (mouseover > target)",
@@ -26687,7 +26703,7 @@
    }
   ],
   "macros_note": {
-   "text": "Exact spell names checked against foreverdb's Paladin list (client 1.60.1.70938) and Buildsforge (Dec 4). Macro conditions work because Forever runs on the modern client. Not tested in game yet. Corrections to my Dec 6 chat macros: Divine Shield is level 34, so bubble macros won't work at 23. The bubble + Hearthstone macro needs two presses (both are on the GCD). Cleanse is 42; use Purify until then.",
+   "text": "Exact spell names checked against foreverdb's Paladin list (client 1.60.1.70938) and Buildsforge (Dec 4). Macro conditions work because Forever runs on the modern client. Not tested in game yet. Corrections to my Dec 6 chat macros: Divine Shield is level 34, so bubble macros won't work at 23. The bubble + Hearthstone macro needs two presses (both are on the GCD). Cleanse is 42; use Purify until then. Plate-key macros must use [mod:ctrl] for a second spell, never [mod:shift], because Shift + Naga 1-6 presses a different button. The Seal of Fury macro now uses Ctrl. Flash of Light still uses Alt for a self-cast; the contract only warns about Shift.",
    "_date": "2026-12-06",
    "_tag": "Unofficial, not tested in game"
   },
@@ -26761,6 +26777,30 @@
     "a": "ConquestCapped: Undead is the strongest leveling pick (Cannibalize)",
     "b": "Mobalytics: Dwarf > Undead > Human for Prot (Undead is the only Horde option anyway)",
     "_date": "2026-12-06"
+   },
+   {
+    "topic": "Is Judgement of Command a trainer spell?",
+    "a": "foreverdb abilities list (and this feed's trainer row 20) names Judgement of Command at 20",
+    "b": "foreverdb changes page: no trainer teaches it; it is the effect of another ability. The leveling guide's client trainer table up to 30 (build 70755, read 3 Nov, checked again 6 Dec) does not list it, or Judgement of the Crusader, or Judgement of Fury, as trained spells",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Voice of Truth: talent or trained ability, and is it only on you?",
+    "a": "foreverdb leveling guide and Icy Veins: every Paladin trains it at 20 and presses it for 6 seconds of Silence and Interrupt immunity (3 minute cooldown). Launch notes (Nov 2) removed the old Holy talent; Oath of Light took that slot",
+    "b": "The class deep dive described Voice of Truth as an 11-point Holy talent. Wowhead's spell page tooltip says it grants you the immunity, but the same page's spell data lists 30-yard area auras, so allies may also be covered",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Hammer of Wrath while tanking",
+    "a": "ConquestCapped (5 Dec): use it on the single-target list when the target is below 20% health",
+    "b": "Icy Veins (Nov 27): Hammer of Wrath and Holy Wrath are casts; use them only when you are not actively tanking",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Hammer of the Righteous cooldown",
+    "a": "Tooltip (metabot, wowfdb): cooldown shared with Crusader Strike, which Forever does not have. wowfdb (one source) says that means it shares a cooldown with Holy Strike",
+    "b": "Icy Veins and ConquestCapped simply omit it from the Protection rotation, and do not describe the shared cooldown",
+    "_date": "2026-12-06"
    }
   ],
   "sources": [
@@ -26814,8 +26854,89 @@
     "title": "Blizzard hotfixes (through Dec 4)",
     "href": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
     "date": "2026-12-06"
+   },
+   {
+    "title": "ForeverDB Paladin abilities",
+    "href": "https://foreverdb.net/class/Paladin/abilities",
+    "date": "2026-12-06",
+    "note": "Lists Voice of Truth, the Judgement effects and Hammer of the Righteous by level"
+   },
+   {
+    "title": "ForeverDB Paladin leveling 1 to 30",
+    "href": "https://foreverdb.net/guide/leveling-paladin",
+    "date": "2026-12-06",
+    "note": "Client trainer table; Voice of Truth trained at 20; Judgement effects not listed as trained spells"
+   },
+   {
+    "title": "ConquestCapped Protection rotation",
+    "href": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-rotation/",
+    "date": "2026-12-06",
+    "note": "5 Dec: Holy Shield in the loop; Hammer of Wrath under 20%; Holy Wrath only when nothing is hitting you"
+   },
+   {
+    "title": "wowfdb Protection spells",
+    "href": "https://wowfdb.com/classes/paladin/protection/spells/",
+    "date": "2026-12-06",
+    "note": "Build 71309: Holy Shield 21-point talent; Hammer of the Righteous shares cooldown with Holy Strike (their reading of the Crusader Strike tooltip)"
+   },
+   {
+    "title": "Wowhead Voice of Truth",
+    "href": "https://www.wowhead.com/forever/spell=1310897/voice-of-truth",
+    "date": "2026-12-06",
+    "note": "Tooltip and spell data, read 6 Dec via search excerpt"
    }
   ],
-  "icon": "classicon_paladin"
+  "icon": "classicon_paladin",
+  "spell_notes": [
+   {
+    "name": "Voice of Truth",
+    "lv": 20,
+    "kind": "active",
+    "button": "needs a button; a 3 minute cooldown can sit on click-only or a less-used key",
+    "use": "Instant, 3 minute cooldown, 6 seconds of immunity to Silence and Interrupt. Trained at 20 by every Paladin (foreverdb leveling guide, from the client; Icy Veins utility). A Prot leveler presses it when dungeon casters are interrupting or silencing him, or just before a heal that must land. It is not part of the tank damage loop. Wowhead's spell page tooltip says it grants you the immunity; the same page's spell data lists 30-yard area auras, so it may also cover allies. Earlier beta and the class deep dive treated it as an 11-point Holy talent; Blizzard's Nov 2 launch notes removed that talent (Oath of Light took the slot) and the launch client teaches the ability at the trainer instead.",
+    "_source": "https://foreverdb.net/class/Paladin/abilities ; https://foreverdb.net/class/Paladin/changes ; https://foreverdb.net/class/Paladin/builds ; https://foreverdb.net/guide/leveling-paladin ; https://www.wowhead.com/forever/spell=1310897/voice-of-truth ; https://www.wowhead.com/forever/spell=20271/judgement ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://foreverguide.net/classes/paladin/",
+    "_date": "2026-12-06"
+   },
+   {
+    "name": "Judgement of Command",
+    "lv": 20,
+    "kind": "seal-judgement",
+    "button": "no button; press Judgement while Seal of Command is up",
+    "use": "The Judgement effect of Seal of Command, a Retribution talent available from 20, not a second Judgement key. It deals Holy damage. Official Nov 11/13: Judgement of Command is a melee attack and can trigger on-hit effects; every other Judgement is a ranged attack and uses your ranged hit chance. A Wowhead 0/32/19 Prot leveler does not take Seal of Command, so he will not use this effect while following that path. foreverdb's abilities list still names it at 20; its changes page and its client trainer table (leveling guide, up to 30, build 70755) say no trainer teaches it.",
+    "_source": "https://foreverdb.net/class/Paladin/abilities ; https://foreverdb.net/class/Paladin/changes ; https://foreverdb.net/class/Paladin/builds ; https://foreverdb.net/guide/leveling-paladin ; https://www.wowhead.com/forever/spell=1310897/voice-of-truth ; https://www.wowhead.com/forever/spell=20271/judgement ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://foreverguide.net/classes/paladin/ ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06"
+   },
+   {
+    "name": "Judgement of the Crusader",
+    "lv": 12,
+    "kind": "seal-judgement",
+    "button": "no button; press Judgement while Seal of the Crusader is up",
+    "use": "The Judgement effect of Seal of the Crusader. It is a Magic debuff that increases Holy damage the target takes (foreverdb: 40 second duration, up from 10 in Classic). A Prot leveler applies it on a long fight (Wowhead and ConquestCapped: only if the target will live 20 to 30 seconds or more), then switches back to Seal of Fury. The button is already Judgement (Naga 1, via the Judgement + Holy Strike macro). Only one of your Judgement debuffs can be on a target at a time (Mobalytics). foreverdb's abilities list names it at 12; the client trainer table in the leveling guide (up to 30) does not list it as a separately trained spell.",
+    "_source": "https://foreverdb.net/class/Paladin/abilities ; https://foreverdb.net/class/Paladin/changes ; https://foreverdb.net/class/Paladin/builds ; https://foreverdb.net/guide/leveling-paladin ; https://www.wowhead.com/forever/spell=1310897/voice-of-truth ; https://www.wowhead.com/forever/spell=20271/judgement ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://foreverguide.net/classes/paladin/",
+    "_date": "2026-12-06"
+   },
+   {
+    "name": "Judgement of Fury",
+    "lv": 25,
+    "kind": "seal-judgement",
+    "button": "no button; press Judgement while Seal of Fury is up",
+    "use": "The Judgement effect of Seal of Fury, new in Forever. It deals Holy damage and taunts the target for 3 seconds from 10 yards (Growl and Taunt reach 5). This is the tank taunt. A Prot leveler already presses it with the Judgement + Holy Strike macro whenever Seal of Fury is up. Do not spam it while off-tanking; swap off Seal of Fury first. Trainer and foreverdb abilities list it at 25 (a later rank of the effect); the leveling guide's client trainer table (up to 30) does not list it as a separately trained spell.",
+    "_source": "https://foreverdb.net/class/Paladin/abilities ; https://foreverdb.net/class/Paladin/changes ; https://foreverdb.net/class/Paladin/builds ; https://foreverdb.net/guide/leveling-paladin ; https://www.wowhead.com/forever/spell=1310897/voice-of-truth ; https://www.wowhead.com/forever/spell=20271/judgement ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://foreverguide.net/classes/paladin/",
+    "_date": "2026-12-06"
+   }
+  ],
+  "plate_plan": {
+   "send_plate": false,
+   "why_no_plate": "The built-in plate stays. Osric is 23; Holy Shield on the Wowhead 0/32/19 path is 42, and the other three spells are 40 to 50. A full osric.plate would replace the F row as well, and this research is a plan for those later levels, not a complete new layout to ship today.",
+   "recommendation": "When those spells come in, put Holy Shield on a key and leave Hammer of the Righteous, Hammer of Wrath and Holy Wrath off the main loop. Add Voice of Truth to the plate as a button (click-only is enough for a 3 minute cooldown).",
+   "holy_shield": "On a key. Icy Veins (Nov 27), Wowhead's Prot leveling priority, ConquestCapped (5 Dec) and Mobalytics all put Holy Shield in the tank loop (Icy Veins: as much as possible; ConquestCapped: on cooldown, even just before the pull, and fit two Holy Strikes into each window). It is the Protection 21-point talent: level 30 if you go Protection first, level 42 on Wowhead's 0/32/19 path (12 Retribution points first, then 21 Protection), which is the path this feed follows, and the built-in plate already labels it 42. Push Seal of Righteousness off Naga 12 onto click-only: Seal of Righteousness is the off-tank swap (Icy Veins, ConquestCapped) and is not the default while you tank.",
+   "hammer_of_the_righteous": "Leave click-only, or off the plate, until you want a pack swap for Holy Strike. Learned at 40, instant, 6 second cooldown, 6% of base mana. It hammers the current target and up to 3 more nearby targets for Holy damage equal to 3 times your main-hand damage per second (metabot, wowfdb, tooltip). The tooltip says the cooldown is shared with Crusader Strike, which Forever does not have. wowfdb (one source, build 71309) reads that as a shared cooldown with Holy Strike, so this is not a second attack to press on cooldown. Icy Veins' rotation (Nov 27) and ConquestCapped (5 Dec) do not list it at all.",
+   "hammer_of_wrath": "Leave click-only for now. Learned at 44. ConquestCapped puts it on the single-target list when the target is below 20% health. Icy Veins says Hammer of Wrath and Holy Wrath are casts you should use only when you are not actively tanking, because a cast stops you blocking and parrying. Keep both notes. wowfdb lists it under spells a Protection Paladin seldom uses.",
+   "holy_wrath": "Leave click-only. Learned at 50. Only hits Undead and Demons. ConquestCapped: 2 second cast, use on those packs only when nothing is hitting you. Icy Veins: when not actively tanking, and do not cast it while a pack is hitting you. Already in this feed's dungeon AoE notes.",
+   "voice_of_truth_on_the_plate": "Voice of Truth is already trained at 23 and has no button on the built-in plate. Add it. A 3 minute cooldown can sit on click-only. If Holy Shield takes Naga 12 and Seal of Righteousness takes Holy Shield's old click-only slot, the six click-only slots are Voice of Truth, Seal of Light, Seal of Wisdom, Seal of Righteousness, Hammer of Wrath and Holy Wrath, and Hammer of the Righteous stays in the spellbook until you want a pack swap.",
+   "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-rotation/ ; https://mobalytics.gg/wow-forever/classes/protection-paladin-guide ; https://wowfdb.com/classes/paladin/protection/spells/ ; https://metabot.gg/en/wow-forever/abilities/paladin-hammer-of-the-righteous ; https://foreverdb.net/class/Paladin/talents",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides"
+  }
  }
 }
