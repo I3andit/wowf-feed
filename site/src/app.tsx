@@ -3885,8 +3885,128 @@ function OsricNews() {
   );
 }
 
+// ===== Buffs and cooldowns to watch (Dec 6, Bot request): per-character lists from the feed's optional top-level
+// `watch` key. Read defensively like the gold and Osric sections: a missing or misshapen part is skipped and unknown
+// fields are ignored. Nothing here is ticked or saved. A row counts from its from_level up to, not including, its
+// until_level, against the level set on the page (the game sync writes it); rows he has not learned yet sit greyed
+// in the "Coming later" fold with the feed's coming_later text. `show: "icon"` rows also make the tracker strip.
+const WATCH: any = WF_DATA.watch && typeof WF_DATA.watch === "object" && !Array.isArray(WF_DATA.watch) ? WF_DATA.watch : null;
+type WType = "buff" | "debuff" | "proc" | "cooldown";
+type WKind = { type: WType; label: string; one: string; hint: string; color: string };
+const W_TYPES: WKind[] = [
+  { type: "buff", label: "Buffs", one: "Buff", hint: "keep up", color: FEL },
+  { type: "debuff", label: "Debuffs", one: "Debuff", hint: "keep on the target", color: "#ff6a5a" },
+  { type: "proc", label: "Procs", one: "Proc", hint: "watch for", color: GOLD_HI },
+  { type: "cooldown", label: "Cooldowns", one: "Cooldown", hint: "press when it counts", color: "#3fa9ff" },
+];
+const wKind = (t: WType): WKind => W_TYPES.find((k: WKind) => k.type === t) || W_TYPES[3];
+type WRow = { name: string; type: WType; action: string; why: string; note: string; from: number; until: number; icon: string; track: boolean };
+// The row's own icon when the sprite has it; for Osric the page's guess from the spell name; else the name as sent,
+// which Icon draws as the first two letters of the spell.
+function wIcon(r: any, who: Who): string {
+  const own = typeof r.icon === "string" ? r.icon : "";
+  if (own && ICON_POS[own] !== undefined) return own;
+  return (who === "P" ? oIcon(r) : undefined) || own;
+}
+function wRows(who: Who): WRow[] {
+  const num = (x: unknown, d: number): number => (typeof x === "number" && isFinite(x) ? x : d);
+  return gl(oo(oo(WATCH)[who]).rows).filter((r: any) => !!gs(r.name) && W_TYPES.some((k: WKind) => k.type === r.type)).map((r: any) => ({
+    name: gs(r.name), type: r.type as WType, action: gs(r.action), why: gs(r.why), note: gs(r.note),
+    from: num(r.from_level, 1), until: num(r.until_level, 99), icon: wIcon(r, who), track: r.show === "icon",
+  }));
+}
+const WATCH_WHOS: Who[] = (["C", "V", "K", "D", "P"] as Who[]).filter((w: Who) => (w === "C" || w === "V" || (w === "K" && HAS_K) || (w === "D" && HAS_D) || (w === "P" && HAS_P)) && wRows(w).length > 0);
+const HAS_WATCH: boolean = WATCH_WHOS.length > 0;
+const WATCH_TITLE: string = gs(oo(WATCH).title) || "Buffs and cooldowns to watch";
+const WATCH_CAPTION = "What to keep up, keep on the target and watch for, at the level set on the page. Tracker marks what earns a spot on a buff or cooldown bar; the rest is for when the situation comes up. Open Why for the reasoning.";
+
+function WatchRow({ r, lv }: { r: WRow; lv: number }) {
+  const k = wKind(r.type);
+  const late = r.from > lv;
+  return (
+    <div style={{ ...P_BOX, display: "flex", gap: 8, alignItems: "flex-start", opacity: late ? 0.6 : 1 }}>
+      <Icon icon={r.icon} size={28} name={r.name} tip={`${k.one}: ${k.hint}`} ring={late ? "#555" : k.color} dim={late} />
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
+          <span style={{ color: "#fff", fontSize: 13, fontWeight: 600 }}>{r.name}</span>
+          {late ? <OLv lv={r.from} cur={lv} /> : null}
+          {late ? <span style={{ fontSize: 10, color: MUTED }}>{k.one}</span> : null}
+          {r.track ? <span title="Worth a spot on a buff or cooldown tracker bar" style={{ fontSize: 9, fontWeight: 800, letterSpacing: ".08em", textTransform: "uppercase", padding: "1px 6px", borderRadius: 4, border: `1px solid ${late ? "#555" : k.color}`, color: late ? MUTED : k.color }}>Tracker</span> : null}
+        </div>
+        {r.action ? <div style={P_TEXT}>{r.action}</div> : null}
+        {r.why || r.note ? <OFold label="Why">{r.why ? <span>{r.why}</span> : null}{r.note ? <span className="wf-acq-note">{r.note}</span> : null}</OFold> : null}
+      </div>
+    </div>
+  );
+}
+
+function WatchBoard({ who, lv }: { who: Who; lv: number }) {
+  const w = oo(oo(WATCH)[who]);
+  const rows = wRows(who);
+  if (!rows.length) return <Text>{`${whoName(who)}'s watch list is not on the table yet. The research feed adds it under the top-level watch key.`}</Text>;
+  const live = rows.filter((r: WRow) => r.from <= lv && lv < r.until);
+  const later = rows.filter((r: WRow) => r.from > lv).sort((a: WRow, b: WRow) => a.from - b.from);
+  const track = live.filter((r: WRow) => r.track);
+  const fed: number | null = typeof w.level === "number" && isFinite(w.level) ? w.level : null;
+  const src = gs(w.level_source);
+  const group = (k: WKind) => {
+    const xs = live.filter((r: WRow) => r.type === k.type);
+    if (!xs.length) return null;
+    return (
+      <div key={k.type} style={{ display: "grid", gap: 4, alignContent: "start" }}>
+        <span style={P_LABEL}><span style={{ color: k.color }}>●</span> {k.label} · {k.hint} ({xs.length})</span>
+        {xs.map((r: WRow, i: number) => <WatchRow key={i} r={r} lv={lv} />)}
+      </div>
+    );
+  };
+  return (
+    <Frame accent={whoColor(who)} title={`${gs(w.name) || whoName(who)} · level ${lv}`} icon={whoIcon(who)} right={<span style={{ fontSize: 11, color: MUTED, whiteSpace: "nowrap" }}>{live.length} to watch{later.length ? ` · ${later.length} later` : ""}</span>}>
+      {gs(w.spec) ? <div style={{ fontSize: 12, color: MUTED, marginTop: -6, marginBottom: 10 }}>{gs(w.spec)}</div> : null}
+      {track.length ? (
+        <div style={{ ...P_BOX, display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center", marginBottom: 10 }}>
+          <span style={P_LABEL}>On a tracker bar ({track.length})</span>
+          {W_TYPES.map((k: WKind) => {
+            const xs = track.filter((r: WRow) => r.type === k.type);
+            return xs.length ? <span key={k.type} style={{ display: "inline-flex", flexWrap: "wrap", gap: 4, alignItems: "center" }}>{xs.map((r: WRow, i: number) => <Icon key={i} icon={r.icon} size={34} name={r.name} tip={r.action} ring={k.color} foot={`${k.one}: ${k.hint}`} />)}</span> : null;
+          })}
+        </div>
+      ) : null}
+      {live.length ? (
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: 12, alignItems: "start" }}>
+          <div style={{ display: "grid", gap: 12, alignContent: "start" }}>{W_TYPES.slice(0, 3).map(group)}</div>
+          <div style={{ display: "grid", gap: 12, alignContent: "start" }}>{group(W_TYPES[3])}</div>
+        </div>
+      ) : <div style={{ ...P_TEXT, color: MUTED }}>Nothing on this list is learned at level {lv} yet.</div>}
+      {later.length || gs(w.coming_later) ? (
+        <div style={{ marginTop: 10 }}>
+          <OFold label={later.length ? `Coming later (${later.length})` : "Coming later"}>
+            {gs(w.coming_later) ? <span>{gs(w.coming_later)}</span> : null}
+            {later.map((r: WRow, i: number) => <WatchRow key={i} r={r} lv={lv} />)}
+          </OFold>
+        </div>
+      ) : null}
+      {fed === null ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed has no confirmed level for him, so the rows follow the level on the page, {lv}.</div>
+        : fed !== null && fed !== lv ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed wrote this list with him at level {fed}; the page has him at {lv}, so the rows follow {lv}.</div>
+        : fed !== null ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed wrote this list with him at level {fed}.</div> : null}
+    </Frame>
+  );
+}
+
+// One character's board in his own view; in the All view a picker over the characters that have a list.
+function WatchSection({ view, lvOf }: { view: View; lvOf: (w: Who) => number }) {
+  const [pick, setPick] = useState<Who>(WATCH_WHOS[0] || "C");
+  const who: Who = view === "both" ? (WATCH_WHOS.indexOf(pick) >= 0 ? pick : WATCH_WHOS[0] || "C") : view;
+  return (
+    <>
+      {view === "both" && WATCH_WHOS.length > 1 ? <Segmented options={WATCH_WHOS.map((w: Who) => ({ value: w, label: `${whoName(w)} · ${lvOf(w)}` }))} value={who} onChange={(v: string) => setPick(v as Who)} /> : null}
+      <WatchBoard who={who} lv={lvOf(who)} />
+      <GoldMeta o={oo(WATCH)} />
+    </>
+  );
+}
+
 const OSRIC_NAV: NavGroup[] = [
-  { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Talent plan", id: "osric" }, { label: "Rotation", id: "osric-rotation" }, { label: "Macros", id: "osric-macros" }, { label: "Trainer", id: "osric-trainer" }] },
+  { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Talent plan", id: "osric" }, { label: "Rotation", id: "osric-rotation" }, ...(HAS_WATCH ? [{ label: "Watch list", id: "watch" }] : []), { label: "Macros", id: "osric-macros" }, { label: "Trainer", id: "osric-trainer" }] },
   { label: "Plan", items: [{ label: "Stats and gear", id: "osric-gear" }, { label: "Dungeons", id: "osric-dungeons" }, { label: "Tuning", id: "osric-news" }] },
 ];
 // His whole page, in place of the shared class boards (dungeon gear, rotations, Naga, macros, talents, gear, professions).
@@ -3901,6 +4021,11 @@ function OsricSections({ lv }: { lv: number }) {
       <Section heading="Rotation, seals, auras and blessings" id="osric-rotation" caption="Priority lists for questing and tanking, then what to keep up. Sources and dates under each block.">
         <OsricRotation lv={lv} />
       </Section>
+      {HAS_WATCH ? (
+      <Section heading={WATCH_TITLE} id="watch" caption={WATCH_CAPTION}>
+        <WatchSection view="P" lvOf={() => lv} />
+      </Section>
+      ) : null}
       <Section heading="Macros" id="osric-macros" caption="Copy, check length (255 max) and open “What it does”. Macros for spells he has not learned yet sit in their own row.">
         <OsricMacros lv={lv} />
       </Section>
@@ -4208,7 +4333,7 @@ export default function App() {
       <Hero view={view} setView={setView} />
       {/* Layout Nov 6 (Claude, for Jason): in-session sections first, reference after, launch night folded at the bottom. Keep this order and the sticky bar. */}
       <StickyNav lvC={lvC} lvV={lvV} lvK={lvK} lvD={lvD} lvP={lvP} view={view} setView={setView} groups={pOnly ? [...OSRIC_NAV.slice(0, 1), { label: "Plan", items: [...OSRIC_NAV[1].items, ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] }, { label: "Reference", items: [{ label: "Addons", id: "addons" }, { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }] }] : [
-        { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Dungeon gear", id: "runs" }, { label: "Rotations", id: "rotations" }, { label: "Naga binds", id: "naga" }, { label: "Macros", id: "macros" }, { label: "Talents", id: "builds" }] },
+        { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Dungeon gear", id: "runs" }, { label: "Rotations", id: "rotations" }, ...(HAS_WATCH ? [{ label: "Watch list", id: "watch" }] : []), { label: "Naga binds", id: "naga" }, { label: "Macros", id: "macros" }, { label: "Talents", id: "builds" }] },
         { label: "Plan", items: [...(showC || view === "D" ? [{ label: "Leveling path", id: "path" }] : []), { label: "Gear and dungeons", id: "gear" }, { label: "Professions", id: "profs" }, ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] },
         { label: "Reference", items: [{ label: "Addons", id: "addons" }, ...(view === "both" ? [{ label: "Characters", id: "chars" }] : []), { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }, { label: "Launch night", id: "launch" }] },
       ]} />
@@ -4232,6 +4357,13 @@ export default function App() {
       <Section heading="Rotations" id="rotations" caption="Questing vs dungeon priorities per spec, as icon strips. Sources and dates under each.">
         <RotationBoard lvV={lvV} lvC={lvL} lvK={lvK} view={view} />
       </Section>
+
+      {/* Dec 6 (Bot request): what to keep up and watch for, right under the rotation it belongs to. */}
+      {HAS_WATCH ? (
+      <Section heading={WATCH_TITLE} id="watch" caption={WATCH_CAPTION}>
+        <WatchSection view={view} lvOf={lvOf} />
+      </Section>
+      ) : null}
 
       <Section heading="Naga V2 Pro binds" id="naga" caption="From your notes: 6-button plate, Synapse Standard mode, Hypershift off. Shift+Naga is the second layer, so 12 combat binds.">
         {view !== "V" ? <Segmented options={(use12 && nagaSpec !== "enh" && !isK(nagaSpec) && lockOld ? [{ value: "aff", label: "Spec 1 · Affliction" }, { value: "demo", label: "Spec 2 · Demonology" }, { value: "enh", label: "Enhancement" }] : specOptions).filter((o: { value: string }) => view === "both" || (view === "K" ? isK(o.value) : o.value !== "enh" && !isK(o.value)))} value={nagaSpec} onChange={(v: string) => { setNagaSpec(v); setStagePick(null); }} /> : null}
