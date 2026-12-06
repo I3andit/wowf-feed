@@ -23526,6 +23526,18 @@
   "feed_rows": [
    {
     "lead": "Dec 6",
+    "title": "Osric is 23 (Redoubt 2/5); gathering refreshed for Mining 45 and Herbalism 72",
+    "detail": "The game sync now has Osric at 23 with Mining 45 and Herbalism 72. The level note opens at 23: 14 talent points, Redoubt 2/5 on Wowhead's path, Redoubt finishes at 26. Briarthorn is now open and is the main herbalism skill-up; Mageroyal still gives skill; train Journeyman Herbalism before the Apprentice cap at 75 (3 points away). Mining is still Copper, with Journeyman Mining 5 points away at 50. Keep gathering in the Barrens; Hillsbrad nodes still need Tin 65 and Bruiseweed 100. Em dashes cleaned in four older feed details and one later gold-farm note. Paladin tank tuning is still announced for Monday Dec 7, not live.",
+    "meta": "Game sync (Dec 6); gathering sources dated Dec 6; Blizzard hotfix notes last checked Dec 6 about 11:30 AM ET",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://botwowforever.com/ ; https://bytetavern.com/ ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06"
+   },
+   {
+    "lead": "Dec 6",
     "title": "Osric follow-up: real skills (Mining 42, Herbalism 64), gathering plan, dungeon notes, icons",
     "detail": "After the page went live: Osric's gathering advice now matches Mining 42 and Herbalism 64 (Barrens for Copper, Mageroyal and Briarthorn at 70; train Journeyman Herbalism now; Hillsbrad nodes need Tin 65, Silver 75, Bruiseweed 100, Kingsblood 125). The talent math is fixed (12 Retribution points then Redoubt from level 22). Dungeon notes moved to the shared per-dungeon list under key P, row icons added, Swift Judgement macro is now level 37. Paladin tank tuning is still announced for Monday Dec 7, not live (re-checked Dec 6 about 11:30 AM ET).",
     "meta": "Jason's skill numbers (Dec 6), guide sources dated Dec 6, Blizzard hotfix notes re-read Dec 6",
@@ -24204,7 +24216,7 @@
    {
     "lead": "Nov 7",
     "title": "Build 70862: afternoon/evening hotfix + item waves; still no Shaman/Warlock class hits",
-    "detail": "1mw after morning baseline (~14:35 UTC / 9:35 AM ET through ~22:00 UTC): many 70862 hotfix caches (e.g. 166 / 150 / 34 / 19 / 17 / 13 / 10 / 7 / 6 changes) and dozens of item discoveries (dungeon greens, odd-ilvl Thunderfury/Sulfuras/Benediction/Anathema names — unconfirmed). Some waves list Spells counts; 1mw patch-notes analyzer for afternoon caches: no Shaman or Warlock spell/talent hits (Druid Ravage/Bear Form + Warrior Gore Drinker tooltip flips already logged at 9 AM). foreverchanges.pro ~22:17 UTC: Priest Fear Ward castable in Shadowform (not Jason's classes). Blizzard hub / Kaivax still Nov 6 Forever Hotfixes list only (Nov 7 forum reply restates same).",
+    "detail": "1mw after morning baseline (~14:35 UTC / 9:35 AM ET through ~22:00 UTC): many 70862 hotfix caches (e.g. 166 / 150 / 34 / 19 / 17 / 13 / 10 / 7 / 6 changes) and dozens of item discoveries (dungeon greens, odd-ilvl Thunderfury/Sulfuras/Benediction/Anathema names, unconfirmed). Some waves list Spells counts; 1mw patch-notes analyzer for afternoon caches: no Shaman or Warlock spell/talent hits (Druid Ravage/Bear Form + Warrior Gore Drinker tooltip flips already logged at 9 AM). foreverchanges.pro ~22:17 UTC: Priest Fear Ward castable in Shadowform (not Jason's classes). Blizzard hub / Kaivax still Nov 6 Forever Hotfixes list only (Nov 7 forum reply restates same).",
     "meta": "1mw.io news + patch-notes; foreverchanges.pro Nov 7",
     "status": {
      "label": "Unofficial, single source",
@@ -24216,7 +24228,7 @@
    {
     "lead": "Nov 6",
     "title": "Official Nov 6 hotfixes: Voidwalker +40 HP, Soul Siphon/Wrack fix, Orc Command pet fix, LW Tanning Rack 125",
-    "detail": "Kaivax Official Forever Hotfixes Nov 6 (US 2403040 / news.blizzard.com / EU mirror; posted ~2:34 AM UTC Nov 6, restated in a Nov 7 forum reply). Warlock: Voidwalker base health +~40 at all levels; Soul Siphon no longer incorrectly causes Wrack to increase its own damage. Orc: some Warlock pet abilities were benefitting too much from Command — fixed. Leatherworking: Tanning Rack skill req 125 (was 140); Tanning Rack skill-ups −15. Skinning: \"Rough Wolf Pelts\" auto-cancels if you unlearn Skinning. No Shaman spell changes. Catch-up/v13 had misread this post as Nov 5-only NPC/PvP list — corrected this run. Read Nov 7 ~9:25 AM ET.",
+    "detail": "Kaivax Official Forever Hotfixes Nov 6 (US 2403040 / news.blizzard.com / EU mirror; posted ~2:34 AM UTC Nov 6, restated in a Nov 7 forum reply). Warlock: Voidwalker base health +~40 at all levels; Soul Siphon no longer incorrectly causes Wrack to increase its own damage. Orc: some Warlock pet abilities were benefitting too much from Command, now fixed. Leatherworking: Tanning Rack skill req 125 (was 140); Tanning Rack skill-ups −15. Skinning: \"Rough Wolf Pelts\" auto-cancels if you unlearn Skinning. No Shaman spell changes. Catch-up/v13 had misread this post as a Nov 5-only NPC/PvP list, corrected this run. Read Nov 7 ~9:25 AM ET.",
     "meta": "Blizzard news + forums (Kaivax), Nov 6",
     "status": {
      "label": "Official",
@@ -24252,7 +24264,7 @@
    {
     "lead": "Nov 6",
     "title": "Build 70790: afternoon/evening hotfix + item waves; no Shaman/Warlock class hits",
-    "detail": "1mw.io after morning baseline (post-12:40Z through ~21:40 UTC): multiple 70790 hotfix caches (e.g. 246 / 87 / 54 / 31 / 26 changes) and item discoveries (dungeon greens, odd-ilvl Thunderfury/Sulfuras/etc. names at low ilvl — unconfirmed). Class analyzer on Nov 6 waves: no Shaman or Warlock spell/talent changes; noted non-class hits include Druid Ravage/Bear Form tooltip and Warrior Gore Drinker (Reckless Swings). Still live build 1.60.1.70790. Tag Unofficial until Blizzard posts numbers. Read Nov 6 ~6:25 PM ET.",
+    "detail": "1mw.io after morning baseline (post-12:40Z through ~21:40 UTC): multiple 70790 hotfix caches (e.g. 246 / 87 / 54 / 31 / 26 changes) and item discoveries (dungeon greens, odd-ilvl Thunderfury/Sulfuras/etc. names at low ilvl, unconfirmed). Class analyzer on Nov 6 waves: no Shaman or Warlock spell/talent changes; noted non-class hits include Druid Ravage/Bear Form tooltip and Warrior Gore Drinker (Reckless Swings). Still live build 1.60.1.70790. Tag Unofficial until Blizzard posts numbers. Read Nov 6 ~6:25 PM ET.",
     "meta": "1mw.io news + patch-notes + foreverchanges.pro Nov 6",
     "status": {
      "label": "Unofficial, single source",
@@ -24276,7 +24288,7 @@
    {
     "lead": "Nov 6",
     "title": "Official Nov 5 Forever hotfixes (also listed under Nov 6 article), NPC/PvP/quests",
-    "detail": "November 5 section of the Forever Hotfixes article (and the Nov 6 Kaivax post that also carries Nov 6 class/profession lines — see newer feed row): Yarrog Baneshadow / Deathstalker Erland respawns, Zephras Druid trainer, Dustwallow murlocs, Pelluk, Zephras trade bags, Mild Spices 1c, Plainsrunning BG fixes, Sisterhood of Elune text. No Sham/WL in the Nov 5 section. Corrected Nov 7 9 AM after the Nov 6 Warlock/LW/Orc lines were missed in catch-up.",
+    "detail": "November 5 section of the Forever Hotfixes article (and the Nov 6 Kaivax post that also carries Nov 6 class/profession lines (see newer feed row)): Yarrog Baneshadow / Deathstalker Erland respawns, Zephras Druid trainer, Dustwallow murlocs, Pelluk, Zephras trade bags, Mild Spices 1c, Plainsrunning BG fixes, Sisterhood of Elune text. No Sham/WL in the Nov 5 section. Corrected Nov 7 9 AM after the Nov 6 Warlock/LW/Orc lines were missed in catch-up.",
     "meta": "Blizzard news + Kaivax, Nov 5 section (corrected Nov 7)",
     "status": {
      "label": "Official",
@@ -25149,11 +25161,11 @@
   }
  },
  "_meta": {
-  "version": 69,
-  "generated_at": "2026-12-06T11:29-05:00",
-  "source": "WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 70,
+  "generated_at": "2026-12-06T12:26-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: Osric follow-up data after page commit 22e2d5c: gathering advice for Mining 42 / Herbalism 64, dungeon notes moved to DUN_MORE.P, icons on his rows. Paladin tank tuning is still announced, not live."
+  "notes": "Dec 6: Osric at 23, Mining 45, Herbalism 72 after page commit c556fe0. Gathering and at_level refreshed. Paladin tank tuning is still announced, not live."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25599,7 +25611,7 @@
      "zone": "Maraudon",
      "levels": "60",
      "gph": "About 45, 50–55 with gathering",
-     "who": "Warlock, Shadow Priest, Hunter — Corvin and Drazhul later"
+     "who": "Warlock, Shadow Priest, Hunter, then Corvin and Drazhul later"
     }
    ],
    "note": "Hunter Dire Maul tribute (55–90 g/h), Rogue Blackrock Depths pickpocketing (45–65) and Frost Mage hyena pulls are in that table but do not match Jason's classes. Official Nov 20: you can reset and enter each dungeon only 5 times an hour (was 10), so a route under about 12 minutes will hit the cap.",
@@ -25651,11 +25663,11 @@
   "gathering": {
    "for": "P",
    "title": "Mining + Herbalism (Osric)",
-   "lead": "Osric's real skills (Jason, 6 Dec 2026): Mining 42, Herbalism 64 (First Aid 85, Cooking 1). Gathering is the gold plan before 30 and still adds as much as mob loot from 30-45 (ConquestCapped, 4 Dec). Mine and pick on your questing route instead of stopping to farm. Journeyman needs skill 50 and character level 10 (Apprentice stops at 75), Expert needs skill 125 and level 20, Artisan level 35.",
+   "lead": "Osric's skills from the game sync (6 Dec 2026): Mining 45, Herbalism 72. First Aid 85 and Cooking 1 were last reported earlier the same day. Gathering is the gold plan before 30 and still adds as much as mob loot from 30-45 (ConquestCapped, 4 Dec). Mine and pick on your questing route instead of stopping to farm. Journeyman needs skill 50 and character level 10 (Apprentice stops at 75), Expert needs skill 125 and level 20, Artisan level 35.",
    "mining": [
     {
-     "skill": "42-65 (you are 42)",
-     "nodes": "Copper (1, gives skill to about 100); train Journeyman at 50",
+     "skill": "45-65 (you are 45)",
+     "nodes": "Copper (1, gives skill to about 100); train Journeyman at 50, 5 points away",
      "horde": "The Barrens (safe from about 18), Silverpine; Durotar, Mulgore and Tirisfal are below your level",
      "best": "Copper Ore ~1s 98c"
     },
@@ -25686,14 +25698,8 @@
    ],
    "herbalism": [
     {
-     "skill": "64-70 (you are 64)",
-     "nodes": "Mageroyal (50) and Earthroot (15); Peacebloom and Silverleaf (1) are green; Briarthorn unlocks at 70",
-     "horde": "The Barrens, Silverpine; Mulgore (north) is below your level",
-     "best": "Earthroot ~1s 29c"
-    },
-    {
-     "skill": "70-115",
-     "nodes": "Briarthorn (70), Stranglekelp (85, underwater), Bruiseweed (100), Wild Steelbloom (115)",
+     "skill": "70-115 (you are 72)",
+     "nodes": "Briarthorn (70, now open, main skill-up), Mageroyal (50, still a skill-up until about 100); Peacebloom, Silverleaf and Earthroot are green; Stranglekelp at 85 (underwater), Bruiseweed 100, Wild Steelbloom 115. Train Journeyman now; Apprentice caps at 75",
      "horde": "The Barrens (north low, south higher; Stranglekelp on the east coast, Wild Steelbloom in the southern hills), Silverpine",
      "best": "Briarthorn ~2s 80c"
     },
@@ -25722,7 +25728,7 @@
      "best": "Dreamfoil ~41s; Black Lotus ~14g"
     }
    ],
-   "at_his_level": "Herbalism 64: train Journeyman Herbalism now (you have the skill 50 and level 10 it needs); Apprentice stops at 75. Pick Mageroyal (50, still a skill-up) and Briarthorn the moment you reach 70, only 6 points away. Peacebloom and Silverleaf are green from 50 and Earthroot from 65, so skip them for skill and sell them only if they are on your path. Stranglekelp is at 85 and grows underwater along the eastern Barrens coast. The Barrens is the best zone (safe from level 15, densest Mageroyal and Briarthorn); Silverpine is the backup. Mining 42: keep mining every Copper vein you pass, since Copper gives skill up to about 100, so it carries you right through 65. Barrens or Silverpine at your level (the Barrens is safe from about 18). Train Journeyman Mining at skill 50, 8 points away. Tin appears at 65 and Silver at 75, so the Tin and Silver veins you see in Hillsbrad or Stonetalon are not minable yet. Hillsbrad Foothills (Mobalytics' 22-25 grind spot) has Mining Tin 65, Silver 75 and Iron 125, and herbs Bruiseweed 100, Wild Steelbloom 115, Kingsblood 125 and Liferoot 150. At 42 and 64 you can pick almost nothing there, so level in Hillsbrad and gather in the Barrens until Mining reaches about 65 and Herbalism about 100. Silver Ore is the best early mining seller once you can mine it; Briarthorn and Earthroot sell now.",
+   "at_his_level": "Herbalism 72: Briarthorn (70) is now open and is your main skill-up. Mageroyal (50) still gives skill until about 100. Peacebloom and Silverleaf are green from 50 and Earthroot from 65, so skip them for skill and sell them only if they are on your path. Train Journeyman Herbalism now if you have not; Apprentice caps at 75, only 3 points away, and you cannot go past 75 without it. Stranglekelp unlocks at 85 and grows underwater along the eastern Barrens coast. The Barrens is still the best zone (safe from level 15, densest Briarthorn and Mageroyal); Silverpine is the backup. Mining 45: keep mining every Copper vein you pass. Copper gives skill up to about 100, so it carries you through Tin at 65. Barrens or Silverpine at your level (the Barrens is safe from about 18). Train Journeyman Mining at skill 50, 5 points away. Tin appears at 65 and Silver at 75, so the Tin and Silver veins you see in Hillsbrad or Stonetalon are not minable yet. Hillsbrad Foothills (Mobalytics' 22-25 grind spot) has Mining Tin 65, Silver 75 and Iron 125, and herbs Bruiseweed 100, Wild Steelbloom 115, Kingsblood 125 and Liferoot 150. At Mining 45 and Herbalism 72 you can pick almost nothing there, so level in Hillsbrad and gather in the Barrens until Mining reaches about 65 and Herbalism about 100. Silver Ore is the best early mining seller once you can mine it; Briarthorn sells now.",
    "best_sellers_30_45": "ConquestCapped (EU, 4 Dec), best first: Sungrass (Herb 230), Truesilver Ore (Mining 230), Firebloom (205), Gold Ore (155), Mithril Ore (175), Goldthorn (170), Fadeleaf (160), Grave Moss (120). The Hinterlands and Tanaris have the most Truesilver; Arathi and the Badlands the most Gold.",
    "sell": [
     {
@@ -25779,14 +25785,14 @@
    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-mining/ ; https://warcraftmaps.com/professions/mining/leveling ; https://warcraftmaps.com/professions/herbalism/leveling ; https://wowsod.pro/wow-forever/professions/mining ; https://lfcarry.com/guides/wow-forever-mining ; https://www.method.gg/wow-forever/herbalism-in-wow-forever-leveling-guide-herbalism-items-enchants-trainers ; https://timesaver.gg/tools/wow-forever/professions/herbalism ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://botwowforever.com/ (Mining and Herbalism routes, read 6 Dec) ; https://www.space4games.com/ (profession ranks, 6 Dec) ; https://bytetavern.com/ (herb levels and Hillsbrad spawn counts, 6 Dec) ; https://wow.gg/ (profession trainers, 6 Dec)",
    "_date": "2026-12-06",
    "_tag": "Unofficial, guides (AH prices EU, not his realm); Official (AH deposit)",
-   "trainers": "Journeyman and higher Herbalism: Martha Alliestar (Undercity), Jandi (Orgrimmar), Komin Winterhoof (Thunder Bluff). Apprentice-only Herbalism trainer in Hillsbrad is Aranae Venomblood (Tarren Mill). wow.gg, foreverspec, read 6 Dec. Any Mining trainer teaches Journeyman at skill 50."
+   "trainers": "Train Journeyman Herbalism now if you have not (needed before you pass the Apprentice cap at 75): Martha Alliestar (Undercity), Jandi (Orgrimmar), Komin Winterhoof (Thunder Bluff). Apprentice-only Herbalism trainer in Hillsbrad is Aranae Venomblood (Tarren Mill). wow.gg, foreverspec, read 6 Dec. Any Mining trainer teaches Journeyman at skill 50; you are 5 points away."
   }
  },
  "osric": {
   "key": "P",
   "last_checked": "2026-12-06",
   "title": "Osric Palebrand · Protection Paladin",
-  "lead": "Undead Prot Paladin, level 22-23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
+  "lead": "Undead Prot Paladin, level 23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
   "status": {
    "text": "Wowhead's reader page (r.jina.ai) refused reads on Dec 6 (401). The Wowhead order below comes from search-index excerpts of the guide plus a video that follows it. Not a full read. Re-read next run.",
    "_tag": "Read gap",
@@ -26066,7 +26072,8 @@
      {
       "lv": "46-50",
       "talent": "Improved Seals (Holy)",
-      "rank": "5/5"
+      "rank": "5/5",
+      "icon": "ability_thunderbolt"
      },
      {
       "lv": "51-52",
@@ -26081,7 +26088,8 @@
      {
       "lv": "54-58",
       "talent": "Deflection (Ret)",
-      "rank": "5/5"
+      "rank": "5/5",
+      "icon": "ability_parry"
      },
      {
       "lv": "59-60",
@@ -26096,8 +26104,8 @@
    }
   ],
   "at_level": {
-   "lv": 22,
-   "text": "Level 22-23 note. A level has (level - 9) talent points, so you have 13 at 22 and 14 at 23. On Wowhead's 0/32/19 path the first 12 are all Retribution (Benediction 5, Sanctified Judgement 3, Conviction 2, Pursuit of Justice 2), so level 22 is Redoubt 1/5 and level 23 is Redoubt 2/5. Points at 24, 25 and 26 finish Redoubt, then Precision at 27-29. If you followed Icy Veins instead, levels 15-19 went to Conviction 3 and Improved Judgement 2, and both paths agree from 20 on. Trainer at 22: Concentration Aura; at 24: Turn Undead. Official Dec 3: Sanctified Judgement no longer returns extra mana with Benediction (bug fix, so the Wowhead combo returns less than before). The game sync reports level 22 and the card says 23, so this note opens at 22 and stays open as a fold at 23.",
+   "lv": 23,
+   "text": "You have 14 talent points at 23 (a level has level minus 9 points). On Wowhead's 0/32/19 path the first 12 went to Retribution (Benediction 5, Sanctified Judgement 3, Conviction 2, Pursuit of Justice 2), so you are at Redoubt 2/5. Points at 24, 25 and 26 finish Redoubt, then Precision at 27-29. If you followed Icy Veins instead, levels 15-19 went to Conviction 3 and Improved Judgement 2, and both paths agree from 20 on. Trainer next: Turn Undead at 24 (you already have Concentration Aura from 22). Official Dec 3: Sanctified Judgement no longer returns extra mana with Benediction (bug fix, so the Wowhead combo returns less than before).",
    "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://timesaver.gg/guides/wow-forever/paladin/protection/talents ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
    "_date": "2026-12-06"
   },
