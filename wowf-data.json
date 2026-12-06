@@ -23526,6 +23526,18 @@
   "feed_rows": [
    {
     "lead": "Dec 6",
+    "title": "Watch track fields for the in-game tracker bar",
+    "detail": "War Table 1.15.0 follows show: icon watch rows. This run adds the optional track object (how, names, and Forever aura ids only when confirmed). Improved Stormstrike reset and Corvin's Touch of the Grave are list rows (no confirmed aura to follow). Clearcasting is 16870, Flurry buff 16257 (not talent 16256), Judgement of Fury ranks 3-7, and the four Demonic Sacrifice buffs are named in the Forever client. Demonic Brand's 10 s debuff id and Flurry's empty tooltip are called out. Character board names still match the in-game names. plate_plan unchanged.",
+    "meta": "ForeverDB client extract 1.60.1.71309 (5 Dec 2026) and GameMaps Forever spell pages, read 6 Dec 2026. Wowhead Forever pages could not be fetched this run (403 / r.jina.ai 401).",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "ForeverDB spell pages, WoW Forever client build 1.60.1.71309, extracted 2026-12-05, read 2026-12-06 ; GameMaps WoW Forever spell pages, read 2026-12-06. Wowhead Forever search index used only to locate Swift Judgement 1310994 and related spell URLs; those pages themselves were not read.",
+    "_date": "2026-12-06"
+   },
+   {
+    "lead": "Dec 6",
     "title": "Osric notes from a paladin overview video",
     "detail": "Prot-relevant claims from a paladin overview video transcript Jason pasted (creator opinion, unofficial, no title or URL) were folded into osric and watch.P. Fast 1H and shield stays the tank default; 2H questing is an option. Verified item names: Aegis of the Scarlet Commander, Hand of Righteousness, Ravager, Mograine's Might, Chain of the Scarlet Crusade, Forsaken Greataxe, Carrot on a Stick, The Desert Rose. The video's 'Forsaken Charger at 40 from the trainer' is the level 60 epic name; level 40 is Summon Warhorse from a short quest. Conflicts with prior Kings-default, Icy Veins' Hand of Righteousness listing, and the 400-700 gold epic-mount hearsay are logged. plate_plan unchanged.",
     "meta": "Paladin overview video transcript Jason pasted, 6 Dec 2026, creator opinion, unofficial; cross-checked against the feed and Wowhead item pages",
@@ -25197,11 +25209,11 @@
   }
  },
  "_meta": {
-  "version": 74,
-  "generated_at": "2026-12-06T15:11-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 75,
+  "generated_at": "2026-12-06T16:01-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Dec 6: Osric Prot notes from a paladin overview video (unofficial), cross-checked against the feed and Wowhead item pages. plate_plan unchanged. Page does not draw watch or plate_plan."
+  "notes": "Dec 6: watch.track added for the addon tracker bar. Character first names unchanged (Corvin, Zanjiro, Kestrik, Drazhul, Osric). plate_plan unchanged."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -27082,7 +27094,7 @@
  "watch": {
   "title": "Buffs and cooldowns to watch",
   "lead": "What each character should keep up, keep on the target, and watch for, at the last confirmed level in this feed. Every row is a spell, talent, racial or pet already in the rotations, trainer lists or racials. from_level is when he learns it (trainer or the talent order in this feed). show is a hint only: icon means it belongs on a tracker bar, list means check it when the situation comes up. The page does not draw this section yet.",
-  "_source": "Feed rotations, trainer rows, racials and talent orders in wowf-data.json, read 2026-12-06. Levels are last confirmed in the feed (gold fits, Osric at_level, trainer screenshot notes), not stale CHARS fallbacks.",
+  "_source": "Feed rotations, trainer rows, racials and talent orders in wowf-data.json, read 2026-12-06. Levels are last confirmed in the feed (gold fits, Osric at_level, trainer screenshot notes), not stale CHARS fallbacks. Watch track fields (6 Dec 2026): Forever aura ids and names from ForeverDB (client build 1.60.1.71309, extracted 2026-12-05) and GameMaps Forever spell pages. Wowhead reader (r.jina.ai) returned 401 and wowhead.com/forever returned 403 this run, so ids were not taken from a live Wowhead tooltip. Unconfirmed Forever ids were omitted.",
   "_date": "2026-12-06",
   "_tag": "Unofficial, compiled from the feed; Official tags on individual facts stay with those facts",
   "C": {
@@ -27101,7 +27113,14 @@
      "from_level": 1,
      "icon": "spell_shadow_ragingscream",
      "show": "icon",
-     "until_level": 20
+     "until_level": 20,
+     "track": {
+      "how": "aura",
+      "names": [
+       "Demon Skin",
+       "Demon Armor"
+      ]
+     }
     },
     {
      "name": "Demon Armor",
@@ -27110,7 +27129,13 @@
      "action": "Refresh whenever it falls off.",
      "from_level": 20,
      "icon": "spell_shadow_ragingscream",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Demon Armor"
+      ]
+     }
     },
     {
      "name": "Imp",
@@ -27120,7 +27145,13 @@
      "from_level": 1,
      "icon": "spell_shadow_summonimp",
      "show": "icon",
-     "until_level": 10
+     "until_level": 10,
+     "track": {
+      "how": "pet",
+      "names": [
+       "Imp"
+      ]
+     }
     },
     {
      "name": "Voidwalker",
@@ -27130,7 +27161,13 @@
      "from_level": 10,
      "icon": "spell_shadow_summonvoidwalker",
      "show": "icon",
-     "until_level": 20
+     "until_level": 20,
+     "track": {
+      "how": "pet",
+      "names": [
+       "Voidwalker"
+      ]
+     }
     },
     {
      "name": "Succubus / Incubus",
@@ -27139,7 +27176,14 @@
      "action": "Leave her out from 20 on this plan. Move her out of pack AoE.",
      "from_level": 20,
      "icon": "spell_shadow_summonsuccubus",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "pet",
+      "names": [
+       "Succubus",
+       "Incubus"
+      ]
+     }
     },
     {
      "name": "Corruption",
@@ -27184,16 +27228,23 @@
      "action": "Respec at 26, then keep Brand up on the pet's target.",
      "from_level": 26,
      "icon": "spell_fire_soulburn",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Demonic Brand"
+      ]
+     },
+     "note": "Follow the Demonic Brand debuff on the target, not Searing Pain. ForeverDB 1293695 is the talent (build 71309). Other client spells also named Demonic Brand (1293696, no tooltip; 1293697-1293699, consume-the-brand damage) were not confirmed as the 10 s target debuff, so no id is sent."
     },
     {
      "name": "Touch of the Grave",
      "type": "proc",
-     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Osric's card (same racial) gives a 20% chance to drain, at most once every 15 s, from Mobalytics; those numbers are unofficial.",
+     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Osric's card (same racial) gives a 20% chance to drain, at most once every 15 s, from Mobalytics; those numbers are unofficial. GameMaps Forever racial passives: 1260201 is the Warlock/Priest/Mage version, a 30% chance to drain Health from the target, up to 5% of your maximum Health; 1260189 is the Warrior/Paladin/Rogue version at 20%. Those are always-on passives, not a proc buff. No lasting buff on you or debuff on the target was confirmed in ForeverDB or GameMaps this run, so this row is a list row.",
      "action": "No button. Do not expect it to proc on rooted or crowd-controlled targets.",
      "from_level": 1,
      "icon": "spell_shadow_lifedrain",
-     "show": "icon"
+     "show": "list"
     },
     {
      "name": "Fear",
@@ -27220,7 +27271,13 @@
      "action": "Keep one in your bags. Use it when you would otherwise die or during Hellfire.",
      "from_level": 10,
      "icon": "inv_stone_04",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "item",
+      "names": [
+       "Healthstone"
+      ]
+     }
     },
     {
      "name": "Soulstone",
@@ -27229,7 +27286,13 @@
      "action": "In dungeons, Soulstone the healer before the run.",
      "from_level": 18,
      "icon": "spell_shadow_soulgem",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "item",
+      "names": [
+       "Soulstone"
+      ]
+     }
     },
     {
      "name": "Will of the Forsaken",
@@ -27274,7 +27337,23 @@
      "action": "This is a later Demonology tool, not something to track before 41.",
      "from_level": 41,
      "icon": "spell_shadow_psychicscream",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Burning Shadow",
+       "Fel Energy",
+       "Touch of Fire",
+       "Fel Stamina"
+      ],
+      "ids": [
+       18789,
+       18792,
+       18791,
+       18790
+      ]
+     },
+     "note": "Demonic Pact (ForeverDB 425464) is a passive talent, not a buff: it lets the sacrifice effect stay up when you summon a different demon. The 2-hour effects in the Forever client (ForeverDB, build 71309, no tooltips) are named Burning Shadow, Fel Energy, Touch of Fire and Fel Stamina (ids 18789, 18792, 18791, 18790). Those names line up with the talent text (Imp: 15% Shadow; Voidwalker: mana every 4 s; Succubus/Incubus: 15% Fire; Felhunter: health every 4 s), but the empty tooltips mean the pet-to-buff pairing is by name, not a tooltip re-read."
     }
    ]
   },
@@ -27293,7 +27372,13 @@
      "action": "Keep it on your weapon. Recast when the hour is up. No Rockbiter in dungeons (Mobalytics).",
      "from_level": 30,
      "icon": "spell_nature_cyclone",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "weapon",
+      "names": [
+       "Windfury Weapon"
+      ]
+     }
     },
     {
      "name": "Lightning Shield",
@@ -27311,7 +27396,13 @@
      "action": "Drop it for melee groups and refresh when it dies or you move.",
      "from_level": 10,
      "icon": "spell_nature_strengthofearthtotem02",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "totem",
+      "names": [
+       "Strength of Earth Totem"
+      ]
+     }
     },
     {
      "name": "Windfury Totem",
@@ -27320,7 +27411,13 @@
      "action": "Put it in the Air slot of Call of the Ancestors (dungeon preset), not on a Naga button. Refresh with the group.",
      "from_level": 32,
      "icon": "spell_nature_windfury",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "totem",
+      "names": [
+       "Windfury Totem"
+      ]
+     }
     },
     {
      "name": "Searing Totem",
@@ -27329,7 +27426,13 @@
      "action": "Drop Searing for most pulls. Use Magma only on durable packs.",
      "from_level": 10,
      "icon": "spell_fire_searingtotem",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "totem",
+      "names": [
+       "Searing Totem"
+      ]
+     }
     },
     {
      "name": "Flame Shock",
@@ -27347,8 +27450,8 @@
      "action": "Press Stormstrike on cooldown, and again when Improved Stormstrike resets it. In-combat mana from that talent is in the feed too.",
      "from_level": 25,
      "icon": "ability_shaman_stormstrike",
-     "show": "icon",
-     "note": "Talent levels follow the Icy Veins order in the feed, without Legacy Talented. Not a screenshot of his current talents."
+     "show": "list",
+     "note": "Talent levels follow the Icy Veins order in the feed, without Legacy Talented. Not a screenshot of his current talents. No aura is named Improved Stormstrike reset. ForeverDB talent 1223031 (build 71309): Stormstrike's cooldown can reset when you Dodge or Parry, and Stormstrike can grant 15 s of 50% mana regeneration while casting. The reset has no buff to follow. The 15 s buff's name and id were not confirmed this run, so this row is a list row, not a tracker icon."
     },
     {
      "name": "Flurry",
@@ -27358,7 +27461,16 @@
      "from_level": 25,
      "icon": "spell_nature_bloodlust",
      "show": "icon",
-     "note": "Exact rank at 34 is not confirmed in a screenshot."
+     "note": "Exact rank at 34 is not confirmed in a screenshot. Track the Flurry buff, not the talent. ForeverDB: talent is 16256; spell 16257 is also named Flurry (no tooltip in the client extract, build 71309). Classic Flurry buff ranks 16277-16280 are not in ForeverDB.",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Flurry"
+      ],
+      "ids": [
+       16257
+      ]
+     }
     },
     {
      "name": "Stormstrike",
@@ -27403,7 +27515,13 @@
      "action": "Drop it when a caster is targeting you or an ally with a dangerous spell.",
      "from_level": 30,
      "icon": "spell_nature_groundingtotem",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "totem",
+      "names": [
+       "Grounding Totem"
+      ]
+     }
     },
     {
      "name": "Ghost Wolf",
@@ -27468,7 +27586,16 @@
      "from_level": 20,
      "icon": "spell_nature_crystalball",
      "show": "icon",
-     "note": "The feed does not describe the proc window; treat the name as trained and watch for the buff."
+     "note": "The feed does not describe the proc window; treat the name as trained and watch for the buff. The buff is Clearcasting, not Omen of Clarity (the trained passive, ForeverDB 16864). Clearcasting id 16870 is from ForeverDB /spell/16870, client build 71309. 12536 is the Mage Clearcasting from Arcane Concentration; do not use it here.",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Clearcasting"
+      ],
+      "ids": [
+       16870
+      ]
+     }
     },
     {
      "name": "Leader of the Pack",
@@ -27569,7 +27696,14 @@
      "action": "Growl the loose mob. Challenging Roar when several leave you.",
      "from_level": 10,
      "icon": "ability_physical_taunt",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "cooldown",
+      "names": [
+       "Growl",
+       "Challenging Roar"
+      ]
+     }
     },
     {
      "name": "Frenzied Regeneration",
@@ -27680,7 +27814,13 @@
      "action": "Refresh whenever it falls off, before you pull.",
      "from_level": 20,
      "icon": "spell_shadow_ragingscream",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Demon Armor"
+      ]
+     }
     },
     {
      "name": "Succubus / Incubus",
@@ -27689,7 +27829,14 @@
      "action": "Leave her out unless you need the Voidwalker to tank. Keep her out of AoE.",
      "from_level": 20,
      "icon": "spell_shadow_summonsuccubus",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "pet",
+      "names": [
+       "Succubus",
+       "Incubus"
+      ]
+     }
     },
     {
      "name": "Corruption",
@@ -27752,7 +27899,13 @@
      "action": "Keep one in your bags.",
      "from_level": 10,
      "icon": "inv_stone_04",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "item",
+      "names": [
+       "Healthstone"
+      ]
+     }
     },
     {
      "name": "Soulstone",
@@ -27761,7 +27914,13 @@
      "action": "In a dungeon, Soulstone the healer.",
      "from_level": 18,
      "icon": "spell_shadow_soulgem",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "item",
+      "names": [
+       "Soulstone"
+      ]
+     }
     },
     {
      "name": "Blood Fury",
@@ -27844,7 +28003,21 @@
      "action": "Press Judgement on cooldown while Seal of Fury is up and you need the taunt or the damage.",
      "from_level": 10,
      "icon": "spell_holy_righteousfury",
-     "show": "icon"
+     "show": "icon",
+     "track": {
+      "how": "aura",
+      "names": [
+       "Judgement of Fury"
+      ],
+      "ids": [
+       20183,
+       20411,
+       20412,
+       20413,
+       20414
+      ]
+     },
+     "note": "Debuff on the target. Confirmed Forever ranks (GameMaps and ForeverDB 20183 as Rank 3): 20183 Rank 3 at 25, 20411 Rank 4 at 34, 20412 Rank 5 at 42, 20413 Rank 6 at 50, 20414 Rank 7 at 58. Ranks 1-2 (if they exist before 25; he is 23) were not in GameMaps or ForeverDB this run."
     },
     {
      "name": "Judgement of the Crusader",
@@ -28018,7 +28191,13 @@
      "from_level": 37,
      "icon": "spell_holy_righteousfury",
      "show": "icon",
-     "note": "Level 37 on the path this feed follows."
+     "note": "Level 37 on the path this feed follows. A spell he presses, not a passive. ForeverDB and Wowhead Forever 1310994 (search excerpt): 10 yd, instant, 1 min cooldown, unleashes the active Seal, does not consume it, does not share a cooldown with Judgement. The addon follows it from the spellbook by name; no aura id is needed.",
+     "track": {
+      "how": "cooldown",
+      "names": [
+       "Swift Judgement"
+      ]
+     }
     },
     {
      "name": "Holy Shield",
