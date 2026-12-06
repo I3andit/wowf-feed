@@ -415,4 +415,10 @@ Without both, the page is the four-character page: no chip, no card, `#osric` do
 
 **Game sync.** The PC1 watcher maps by name: a character whose name starts with "Osric" is sent as `P`. The server saves his level, his equipped gear and every profession the game reports for him; Mining and Herbalism are saved as `mine` and `herb`.
 
-**The in-game War Table addon** goes by class and has no paladin board. It shows nothing for him until Claude builds one.
+**The in-game War Table addon (paladin board since 2026-12-06).** The PC1 watcher builds his board from the same `osric` key, so what you write there also lands in the game:
+
+- `osric.macros[]` become his board macros. `code` must fit 255 characters or the macro is left out. A number in `lvl` is the level it appears at; text in `lvl` gates nothing. `icon` is used as the game's own icon file name, which the sprite names are. The macro's name in the game is the first 16 characters of `title`, cut at " / ", " (" or a comma, so start each title with the words that tell it apart.
+- `osric.trainer[]` becomes his trainer list ("Train now" and "Next trainer visit"). The addon checks every name against his spellbook, so write `spells` as exact spell names separated by commas. A trailing number is a rank ("Seal of Fury 3"). Put everything that is not a trainer spell in brackets or after a semicolon: brackets are dropped, a part whose bracket says "quest" is dropped whole, and so is everything after a semicolon and any part that starts with a small letter. A leading "Ranks:" is ignored.
+- `dungeons.LOOT` rows with `"P"` in `for` are his drops in the dungeon list.
+- `dungeons.STAT_WEIGHTS.P` `{stat: points}` turns on the upgrade line on his item tooltips. There is none yet, so his tooltips show no upgrade line. Stats the addon reads: `dps`, `str`, `agi`, `sta`, `int`, `spi`, `sp`, `heal`, `ap`, `crit`, `hit`, `mp5`, `hp5`, `armor`. Send it only with a cited Forever source.
+- There is no bar layout for him: the feed has no paladin Naga plate. Ask Claude before inventing one.
