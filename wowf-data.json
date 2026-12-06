@@ -260,6 +260,45 @@
     "_source": "Jason's chat answer, Nov 21 2026 (name, Orc, level 21, Crix Demonology respec at 26)",
     "_date": "2026-11-21",
     "_note": "Level comes from game sync (lvD). Talents at 21 (Jason's screenshot, Nov 21): Improved Corruption 5/5, Suppression 1/5, Unholy Power 5/5, Demonic Energies 1/2. Axe Specialization no longer exists in Forever (Savage replaced it Oct 15; Savage removed Oct 26)."
+   },
+   {
+    "name": "Osric Palebrand",
+    "color": "#F58CBA",
+    "classIcon": "classicon_paladin",
+    "line": "Undead · Paladin · Protection (Wowhead Prot leveling guide)",
+    "role": "Alt",
+    "level": 23,
+    "profs": [],
+    "racials": [
+     {
+      "name": "Cannibalize",
+      "icon": "ability_racial_cannibalize",
+      "detail": "Eat a Humanoid or Undead corpse: 7% health and 7% mana every 2 s for 10 s. Grind humanoids and you rarely drink.",
+      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+      "_date": "2026-12-06",
+      "_tag": "Unofficial, guide (Mobalytics Whiter, Nov 27 2026)"
+     },
+     {
+      "name": "Will of the Forsaken",
+      "icon": "spell_shadow_raisedead",
+      "detail": "Removes Fear, Charm and Sleep.",
+      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+      "_date": "2026-12-06",
+      "_tag": "Unofficial, guide"
+     },
+     {
+      "name": "Touch of the Grave",
+      "icon": "spell_shadow_lifedrain",
+      "detail": "Your attacks have a 20% chance to drain up to 5% of your max health, at most once every 15 s. Official Dec 1: it no longer fires on targets in breakable crowd control or roots (Frost Nova etc.).",
+      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+      "_date": "2026-12-06",
+      "_tag": "Official (Dec 1 fix); Unofficial (numbers, Mobalytics)"
+     }
+    ],
+    "_source": "Jason's character screenshot and chat, Dec 6 2026 (Osric Palebrand, Undead Paladin, Protection, level 23, Horde); professions Mining + Herbalism (Jason, Dec 6)",
+    "_date": "2026-12-06",
+    "_key": "P",
+    "_note": "Fifth character, key P. The page does not draw CHARS[4] yet (SITE CODE REQUEST). Level is from Jason's screenshot until game sync carries lvP. Full research is in the top-level `osric` key."
    }
   ],
   "CHAR_PROFS": {
@@ -285,6 +324,10 @@
     "tail",
     "ench",
     "cook"
+   ],
+   "P": [
+    "mine",
+    "herb"
    ]
   },
   "SKILL_KEYS": [
@@ -23473,6 +23516,18 @@
   ],
   "feed_rows": [
    {
+    "lead": "Dec 6",
+    "title": "Osric Palebrand (Undead Prot Paladin, 23) added; Paladin tank tuning pending Monday",
+    "detail": "New character data (key P) in the feed: Wowhead Prot leveling (0/32/19) with Icy Veins and Mobalytics as references, rotation, seals, auras, blessings, trainer levels, Horde gear, macros, dungeon utility, plus Mining + Herbalism gold notes. Official Dec 4 announcement for 'today and Monday Dec 7': Righteous Fury threat 33% to 80%, Seal/Judgement of Fury and Holy Shield damage about -18%, Seal of Fury absorb 50% to 100%, Improved Righteous Fury 4/8/12%. Not in the hotfix notes as of Dec 6 (the Dec 4 section lists Hunter only).",
+    "meta": "Blizzard forums (Kaivax, Dec 4 2026) and hotfix notes, read Dec 6 2026",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06"
+   },
+   {
     "lead": "Nov 30",
     "title": "Horde gold farms added: Burning Exiles, STV Heavy Leather, Hinterlands owlbeasts and Tanaris rocs",
     "detail": "New gold section on the feed (gold, last checked 30 Nov 2026). Mid-level ranking is still ConquestCapped's 15 Nov 2026 EU table (guide updated 28 Nov): Burning Exiles in Arathi Highlands about 10–14 gold an hour (14s 34c a kill, mostly Burning Charms — prices swing; check your house), Hinterlands owlbeasts about 12 silver a kill from Giant Eggs (sell in stacks of 20 on the AH), Tanaris rocs a quieter backup, Thundering Exiles if Air/charms pay better. Heavy Leather from STV Jungle Stalkers (40–41) and other STV cats goes on the AH, not to a vendor (vendor 1s 50c; Horde AH was well above that on 30 Nov). Official avoids: Leatherworking/Tailoring/Blacksmithing vendor-crafting (10 Nov), the Blackmaw Hold non-elite room (loot hotfixed 16 Nov, mote soulbound 19 Nov), and dungeon reset loops under the 5-an-hour cap (20 Nov). No official Scarlet Monastery chest-loot hotfix was found. Kestrik (40) can start on the Arathi camp now and move to eggs at 41–42; Zanjiro (34) skins STV while he levels and picks up Arathi around 36–38. Warlocks skip the leather camps (no Skinning) and do not need 100 gold for the level 40 mount. The page does not draw this section yet; a site-code request is in the research note.",
@@ -25073,11 +25128,11 @@
   }
  },
  "_meta": {
-  "version": 67,
-  "generated_at": "2026-11-30T09:17-05:00",
-  "source": "WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 68,
+  "generated_at": "2026-12-06T09:53-05:00",
+  "source": "WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "1d132d7",
-  "notes": "Nov 30: Horde gold farms added (Arathi Burning Exiles, STV leather, Hinterlands owlbeasts, Tanaris rocs). Official Nov 23-25 hotfixes and MythicSim Enhancement #11 still current."
+  "notes": "Dec 6: Osric Palebrand (Undead Prot Paladin, 23) added to the data, waiting on page code. Paladin tank tuning is announced for Monday Dec 7."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25561,6 +25616,1077 @@
    }
   ],
   "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
-  "_date": "2026-11-30"
+  "_date": "2026-11-30",
+  "gathering": {
+   "for": "P",
+   "title": "Mining + Herbalism (Osric)",
+   "lead": "Gathering is the gold plan before 30 and still adds as much as mob loot from 30-45 (ConquestCapped, 4 Dec). Mine and pick on your questing route instead of stopping to farm. Train Journeyman (character 10), Expert (character 20) and Artisan (character 35); the skill stops at 75 / 150 / 225 without the next rank.",
+   "mining": [
+    {
+     "skill": "1-65",
+     "nodes": "Copper (1)",
+     "horde": "Durotar, Tirisfal Glades, Mulgore, then The Barrens / Silverpine",
+     "best": "Copper Ore ~1s 98c"
+    },
+    {
+     "skill": "65-125",
+     "nodes": "Tin (65), Silver (75)",
+     "horde": "The Barrens, Stonetalon, Hillsbrad Foothills, Ashenvale, Silverpine",
+     "best": "Silver Ore ~9s 89c"
+    },
+    {
+     "skill": "125-175",
+     "nodes": "Iron (125), Gold (155)",
+     "horde": "Arathi Highlands, Thousand Needles, Desolace, Stranglethorn, Badlands",
+     "best": "Gold Ore ~13s 20c"
+    },
+    {
+     "skill": "175-245",
+     "nodes": "Mithril (175), Truesilver (230)",
+     "horde": "The Hinterlands, Tanaris, Badlands, Searing Gorge, Feralas",
+     "best": "Truesilver Ore ~19s"
+    },
+    {
+     "skill": "245-300",
+     "nodes": "Thorium (245), Rich Thorium (275)",
+     "horde": "Un'Goro, Felwood, Silithus, Winterspring, Burning Steppes, EPL",
+     "best": "Arcane Crystal ~14g"
+    }
+   ],
+   "herbalism": [
+    {
+     "skill": "1-50",
+     "nodes": "Peacebloom, Silverleaf (1), Earthroot (15)",
+     "horde": "Mulgore (north), Durotar, Tirisfal Glades",
+     "best": "Earthroot ~1s 29c"
+    },
+    {
+     "skill": "50-115",
+     "nodes": "Mageroyal (50), Briarthorn (70), Stranglekelp (85)",
+     "horde": "The Barrens (north low, south higher), Silverpine",
+     "best": "Briarthorn ~2s 80c"
+    },
+    {
+     "skill": "115-170",
+     "nodes": "Bruiseweed (100), Wild Steelbloom (115), Grave Moss (120), Kingsblood (125), Liferoot (150)",
+     "horde": "Hillsbrad Foothills (Method's Horde pick), Stonetalon, Arathi",
+     "best": "Kingsblood ~3s 90c; Grave Moss is on ConquestCapped's best-seller list"
+    },
+    {
+     "skill": "170-205",
+     "nodes": "Fadeleaf (160), Goldthorn (170), Khadgar's Whisker (185)",
+     "horde": "Stranglethorn Vale (Method), Arathi, Swamp of Sorrows, Dustwallow",
+     "best": "Goldthorn ~9s 58c"
+    },
+    {
+     "skill": "205-270",
+     "nodes": "Firebloom (205), Purple Lotus (210), Sungrass (230)",
+     "horde": "Tanaris, Badlands (Firebloom), The Hinterlands (most Sungrass), Feralas",
+     "best": "Firebloom ~28s"
+    },
+    {
+     "skill": "270-300",
+     "nodes": "Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus",
+     "horde": "Felwood, Un'Goro, Burning Steppes, EPL, Winterspring",
+     "best": "Dreamfoil ~41s; Black Lotus ~14g"
+    }
+   ],
+   "at_his_level": "At 22-25, Hillsbrad Foothills covers both: Tin/Silver veins (mining 65-125) and Bruiseweed/Kingsblood (herbalism 100-170). Mobalytics' Prot grind spot for 22-25 is the Hillsbrad human farms (Cannibalize corpses). Silver Ore is the best early mining seller. Then Arathi Highlands and Thousand Needles from about 30 for Iron and Gold.",
+   "best_sellers_30_45": "ConquestCapped (EU, 4 Dec), best first: Sungrass (Herb 230), Truesilver Ore (Mining 230), Firebloom (205), Gold Ore (155), Mithril Ore (175), Goldthorn (170), Fadeleaf (160), Grave Moss (120). The Hinterlands and Tanaris have the most Truesilver; Arathi and the Badlands the most Gold.",
+   "sell": [
+    {
+     "rule": "Sell raw ore and herbs on the Auction House, not to a vendor.",
+     "detail": "Players need them to level professions. Compare before you smelt: a Copper Bar often sells for less than the ore that went into it (ConquestCapped). Herb prices can lose half in two days as players reach a zone, so list in small stacks and relist."
+    },
+    {
+     "rule": "Vendor only when the AH won't beat the vendor price plus the deposit.",
+     "detail": "Check the vendor price in the tooltip before listing. Buy anything listed below vendor price and vendor it (ConquestCapped). The AH deposit is 1 copper since Nov 10 (Official)."
+    },
+    {
+     "rule": "Waylaid Crates: sell them unfilled on the AH, or fill them with 20 ore or herbs.",
+     "detail": "Crates drop from world mobs and dungeons. Unfilled crates aren't soulbound. Bundles of 20 (for example 20 Copper or Tin Ore) sell to players who want Merchant's Favor."
+    },
+    {
+     "rule": "Rare herbs have a ceiling.",
+     "detail": "A Riverglades vendor sells reagents like Black Lotus at a fixed price, which caps what they sell for (ConquestCapped)."
+    }
+   ],
+   "perk": "The Bountiful Harvest Legacy perk raises Scarce-material finds when mining or herbing (ConquestCapped).",
+   "prices_note": "Prices are WarcraftMaps' EU Normal Alliance medians (4 Dec 2026, build 71139). Your US Horde house differs, so check before you list.",
+   "conflicts": [
+    {
+     "topic": "Mining 65-125 Horde zones",
+     "a": "WarcraftMaps / LFCarry: Barrens, Stonetalon, Hillsbrad, Ashenvale",
+     "b": "wowsod.pro: Barrens, Silverpine, Stonetalon (no Hillsbrad)",
+     "_date": "2026-12-06"
+    },
+    {
+     "topic": "Smelting",
+     "a": "ConquestCapped (25 Nov): smelting alone raises Mining to 185",
+     "b": "wowsod.pro (game data 9 Nov): smelting barely helps (Iron grey at 140, Mithril and Thorium grey on learn)",
+     "_date": "2026-12-06"
+    }
+   ],
+   "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-mining/ ; https://warcraftmaps.com/professions/mining/leveling ; https://warcraftmaps.com/professions/herbalism/leveling ; https://wowsod.pro/wow-forever/professions/mining ; https://lfcarry.com/guides/wow-forever-mining ; https://www.method.gg/wow-forever/herbalism-in-wow-forever-leveling-guide-herbalism-items-enchants-trainers ; https://timesaver.gg/tools/wow-forever/professions/herbalism ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides (AH prices EU, not his realm); Official (AH deposit)"
+  }
+ },
+ "osric": {
+  "key": "P",
+  "last_checked": "2026-12-06",
+  "title": "Osric Palebrand · Protection Paladin",
+  "lead": "Undead Prot Paladin, level 23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
+  "status": {
+   "text": "Wowhead's reader page (r.jina.ai) refused reads on Dec 6 (401). The Wowhead order below comes from search-index excerpts of the guide plus a video that follows it. Not a full read. Re-read next run.",
+   "_tag": "Read gap",
+   "_date": "2026-12-06"
+  },
+  "primary": {
+   "label": "Wowhead Protection leveling (0/32/19)",
+   "href": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips",
+   "_date": "2026-12-06",
+   "summary": "Pursuit of Justice 2/2 at 21 first (Benediction or Deflection early), then Protection. Holy Shield at 42 and Shieldsworn at 52 (video description). Once you have Shieldsworn, press Holy Shield before Holy Strike.",
+   "order": [
+    {
+     "lv": "10-14",
+     "talent": "Benediction (Ret)",
+     "rank": "5/5"
+    },
+    {
+     "lv": "15-17",
+     "talent": "Sanctified Judgement (Ret)",
+     "rank": "3/3"
+    },
+    {
+     "lv": "18-19",
+     "talent": "Conviction (Ret)",
+     "rank": "2/3"
+    },
+    {
+     "lv": "20-21",
+     "talent": "Pursuit of Justice (Ret)",
+     "rank": "2/2",
+     "why": "+15% run and mount speed by 21, the reason for the Ret detour"
+    },
+    {
+     "lv": "22-26",
+     "talent": "Redoubt (Prot)",
+     "rank": "5/5",
+     "why": "YOU ARE HERE at 23. 10% chance on a melee hit taken for +30% block for 10 s / 5 blocks; Shield Specialization needs 5/5"
+    },
+    {
+     "lv": "27-29",
+     "talent": "Precision (Prot)",
+     "rank": "3/3",
+     "_source": "https://timesaver.gg/guides/wow-forever/paladin/protection/talents",
+     "_note": "Timesaver's 0/32/19 (same split as Wowhead); Icy Veins agrees on 27-29 Precision"
+    }
+   ],
+   "order_note": "Wowhead's levels 30-60 were not readable on Dec 6. Use the Icy Veins order below for 30-60 (same Ret-first path) until the reader page works.",
+   "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips (search-index excerpt, Dec 6) ; https://www.youtube.com/watch?v=rBnzCIKU0-c (follows Wowhead Nov 6 order) ; https://timesaver.gg/guides/wow-forever/paladin/protection/talents",
+   "_tag": "Unofficial, guide (2 sources agree to 26)"
+  },
+  "builds": [
+   {
+    "key": "pal_iv",
+    "label": "Icy Veins Prot leveling (0/35/16)",
+    "href": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+    "updated": "2026-11-16",
+    "order": [
+     {
+      "lv": "10-14",
+      "talent": "Benediction",
+      "rank": "5/5"
+     },
+     {
+      "lv": "15-17",
+      "talent": "Conviction",
+      "rank": "3/3"
+     },
+     {
+      "lv": "18-19",
+      "talent": "Improved Judgement",
+      "rank": "2/2"
+     },
+     {
+      "lv": "20-21",
+      "talent": "Pursuit of Justice",
+      "rank": "2/2"
+     },
+     {
+      "lv": "22-26",
+      "talent": "Redoubt",
+      "rank": "5/5"
+     },
+     {
+      "lv": "27-29",
+      "talent": "Precision",
+      "rank": "3/3"
+     },
+     {
+      "lv": "30-31",
+      "talent": "Sacred Duty",
+      "rank": "2/2"
+     },
+     {
+      "lv": "32-33",
+      "talent": "Shield Specialization",
+      "rank": "2/2"
+     },
+     {
+      "lv": "34",
+      "talent": "Templar's Bulwark",
+      "rank": "1/1"
+     },
+     {
+      "lv": "35-36",
+      "talent": "Toughness",
+      "rank": "2/5"
+     },
+     {
+      "lv": "37",
+      "talent": "Swift Judgement",
+      "rank": "1/1"
+     },
+     {
+      "lv": "38-40",
+      "talent": "Improved Righteous Fury",
+      "rank": "3/3"
+     },
+     {
+      "lv": "41",
+      "talent": "Anticipation",
+      "rank": "1/5"
+     },
+     {
+      "lv": "42",
+      "talent": "Holy Shield",
+      "rank": "1/1"
+     },
+     {
+      "lv": "43-47",
+      "talent": "Reckoning",
+      "rank": "5/5"
+     },
+     {
+      "lv": "48-50",
+      "talent": "Iron Creed",
+      "rank": "3/3"
+     },
+     {
+      "lv": "51",
+      "talent": "Anticipation",
+      "rank": "2/5"
+     },
+     {
+      "lv": "52",
+      "talent": "Shieldsworn",
+      "rank": "1/1"
+     },
+     {
+      "lv": "53-55",
+      "talent": "Anticipation",
+      "rank": "5/5"
+     },
+     {
+      "lv": "56-58",
+      "talent": "Sanctified Judgement (Ret)",
+      "rank": "3/3"
+     },
+     {
+      "lv": "59",
+      "talent": "Sacred Arbiter (Ret)",
+      "rank": "1/1"
+     },
+     {
+      "lv": "60",
+      "talent": "Toughness",
+      "rank": "3/5"
+     }
+    ],
+    "note": "Icy Veins: Benediction (cheaper Consecration early) or Deflection (better later) is personal preference.",
+    "_source": "https://gamer-guides.com/warcraft-forever/paladin-talents-changes/ (table cites Icy Veins, Mytholxgy, 16 Nov) ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+    "_date": "2026-12-06",
+    "_tag": "Unofficial, guide (order via Gamer Guides' copy; Icy Veins page is a slider)"
+   },
+   {
+    "key": "pal_moba",
+    "label": "Mobalytics Whiter tank-first (12/32/7)",
+    "href": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "updated": "2026-11-27",
+    "order": [
+     {
+      "lv": "10-14",
+      "talent": "Redoubt",
+      "rank": "5/5"
+     },
+     {
+      "lv": "15-17",
+      "talent": "Precision",
+      "rank": "3/3"
+     },
+     {
+      "lv": "18-19",
+      "talent": "Sacred Duty",
+      "rank": "2/2"
+     },
+     {
+      "lv": "20-21",
+      "talent": "Shield Specialization",
+      "rank": "2/2"
+     },
+     {
+      "lv": "22",
+      "talent": "Templar's Bulwark",
+      "rank": "1/1"
+     },
+     {
+      "lv": "23-24",
+      "talent": "Toughness",
+      "rank": "2/5"
+     },
+     {
+      "lv": "25",
+      "talent": "Swift Judgement",
+      "rank": "1/1"
+     },
+     {
+      "lv": "26-28",
+      "talent": "Improved Righteous Fury",
+      "rank": "3/3"
+     },
+     {
+      "lv": "29-30",
+      "talent": "Anticipation",
+      "rank": "2/5"
+     },
+     {
+      "lv": "31",
+      "talent": "Holy Shield",
+      "rank": "1/1"
+     },
+     {
+      "lv": "32-34",
+      "talent": "Reckoning",
+      "rank": "3/5"
+     },
+     {
+      "lv": "35-37",
+      "talent": "Iron Creed",
+      "rank": "3/3"
+     },
+     {
+      "lv": "38-39",
+      "talent": "Anticipation",
+      "rank": "4/5"
+     },
+     {
+      "lv": "40",
+      "talent": "Shieldsworn",
+      "rank": "1/1"
+     },
+     {
+      "lv": "41-45",
+      "talent": "Divine Strength (Holy)",
+      "rank": "5/5"
+     },
+     {
+      "lv": "46-50",
+      "talent": "Improved Seals (Holy)",
+      "rank": "5/5"
+     },
+     {
+      "lv": "51-52",
+      "talent": "Holy Conduit (Holy)",
+      "rank": "2/2"
+     },
+     {
+      "lv": "53",
+      "talent": "Anticipation",
+      "rank": "5/5"
+     },
+     {
+      "lv": "54-58",
+      "talent": "Deflection (Ret)",
+      "rank": "5/5"
+     },
+     {
+      "lv": "59-60",
+      "talent": "Improved Judgement (Ret)",
+      "rank": "2/2"
+     }
+    ],
+    "note": "No Pursuit of Justice. Holy Shield at 31 and Shieldsworn at 40 instead of 42 / 52. Only worth a respec if you mostly tank dungeons.",
+    "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "_date": "2026-12-06",
+    "_tag": "Unofficial, single source"
+   }
+  ],
+  "at_level": {
+   "lv": 23,
+   "text": "On Wowhead's path you have 13 points in Retribution (Benediction 5, Sanctified Judgement 3, Conviction 2, Pursuit of Justice 2) and 1 in Redoubt. Points 24-26 finish Redoubt, then Precision 27-29. If you followed Icy Veins instead, 15-19 went to Conviction 3 + Improved Judgement 2. Both paths agree from 20 on. Official Dec 3: Sanctified Judgement no longer returns extra mana when combined with Benediction (bug fix, so the Wowhead combo returns less than before).",
+   "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips ; https://gamer-guides.com/warcraft-forever/paladin-talents-changes/ ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+   "_date": "2026-12-06"
+  },
+  "rotation": {
+   "prepull": [
+    "Righteous Fury on (30 min; tanks keep it up, solo too with Improved Righteous Fury).",
+    "Seal of Fury up (30 s). With a shield, every swing also gives an absorb.",
+    "Aura: Retribution Aura (16) while leveling, Devotion if another Paladin runs Retribution.",
+    "Blessing of Kings on yourself (20, lasts 1 hour)."
+   ],
+   "solo_single": [
+    "Judgement on cooldown. It's off the GCD and doesn't consume the seal, so press it with Holy Strike.",
+    "Holy Strike on cooldown.",
+    "Exorcism on Undead and Demons only (30 yd, 15 s cooldown).",
+    "No Consecration on a single mob: it costs the same mana for about a quarter of the damage."
+   ],
+   "solo_aoe": [
+    "Pull up to 4 mobs (Consecration's bonus damage only hits the first 4). Back to a wall so nothing is behind you: hits from behind can't be blocked or parried.",
+    "Consecration under your feet and stand still. Recast while mana holds.",
+    "Holy Strike the front mob, Judgement the one that wanders (taunt).",
+    "Don't cast heals mid-pack (casting stops blocks). Press Divine Protection first if you must."
+   ],
+   "dungeon_single": [
+    "Wowhead priority: Seal of Fury while tanking, then Judgement (off GCD), then Consecration if mana allows, then Holy Shield (once talented), then Holy Strike.",
+    "Icy Veins (Nov 27): Righteous Fury always, Seal of Fury, Consecration as mana allows, Judgement as much as possible, Holy Shield as much as possible, Holy Strike on cooldown.",
+    "Open with a debuff seal's Judgement (Crusader or Wisdom) only on targets that live 20-30 s or more (Wowhead)."
+   ],
+   "dungeon_aoe": [
+    "Consecration is the core of pack threat: keep it down.",
+    "Judgement and Swift Judgement (talent) are your taunts with Seal of Fury active.",
+    "When not actively tanking: Holy Wrath (50) on Undead and Demons, Exorcism on Undead and Demons.",
+    "Out of mana: Seal of Wisdom (38) when you don't need to taunt, and Consecration only when you need it for AoE threat."
+   ],
+   "mana": [
+    "The 5-second rule: casting stops Spirit regen for 5 s. Skip a spell when a mob is nearly dead.",
+    "Refresh your seal at the same moment as Judgement and Holy Strike, so regen pauses once.",
+    "Cannibalize corpses instead of drinking (also gives mana). Buy fresh water every 10 levels."
+   ],
+   "runners": "Mobalytics: judge a runner with Seal of Justice (22) so it can't flee, then put Seal of Fury back up. Hammer of Justice (8) is your only interrupt-like stun.",
+   "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips (search-index excerpt: rotation priority) ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://foreverdb.net/class/Paladin/protection?ht=talents",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides (3+ agree on the core loop)"
+  },
+  "seals": [
+   {
+    "name": "Seal of Fury",
+    "lv": 10,
+    "use": "Default whenever you tank: Holy damage per swing, absorb with a shield, and its Judgement taunts (3 s)."
+   },
+   {
+    "name": "Seal of Righteousness",
+    "lv": 1,
+    "use": "Quick damage swap when you don't need taunt or mana. Swap back to Fury for taunts (Icy Veins)."
+   },
+   {
+    "name": "Seal of Justice",
+    "lv": 22,
+    "use": "Judge runners so they can't flee (Mobalytics)."
+   },
+   {
+    "name": "Seal of the Crusader",
+    "lv": 6,
+    "use": "Debuff Judgement on long fights (Wowhead), then back to Fury."
+   },
+   {
+    "name": "Seal of Light",
+    "lv": 30,
+    "use": "Solo: swings can heal you. It doesn't taunt, so never use it while tanking a group."
+   },
+   {
+    "name": "Seal of Wisdom",
+    "lv": 38,
+    "use": "Solo or off-tank: hits can return mana. It doesn't taunt."
+   },
+   {
+    "_note": "Only one of your Judgement debuffs can be on a target at a time (Mobalytics). Official Nov 11/13: Judgements count as ranged attacks (ranged hit), except Judgement of Command."
+   }
+  ],
+  "auras": [
+   {
+    "name": "Retribution Aura",
+    "lv": 16,
+    "when": "Default for leveling and most dungeons: Holy damage back to every attacker."
+   },
+   {
+    "name": "Devotion Aura",
+    "lv": 1,
+    "when": "Next best default, or when another Paladin already runs Retribution (auras don't stack)."
+   },
+   {
+    "name": "Concentration Aura",
+    "lv": 22,
+    "when": "When the party's casters are taking a lot of pushback."
+   },
+   {
+    "name": "Shadow / Frost / Fire Resistance Aura",
+    "lv": "28 / 32 / 36",
+    "when": "Fights that deal that school. In Forever resistance auras reach every raid member within 30 yd."
+   }
+  ],
+  "blessings": {
+   "self": "Blessing of Kings (20) on yourself (foreverdb, Mobalytics). Kings is the default whenever you're unsure.",
+   "group": [
+    {
+     "name": "Blessing of Kings",
+     "lv": 20,
+     "on": "Anyone, the strongest default. Lasts 1 hour."
+    },
+    {
+     "name": "Blessing of Might",
+     "lv": 4,
+     "on": "Melee DPS (Warriors, Rogues, Enhancement Shaman, Ferals)."
+    },
+    {
+     "name": "Blessing of Wisdom",
+     "lv": 14,
+     "on": "Healers and mana users who run dry."
+    },
+    {
+     "name": "Blessing of Freedom",
+     "lv": 18,
+     "on": "Rooted or slowed melee. Clears roots."
+    },
+    {
+     "name": "Blessing of Protection",
+     "lv": 10,
+     "on": "Casters or healers with aggro. Never the tank (they can't attack). Shares Forbearance with Divine Protection, Divine Shield and Templar's Bulwark."
+    }
+   ],
+   "note": "One blessing per Paladin per target. Blessings and Greater Blessings last 1 hour in Forever.",
+   "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://foreverdb.net/class/Paladin/protection?ht=talents ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://gamer-guides.com/warcraft-forever/paladin-talents-changes/",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides"
+  },
+  "trainer": [
+   {
+    "lv": 1,
+    "spells": "Seal of Righteousness, Holy Light, Devotion Aura"
+   },
+   {
+    "lv": 4,
+    "spells": "Judgement, Blessing of Might"
+   },
+   {
+    "lv": 6,
+    "spells": "Holy Strike, Divine Protection, Seal of the Crusader"
+   },
+   {
+    "lv": 8,
+    "spells": "Hammer of Justice, Purify"
+   },
+   {
+    "lv": 10,
+    "spells": "Seal of Fury, Righteous Fury, Blessing of Protection, Lay on Hands"
+   },
+   {
+    "lv": 12,
+    "spells": "Redemption (class quest), Judgement of the Crusader"
+   },
+   {
+    "lv": 14,
+    "spells": "Blessing of Wisdom"
+   },
+   {
+    "lv": 16,
+    "spells": "Retribution Aura"
+   },
+   {
+    "lv": 18,
+    "spells": "Blessing of Freedom"
+   },
+   {
+    "lv": 20,
+    "spells": "Consecration, Blessing of Kings, Exorcism, Flash of Light, Voice of Truth, Judgement of Command; polearms"
+   },
+   {
+    "lv": 22,
+    "spells": "Concentration Aura, Seal of Justice"
+   },
+   {
+    "lv": 24,
+    "spells": "Turn Undead (+ new ranks: Hammer of Justice, Blessing of Protection, Blessing of Wisdom)"
+   },
+   {
+    "lv": 25,
+    "spells": "Judgement of Fury"
+   },
+   {
+    "lv": 26,
+    "spells": "Ranks: Seal of Fury 3, Retribution Aura, Flash of Light, Seal of Righteousness"
+   },
+   {
+    "lv": 28,
+    "spells": "Shadow Resistance Aura"
+   },
+   {
+    "lv": 30,
+    "spells": "Divine Intervention, Seal of Light, Consecration 2"
+   },
+   {
+    "lv": 32,
+    "spells": "Frost Resistance Aura"
+   },
+   {
+    "lv": 34,
+    "spells": "Divine Shield"
+   },
+   {
+    "lv": 36,
+    "spells": "Fire Resistance Aura"
+   },
+   {
+    "lv": 38,
+    "spells": "Seal of Wisdom"
+   },
+   {
+    "lv": 40,
+    "spells": "Hammer of the Righteous, Summon Warhorse, dual spec"
+   },
+   {
+    "lv": 42,
+    "spells": "Cleanse (replaces Purify in macros)"
+   },
+   {
+    "lv": 44,
+    "spells": "Hammer of Wrath"
+   },
+   {
+    "lv": 46,
+    "spells": "Blessing of Sacrifice"
+   },
+   {
+    "lv": 50,
+    "spells": "Holy Wrath"
+   },
+   {
+    "lv": 52,
+    "spells": "Greater Blessing of Might"
+   },
+   {
+    "lv": 54,
+    "spells": "Greater Blessing of Wisdom"
+   },
+   {
+    "lv": 60,
+    "spells": "Greater Blessing of Kings"
+   },
+   {
+    "_note": "Not trainable in the live client: Blessing of Light, Greater Blessing of Light, Salvation, Mass Salvation, Revoke (foreverdb). Blessing of Sanctuary is gone too (Mobalytics)."
+   }
+  ],
+  "trainer_src": {
+   "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents (client 1.60.1.70938) ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://timesaver.gg/guides/wow-forever/paladin/leveling",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, client data + guides"
+  },
+  "stats": {
+   "leveling": "Icy Veins: Stamina > Spell Power > Strength > Block > Hit > Defense > Armor > Intellect > Agility. Before Retribution Aura and Consecration, weapon damage, hit and crit matter most.",
+   "balanced_60": "Wowhead Balanced (tank): Stamina > Spell Power > Hit to 8% > Defense to 440 > Armor > Expertise 6.5% > Agility > Block > Defense after 440 > Parry > Dodge > Crit > ... > Strength > Intellect.",
+   "moba": "Mobalytics leveling: weapon speed 1.6-1.8 > Spell Power > Stamina > Intellect (blocks return % max mana).",
+   "official": "Official Nov 20: Soulforge Armor (upgraded tank dungeon set) now has Spell Power instead of Strength. Dev note: Paladin tanks favor Spell Power for damage.",
+   "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://www.wowhead.com/forever/guide/classes/paladin/protection/stat-priority-pve-tank (reader copy, Dec 5) ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+   "_date": "2026-12-06",
+   "_tag": "Official (Soulforge); Unofficial (priorities)"
+  },
+  "gear": {
+   "keep_now": [
+    {
+     "item": "The Stitcher",
+     "slot": "1H",
+     "why": "Your tank weapon: +10 spell damage and +3 Stamina match the top two stats (Wowhead stat guide). The +30 healing does nothing for tanking. Horde only (ConquestCapped).",
+     "_source": "Jason's in-game screenshots and tooltips in chat, Dec 5-6 2026 ; https://www.wowhead.com/forever/guide/classes/paladin/protection/stat-priority-pve-tank ; https://conquestcapped.com/guides/wow-forever/wow-forever-paladin-leveling/",
+     "_date": "2026-12-06"
+    },
+    {
+     "item": "Plaguefang",
+     "slot": "1H",
+     "why": "Solo questing swap: higher DPS and a poison proc. No tank stats, so switch back for dungeons.",
+     "_source": "Jason's in-game screenshots and tooltips in chat, Dec 5-6 2026",
+     "_date": "2026-12-06"
+    },
+    {
+     "item": "Hammer of Orgrimmar",
+     "slot": "weapon",
+     "why": "Strength + Spirit, Ret stats. Weakest of the three for Prot.",
+     "_source": "Jason's in-game screenshots and tooltips in chat, Dec 5-6 2026",
+     "_date": "2026-12-06"
+    }
+   ],
+   "weapons": [
+    {
+     "lv": 17,
+     "item": "Scepter of the Abandoned",
+     "from": "Ruins of Lordaeron (Horde dungeon)",
+     "note": "24 spell power, speed 2.6. Mobalytics and Icy Veins both list it.",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://conquestcapped.com/guides/wow-forever/wow-forever-paladin-leveling/"
+    },
+    {
+     "lv": 20,
+     "item": "Butcher's Cleaver",
+     "from": "Shadowfang Keep, Razorclaw the Butcher",
+     "note": "Speed 1.7, Strength",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": 21,
+     "item": "Blade of Silverlaine",
+     "from": "Shadowfang Keep",
+     "note": "Speed 2.3, 28 spell power",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "SFK",
+     "item": "Debt Collector",
+     "from": "Shadowfang Keep",
+     "note": "Icy Veins: very strong for damage and healing, used for many levels",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": 29,
+     "item": "Electrocutioner Leg",
+     "from": "Gnomeregan",
+     "note": "Speed 1.7. Gnomeregan is far for Horde",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    },
+    {
+     "lv": 35,
+     "item": "Soulsplatter Mace",
+     "from": "Desolace quest, side with the Magram (not Gelkis)",
+     "note": "Speed 1.8, 48 spell power. Upgrade from Debt Collector (Icy Veins)",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "SM Cath",
+     "item": "Hand of Righteousness",
+     "from": "Scarlet Monastery Cathedral",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "Uld",
+     "item": "Galgann's Firehammer",
+     "from": "Uldaman",
+     "note": "Big spell damage, no Intellect",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "BRD",
+     "item": "Arbiter's Blade",
+     "from": "Blackrock Depths",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    }
+   ],
+   "shields": [
+    {
+     "lv": 16,
+     "item": "Worn Turtle Shell Shield",
+     "from": "Wailing Caverns (Kresh)",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "WC",
+     "item": "Kresh's Back",
+     "from": "Wailing Caverns",
+     "note": "Rare early Defense",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": 19,
+     "item": "Seedcloud Buckler",
+     "from": "Wailing Caverns",
+     "note": "Mobalytics' pick for Redoubt",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    },
+    {
+     "lv": 21,
+     "item": "Commander's Crest",
+     "from": "Shadowfang Keep",
+     "note": "Strength + Stamina",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "BFD",
+     "item": "Arctic Buckler",
+     "from": "Quest Blackfathom Villainy (Horde only)",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "SM",
+     "item": "Painwalker Buckler / Aegis of the Scarlet Commander",
+     "from": "Scarlet Monastery (Aegis in Cathedral)",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "lv": "Mara / ST",
+     "item": "Putridus Wall / Crest of Supremacy",
+     "from": "Maraudon / Sunken Temple",
+     "note": "Defense",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    }
+   ],
+   "other": [
+    {
+     "item": "Worgenbane Talisman",
+     "from": "Shadowfang Keep",
+     "note": "One of the only useful early trinkets",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "item": "Geomancer Headdress",
+     "from": "Razorfen Kraul",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "item": "Triune Amulet",
+     "from": "SM Cathedral",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "item": "Heart of the Primeval",
+     "from": "The Drowned City",
+     "note": "On-use trinket",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "item": "Sporid Cape",
+     "from": "Wailing Caverns",
+     "note": "1 Nature damage to every attacker",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    },
+    {
+     "item": "Sanctified Orb",
+     "from": "Paladin quest Forging the Mightstone",
+     "note": "Trinket used into 60",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling"
+    },
+    {
+     "item": "Wolfsbane",
+     "from": "Undead Paladin class quest at 20 (Old Fire-Eye, Silverpine)",
+     "note": "Two-hander (Ret). Not a Prot weapon, but a strong quest reward",
+     "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-paladin-leveling/"
+    },
+    {
+     "item": "Enchant Weapon - Recovery",
+     "note": "Heals 5% max health when a mob dodges or parries you (once per 10 s)",
+     "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+    }
+   ],
+   "notes": "Horde only: Cloak of the Divine Storm and Verigan's Fist are Alliance-only and left out. Plate from 40 (Warder's Blacksmithing pieces from 42 per Mobalytics). Paladins get the riding skill free from the class mount quest at 40 (Official Nov 23: Forsaken Paladins via 'Justice and Retribution', or ask Danitha Morr in Bandarion Keep if already done).",
+   "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides (Forever-confirmed drops per guides); Official (riding)"
+  },
+  "macros": [
+   {
+    "title": "Judgement + Holy Strike",
+    "lvl": 6,
+    "code": "#showtooltip Holy Strike\n/startattack\n/cast Judgement\n/cast Holy Strike",
+    "does": "Judgement is off the GCD and keeps the seal, so one key fires both. With Seal of Fury the Judgement taunts, so don't spam it while off-tanking.",
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/"
+   },
+   {
+    "title": "Hammer of Justice (mouseover > target)",
+    "lvl": 8,
+    "code": "#showtooltip Hammer of Justice\n/cast [@mouseover,harm,nodead][] Hammer of Justice",
+    "does": "Stun a caster or runner without retargeting. It's your closest thing to an interrupt.",
+    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (modern client macro conditions)"
+   },
+   {
+    "title": "Blessing of Protection (mouseover > friendly target > you)",
+    "lvl": 10,
+    "code": "#showtooltip Blessing of Protection\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Protection",
+    "does": "Saves a healer or caster with aggro. Never put it on yourself while tanking (you stop attacking, and Forbearance).",
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/"
+   },
+   {
+    "title": "Lay on Hands (mouseover > friendly target > you)",
+    "lvl": 10,
+    "code": "#showtooltip Lay on Hands\n/cast [@mouseover,help,nodead][help,nodead][@player] Lay on Hands",
+    "does": "Full heal that drains your mana. 20 minute cooldown in Forever (Mobalytics), so use it.",
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+   },
+   {
+    "title": "Purify (mouseover > friendly target > you)",
+    "lvl": 8,
+    "code": "#showtooltip Purify\n/cast [@mouseover,help,nodead][help,nodead][@player] Purify",
+    "does": "Removes poison and disease. At 42 change both words to Cleanse.",
+    "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)"
+   },
+   {
+    "title": "Flash of Light (Alt = self, else mouseover > friendly target > you)",
+    "lvl": 20,
+    "code": "#showtooltip Flash of Light\n/cast [mod:alt,@player][@mouseover,help,nodead][help,nodead][@player] Flash of Light",
+    "does": "Heal without losing your enemy target. Don't cast into a full pack (no blocks while casting).",
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+   },
+   {
+    "title": "Blessing of Freedom (mouseover > friendly target > you)",
+    "lvl": 18,
+    "code": "#showtooltip Blessing of Freedom\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Freedom",
+    "does": "Free a rooted melee or yourself.",
+    "_source": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ (pattern)"
+   },
+   {
+    "title": "Seal of Fury / Shift: Righteous Fury",
+    "lvl": 10,
+    "code": "#showtooltip\n/cast [mod:shift] Righteous Fury; Seal of Fury",
+    "does": "Your buff key: press for the seal, Shift-press for Righteous Fury.",
+    "_source": "Bot, built from spell names in https://foreverdb.net/class/Paladin/protection?ht=talents"
+   },
+   {
+    "title": "Swift Judgement (mouseover > target)",
+    "lvl": "talent (37 Icy Veins / 25 Mobalytics)",
+    "code": "#showtooltip Swift Judgement\n/cast [@mouseover,harm,nodead][] Swift Judgement",
+    "does": "Second taunt on its own cooldown, aimed at a loose mob without retargeting.",
+    "_source": "https://timesaver.gg/guides/wow-forever/paladin/protection/talents ; https://foreverdb.net/class/Paladin/protection?ht=talents"
+   },
+   {
+    "title": "Divine Shield on / off",
+    "lvl": 34,
+    "code": "#showtooltip Divine Shield\n/cancelaura Divine Shield\n/cast Divine Shield",
+    "does": "First press makes you immune. Second press cancels it so you hit at full strength (Divine Shield halves your damage in Forever).",
+    "_source": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/ ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis"
+   }
+  ],
+  "macros_note": {
+   "text": "Exact spell names checked against foreverdb's Paladin list (client 1.60.1.70938) and Buildsforge (Dec 4). Macro conditions work because Forever runs on the modern client. Not tested in game yet. Corrections to my Dec 6 chat macros: Divine Shield is level 34, so bubble macros won't work at 23. The bubble + Hearthstone macro needs two presses (both are on the GCD). Cleanse is 42; use Purify until then.",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, not tested in game"
+  },
+  "dungeons": {
+   "1": "Ruins of Lordaeron: Purify Leech Poison (Witherfang, Viktor) and Ghoul Plague (disease). You can't remove curses. Exorcism on undead. Scepter of the Abandoned (24 spell power) drops here.",
+   "2": "Wailing Caverns: Purify viper and serpent poison. Sleep is magic, so you can't remove it before Cleanse at 42. Hammer of Justice on Druid of the Fang heals. Shields: Worn Turtle Shell, Kresh's Back, Seedcloud Buckler. Sporid Cape.",
+   "3": "Shadowfang Keep: Purify Fenrus poison. You can't remove Silverlaine's Veil of Shadow (curse). Hammer of Justice Rethilgore's Soul Drain and Springvale's Holy Light. Exorcism and Turn Undead (24) on the undead. Loot: Commander's Crest, Butcher's Cleaver, Blade of Silverlaine, Debt Collector, Worgenbane Talisman.",
+   "4": "Blackfathom Deeps: Kelris' Sleep is magic. Before 42, Will of the Forsaken removes it from you only. Hammer of Justice Kelris and Lorgus casts. Horde quest Blackfathom Villainy gives Arctic Buckler.",
+   "5": "Excavation Site: Purify Infected Wound, Muculent Rot and Highland Venom (all disease) and spider poison. You can't remove Thaumaturgist curses.",
+   "6": "City of Dalaran: Concentration Aura for heavy caster packs, Hammer of Justice the Mana Phantom.",
+   "7": "Razorfen Kraul: Purify poison. Hammer of Justice Charlga and quilboar healers. Seal of Justice on runners. Geomancer Headdress drops here.",
+   "8": "Scarlet Monastery: Exorcism and Turn Undead in Graveyard. Holy damage threat is strong. Loot: Triune Amulet, Hand of Righteousness, Aegis of the Scarlet Commander (Cathedral), Painwalker Buckler.",
+   "9": "Drowned City: Purify poison. Hammer of Justice naga casters. Heart of the Primeval trinket drops here.",
+   "_note": "Keyed by dungeons.DKEYS. Mechanics come from the board's existing notes for these rows (Icy Veins Oct 19-21 / Tavern Nov 23, read for Zanjiro), translated to Paladin tools from the foreverdb ability list. Loot comes from Icy Veins and Mobalytics. Purify removes poison and disease. Cleanse (42) adds magic.",
+   "_source": "https://foreverdb.net/class/Paladin/protection?ht=talents ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; existing feed dungeons.DUN_MORE (Icy Veins 19-21 Oct 2026, Tavern 23 Nov 2026)",
+   "_date": "2026-12-06",
+   "_tag": "Unofficial, guides; Paladin-tool mapping by the Bot"
+  },
+  "tuning": [
+   {
+    "text": "Righteous Fury threat bonus 33% to 80%. Seal of Fury, Judgement of Fury and Holy Shield damage about -18%. Seal of Fury absorb 50% to 100% of its damage. Improved Righteous Fury 3/6/9% to 4/8/12% damage reduction. Holy Shock heal +20%, Oath of Light +50% (Holy).",
+    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Not in the hotfix notes as of Dec 6 9:50 AM ET (the Dec 4 section lists Hunter only), so it should be the Monday batch. Pending confirmation.",
+    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06",
+    "_tag": "Official, announced, not live"
+   },
+   {
+    "text": "Dec 3 (live): Eye for an Eye fixes, and Sanctified Judgement no longer over-returns mana with Benediction.",
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06",
+    "_tag": "Official"
+   },
+   {
+    "text": "Dec 1 (live): Touch of the Grave no longer fires on targets in breakable crowd control or roots. Stamina gives 15 health per point above 20 (was 10). Food, bandage and potion healing +25%, drinks +25% mana.",
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06",
+    "_tag": "Official"
+   },
+   {
+    "text": "Earlier Paladin fixes (live): Judgement counts as a ranged attack (Nov 11; Judgement of Command is melee again, Nov 13). Judgements refresh from attacks under 20 s, and Exorcism can crit (Nov 25). Soulforge Armor has Spell Power (Nov 20). Two-Handed Weapon Specialization boosts all Holy damage (Nov 19). Consecration bonus-damage fix (Nov 9).",
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-06",
+    "_tag": "Official"
+   }
+  ],
+  "conflicts": [
+   {
+    "topic": "15-19 talents",
+    "a": "Wowhead / Timesaver: Sanctified Judgement 3 (15-17), Conviction 2 (18-19)",
+    "b": "Icy Veins (Gamer Guides copy, 16 Nov): Conviction 3 (15-17), Improved Judgement 2 (18-19)",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Holy Shield / Shieldsworn levels",
+    "a": "Wowhead (video description) and Icy Veins: 42 / 52 (Ret first)",
+    "b": "Mobalytics Whiter: 31 / 40 (tank-first); foreverdb: Holy Shield is a tier 5 talent, possible at 30",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Blessing of Salvation",
+    "a": "Wowhead crowd-sourced guide: put Salvation on DPS",
+    "b": "foreverdb (client data) and Mobalytics: Salvation is not trainable in Forever. Board follows client data: no Salvation.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Improved Seal of Fury",
+    "a": "Icy Veins milestone table: talent at 32; Wowhead crowd-sourced guide lists it",
+    "b": "wowforeverguides: removed; foreverdb lists it as an ability, not in the Prot talent tree. Not in any build above.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Improved Righteous Fury value",
+    "a": "Blizzard Dec 4: 3/6/9% now, 4/8/12% from the pending change",
+    "b": "foreverdb tooltip already shows 12% at 3/3 (client 1.60.1.70938). Timesaver shows 9%. Board: 9% until the hotfix notes confirm.",
+    "_date": "2026-12-06"
+   },
+   {
+    "topic": "Best Undead racial for Prot",
+    "a": "ConquestCapped: Undead is the strongest leveling pick (Cannibalize)",
+    "b": "Mobalytics: Dwarf > Undead > Human for Prot (Undead is the only Horde option anyway)",
+    "_date": "2026-12-06"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wowhead Prot leveling (primary)",
+    "href": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips",
+    "date": "2026-12-06",
+    "note": "reader page 401 on Dec 6; search excerpts only"
+   },
+   {
+    "title": "Wowhead Prot stat priority",
+    "href": "https://www.wowhead.com/forever/guide/classes/paladin/protection/stat-priority-pve-tank",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "Icy Veins Prot leveling (16 Nov)",
+    "href": "https://www.icy-veins.com/wow-forever/protection-paladin-leveling",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Icy Veins Prot rotation (27 Nov)",
+    "href": "https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Mobalytics Whiter Prot leveling (27 Nov)",
+    "href": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "foreverdb Paladin abilities and talents",
+    "href": "https://foreverdb.net/class/Paladin/protection?ht=talents",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Buildsforge Paladin leveling + macros (4 Dec)",
+    "href": "https://buildsforge.com/en/wow-forever/guides/paladin-leveling/",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Timesaver Prot talents (checked 4 Dec)",
+    "href": "https://timesaver.gg/guides/wow-forever/paladin/protection/talents",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Blizzard class tuning Dec 4-7",
+    "href": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "Blizzard hotfixes (through Dec 4)",
+    "href": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "date": "2026-12-06"
+   }
+  ]
  }
 }
