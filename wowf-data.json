@@ -3615,7 +3615,7 @@
    "Shamanistic Focus": "Shocks and Lightning Shield cost 45% less mana: you stop rationing shocks (wowfdb). Only applies once the point is actually spent, not automatically at 20 (Nicktew, Nov 4, read Nov 7). Levels · Icy Veins: 20 · Nicktew: 20 · Mobalytics (Yebb): 20 · Your notes: 20. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
    "Improved Stormstrike": "Dodges and parries can reset Stormstrike; also 50% mana regen while casting (wowfdb). Levels · Icy Veins: 30–31 · Nicktew: 30–31 · Mobalytics (Yebb): 30–31 · Your notes: 30, 32.",
    "Water Shield": "Restoration talent: restores mana when you are struck or when you crit (Icy Veins, Nov 13: 46 in both its text and calculator). Nicktew: its value versus earlier deep Enhancement is untested (Nov 4, read Nov 7). Levels · Icy Veins: 46 · Nicktew: 46 (Nov 15 update). https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
-   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Official Dec 4 tuning, due Dec 7 (not in the hotfix list yet on Dec 7 morning): each rank also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack. Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13): one point is worth it, more delays the mana talents. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
+   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: still not in the official hotfix list): each rank also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack. Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13): one point is worth it, more delays the mana talents. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
    "Rage of the Farseer": "+30% attack speed for 25 s on a 3-minute cooldown (wowfdb; marked unconfirmed there). Not in Icy Veins' build since Nov 13. Levels · Nicktew: 51 · Your notes: 41.",
    "Malevolence": "+1% Shadow crit per point (5% at 5/5); pairs with Pandemic. Crix's respec build takes 4/5 since Nov 15. Levels · Mobalytics respec 26: 57–60 (4/5) · Icy Veins Affliction: 27–29, 42–43 · Mobalytics Affliction 1-60: 57–60 (4/5).",
    "Wrack": "Channel that makes your Siphon Life, Corruption and Bane of Agony on the target tick twice as fast while you channel (Official Nov 10 hotfix, damage cut 30%). Affliction's 31-point talent; needs Siphon Life. Crix (video, Nov 21): rush it, then 'dots up, Wrack'; Improved Drains no longer boosts it. Not in the Mobalytics respec build. Levels · Icy Veins Affliction: 51 · Mobalytics Affliction 1-60: 40.",
@@ -3644,7 +3644,7 @@
    "druid:Predatory Strikes": "+150% of your level as Attack Power in Cat and Bear Form at 3/3. Mobalytics: 28-29, 33; Icy Veins: 29, 33-34; Wowhead: 29, 33-34.",
    "druid:Leader of the Pack": "+3% crit for your party while you are in Cat or Bear Form. Mobalytics: 30; Icy Veins: 30.",
    "druid:Natural Instinct": "Melee crits deal 20% more bonus damage, and your heals gain 25% of your Intellect (2/2). Mobalytics: 31-32; Icy Veins: 31-32.",
-   "druid:Rend and Tear": "+15% melee ability damage on bleeding targets at 5/5 (Rake and Rip keep it on). Mobalytics: 35-39; Icy Veins: 35-39.",
+   "druid:Rend and Tear": "+15% melee ability damage on bleeding targets at 5/5 (Rake and Rip keep it on; Pounce Bleed also counts, Official hotfix 11 Nov 2026). Mobalytics, Icy Veins and Wowhead all take it 35-39. Whether Lacerate also feeds it was not named in that hotfix; not claimed here.",
    "druid:Shifting Power": "Cat Form: turn 55% of base mana into 40 Energy, 8 sec cooldown. Use it under 50 Energy. Mobalytics: 40; Icy Veins: 41; Wowhead: 40.",
    "druid:Genesis": "Periodic damage and healing +10% at 5/5: Rake, Rip, Moonfire and your HoTs. Since the Official Nov 16 hotfix it also raises Pounce's bleed damage. Mobalytics: 41-45; Icy Veins: 52-56; Wowhead: not taken.",
    "druid:Nature's Majesty": "+4% crit with spells and melee at 2/2. Mobalytics: 46-47; Icy Veins: 59-60; Wowhead: not taken.",
@@ -3817,8 +3817,8 @@
     "spec": 1,
     "icon": "ability_deathknight_hemorrhagicfever",
     "title": "Wrack, the Affliction capstone",
-    "body": "A 6-second Shadow channel that also makes your other Shadow DoTs deal 10% more while it's up. Best with Corruption, Bane of Agony and Siphon Life ticking. It doesn't heal, so keep Drain Life for health. Official Nov 6: Tuesday Nov 10 hotfixes will make those DoTs worthwhile with Wrack (reports said Wrack-only was better); Affliction total DPS stays the same — numbers TBD.",
-    "src": "Icy Veins Affliction leveling (Abide), Nov 3; Kaivax Class Tuning Nov 6",
+    "body": "A 6-second Shadow channel. While it is up, Siphon Life, Corruption and Bane of Agony on that target tick twice as fast; their duration is unchanged (Official Nov 10 hotfix). Wrack's own damage was cut 30%, and it no longer adds 10% to those DoTs. Best with those three ticking. It doesn't heal, so keep Drain Life for health. Crix (updated Dec 4) uses this as the Affliction filler from 40 on that path.",
+    "src": "Official Nov 10 hotfix (Blizzard hotfix list); Icy Veins Affliction leveling (Abide), last guide pass Nov 16; Crix Mobalytics, updated Dec 4 2026",
     "url": "https://www.icy-veins.com/wow-forever/affliction-warlock-leveling"
    },
    {
@@ -3993,7 +3993,7 @@
       {
        "icon": "spell_shaman_maelstromweapon",
        "name": "Lightning Bolt at 5 Maelstrom",
-       "tip": "Max rank, instant and free at 5 stacks. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew: 1 point at 35, 4/5 at 53.",
+       "tip": "Max rank, instant and free at 5 stacks. Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: not in the official hotfix list yet): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 is even more important once that is live. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
        "lvl": 43
       },
       {
@@ -4152,7 +4152,7 @@
       {
        "icon": "spell_nature_windfury",
        "name": "Windfury Totem",
-       "tip": "When the group has other melee. Put it in the Air slot of Call of the Ancestors (dungeon preset). Works with your own Windfury Weapon since the Official Nov 10 hotfix, and every melee ability's main-hand strike (Stormstrike included) rolls it since Nov 13 (Official). Official Nov 16: extra attacks respect armor and have an ICD. Official Nov 17: Flurry no longer drops. Grace of Air is 42. Strength of Earth stays in the Earth slot.",
+       "tip": "When the group has other melee. Put it in the Air slot of Call of the Ancestors (dungeon preset). Works with your own Windfury Weapon since the Official Nov 10 hotfix, and every melee ability's main-hand strike (Stormstrike included) rolls it since Nov 13 (Official). Official Nov 16: extra attacks respect armor and have an ICD. Official Nov 17: Flurry no longer drops. Grace of Air is 42. Strength of Earth stays in the Earth slot. Official Dec 1: fixed an issue where Windfury Totem was not granting its increase to attack power on the attack.",
        "lvl": 32
       },
       {
@@ -4182,7 +4182,7 @@
       {
        "icon": "spell_shaman_maelstromweapon",
        "name": "Lightning Bolt at 5 Maelstrom",
-       "tip": "Spend stacks as they hit 5. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew: 1 point at 35, 4/5 at 53.",
+       "tip": "Spend stacks as they hit 5. Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: not in the official hotfix list yet): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 is even more important once that is live. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
        "lvl": 43
       },
       {
@@ -4266,7 +4266,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus / Incubus",
-       "tip": "Highest-damage demon; your leveling demon from 20. With Demonic Brand (26) she tanks. Let her tank some mobs while you tank others to keep her alive.",
+       "tip": "Highest-damage demon; your leveling demon from 20. With Demonic Brand (26) she tanks. Let her tank some mobs while you tank others to keep her alive. Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20
       },
       {
@@ -4278,7 +4278,7 @@
       {
        "icon": "spell_shadow_psychicscream",
        "name": "Sacrifice the Imp, then Succubus",
-       "tip": "From 41 (Demonic Pact): summon Imp, Demonic Sacrifice for 15% Shadow damage, then summon the Succubus for 10% more (25% total). Option (Crix, Nov 20): sacrifice the Felhunter instead to heal 3% health every 4 s, then keep Imp or Succubus out.",
+       "tip": "From 41 (Demonic Pact): summon Imp, Demonic Sacrifice for 15% Shadow damage, then summon the Succubus for 10% more (25% total). Option (Crix, Nov 20): sacrifice the Felhunter instead to heal 3% health every 4 s, then keep Imp or Succubus out. Official (hotfix list, Demonology): a bug that dropped the Demonic Sacrifice buff on login while a Demonic Pact pet was out has been fixed.",
        "lvl": 41
       }
      ],
@@ -4456,7 +4456,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus",
-       "tip": "Your damage demon in groups too; keep her out of AoE.",
+       "tip": "Your damage demon in groups too; keep her out of AoE. Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20
       },
       {
@@ -4468,7 +4468,7 @@
       {
        "icon": "spell_shadow_psychicscream",
        "name": "Sacrifice the Imp, then Succubus",
-       "tip": "From 41 (Demonic Pact): 15% Shadow damage, buff stays.",
+       "tip": "From 41 (Demonic Pact): 15% Shadow damage, buff stays. Official (hotfix list, Demonology): a bug that dropped the Demonic Sacrifice buff on login while a Demonic Pact pet was out has been fixed.",
        "lvl": 41
       },
       {
@@ -4618,7 +4618,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus / Incubus (damage option)",
-       "tip": "More melee damage than the Voidwalker; same abilities either way.",
+       "tip": "More melee damage than the Voidwalker; same abilities either way. Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20,
        "until": 41
       },
@@ -4638,7 +4638,7 @@
       {
        "icon": "spell_fire_immolation",
        "name": "Immolate (optional)",
-       "tip": "Precast from range on tougher mobs, before the instant DoTs."
+       "tip": "Precast from range on tougher mobs, before the instant DoTs. Crix Affliction leveling (updated Dec 4 2026): stop casting Immolate at 30, when you train Siphon Life (Wrack does not hasten Immolate). Icy Veins (updated Nov 16) still lists Immolate; conflict kept."
       },
       {
        "icon": "spell_shadow_chilltouch",
@@ -4703,7 +4703,7 @@
       {
        "icon": "ability_deathknight_hemorrhagicfever",
        "name": "Wrack",
-       "tip": "Damage channel when you don't need health: DoTs first, it adds 10% to your Shadow DoTs while channeling. No healing, so Drain Life when low.",
+       "tip": "Damage channel when you don't need health: DoTs first. While you channel, Siphon Life, Corruption and Bane of Agony on that target tick twice as fast; their duration is unchanged (Official Nov 10 hotfix; damage also cut 30%, and it no longer adds 10% to those DoTs). No healing, so Drain Life when low. Crix (updated Dec 4) matches this tick-rate reading.",
        "talent": "Wrack"
       },
       {
@@ -4839,7 +4839,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus (damage)",
-       "tip": "Highest-damage demon (Mobalytics, Oct 30). Move her out of AoE; Torment off if you use the Voidwalker.",
+       "tip": "Highest-damage demon (Mobalytics, Oct 30). Move her out of AoE; Torment off if you use the Voidwalker. Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20,
        "until": 41
       },
@@ -4926,7 +4926,7 @@
       {
        "icon": "ability_deathknight_hemorrhagicfever",
        "name": "Wrack",
-       "tip": "On the boss with all DoTs up; the bonus only applies to the target you channel on.",
+       "tip": "On the boss with all DoTs up. While you channel, Siphon Life, Corruption and Bane of Agony on that target tick twice as fast (Official Nov 10); the speed-up is only on the target you channel on. No healing, so Drain Life when low.",
        "talent": "Wrack"
       },
       {
@@ -5027,7 +5027,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus / Incubus",
-       "tip": "Highest-damage demon; your leveling demon from 20. With Demonic Brand (26) she tanks. Let her tank some mobs while you tank others to keep her alive. Felhunter is the alternative: a little less damage, but Spell Lock (interrupt) and Devour Magic (dispel) if you want utility (Crix, Nov 15).",
+       "tip": "Highest-damage demon; your leveling demon from 20. With Demonic Brand (26) she tanks. Let her tank some mobs while you tank others to keep her alive. Felhunter is the alternative: a little less damage, but Spell Lock (interrupt) and Devour Magic (dispel) if you want utility (Crix, Nov 15). Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20
       },
       {
@@ -5039,7 +5039,7 @@
       {
        "icon": "spell_shadow_psychicscream",
        "name": "Sacrifice the Imp, then Succubus",
-       "tip": "From 41 (Demonic Pact): summon Imp, Demonic Sacrifice for 15% Shadow damage, then summon the Succubus for 10% more (25% total). Option (Crix, Nov 20): sacrifice the Felhunter instead to heal 3% health every 4 s, then keep Imp or Succubus out.",
+       "tip": "From 41 (Demonic Pact): summon Imp, Demonic Sacrifice for 15% Shadow damage, then summon the Succubus for 10% more (25% total). Option (Crix, Nov 20): sacrifice the Felhunter instead to heal 3% health every 4 s, then keep Imp or Succubus out. Official (hotfix list, Demonology): a bug that dropped the Demonic Sacrifice buff on login while a Demonic Pact pet was out has been fixed.",
        "lvl": 41
       }
      ],
@@ -5224,7 +5224,7 @@
       {
        "icon": "spell_shadow_summonsuccubus",
        "name": "Succubus",
-       "tip": "Your damage demon in groups too; keep her out of AoE.",
+       "tip": "Your damage demon in groups too; keep her out of AoE. Official Dec 1: fixed an issue where Succubus and Incubus were not getting the correct spell critical strike chance. Crix (updated Dec 4) still calls Succubus or Incubus the highest-damage leveling demon.",
        "lvl": 20
       },
       {
@@ -5236,7 +5236,7 @@
       {
        "icon": "spell_shadow_psychicscream",
        "name": "Sacrifice the Imp, then Succubus",
-       "tip": "From 41 (Demonic Pact): 15% Shadow damage, buff stays. Hellfire packs (Crix, Nov 20): sacrifice the Succubus (+15% Fire) and fight with the Imp (+10% Fire) for 25% Fire; swap back (Imp sacrificed, Succubus out) for 25% Shadow on bosses, using Fel Domination and Master Summoner for quick summons.",
+       "tip": "From 41 (Demonic Pact): 15% Shadow damage, buff stays. Hellfire packs (Crix, Nov 20): sacrifice the Succubus (+15% Fire) and fight with the Imp (+10% Fire) for 25% Fire; swap back (Imp sacrificed, Succubus out) for 25% Shadow on bosses, using Fel Domination and Master Summoner for quick summons. Official (hotfix list, Demonology): a bug that dropped the Demonic Sacrifice buff on login while a Demonic Pact pet was out has been fixed.",
        "lvl": 41
       },
       {
@@ -5634,6 +5634,12 @@
        "lvl": 32
       },
       {
+       "icon": "ability_druid_supriseattack",
+       "name": "Pounce from Prowl",
+       "tip": "Alternative opener on Naga 5, instead of Ravage, when you need the 2-second stun (casters, runners, dangerous elites). Must be prowling and behind the target. 50 Energy, awards 1 combo point, and applies an 18-second bleed. Rend and Tear counts that bleed (Official hotfix 11 Nov 2026).",
+       "lvl": 36
+      },
+      {
        "icon": "spell_nature_faeriefire",
        "name": "Faerie Fire",
        "tip": "Right after the opener. Costs nothing in a form, 6 second cooldown.",
@@ -5674,7 +5680,8 @@
      "notes": [
       "A pack jumps you: Bear key, Enrage, Demoralizing Roar, Swipe.",
       "Going badly: Bear and Bash, then the heal key during the stun.",
-      "Wait a few seconds in Cat Form to pool Energy before you open."
+      "Wait a few seconds in Cat Form to pool Energy before you open.",
+      "Going badly in Bear: Frenzied Regeneration (Shift+Naga 5, or Naga 11 on the 12-button plate) if you have Rage and want to stay in form; 3 minute cooldown."
      ],
      "src": [
       {
@@ -5724,6 +5731,12 @@
        "name": "Ravage from Prowl",
        "tip": "Opener from 32.",
        "lvl": 32
+      },
+      {
+       "icon": "ability_druid_supriseattack",
+       "name": "Pounce from Prowl",
+       "tip": "Alternative opener on Naga 5, instead of Ravage, when you need the 2-second stun (casters, runners, dangerous elites). Must be prowling and behind the target. 50 Energy, awards 1 combo point, and applies an 18-second bleed. Rend and Tear counts that bleed (Official hotfix 11 Nov 2026).",
+       "lvl": 36
       },
       {
        "icon": "spell_nature_faeriefire",
@@ -5835,9 +5848,23 @@
        "lvl": 16
       },
       {
+       "icon": "ability_druid_lacerate",
+       "name": "Lacerate",
+       "tip": "Stack to 5 on anything that lives long enough; this is your best remaining single-target threat once the talent is in. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Announced Dec 4-7 (not in the hotfix list as of late morning ET Dec 7): 20% weapon damage per stack (was 10%), hit threat 1.5, bleed threat 2.3. Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
+       "lvl": 25,
+       "talent": "Lacerate"
+      },
+      {
+       "icon": "ability_druid_mangle2",
+       "name": "Primal Bite",
+       "tip": "On cooldown once you take the talent. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 2.1 (was 3). Still the next spender after Lacerate, not as high as the old 3x. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
+       "lvl": 40,
+       "talent": "Primal Bite"
+      },
+      {
        "icon": "ability_druid_maul",
        "name": "Maul",
-       "tip": "Single target Rage spender.",
+       "tip": "Single-target Rage spender after Lacerate is stacked and Primal Bite has been pressed. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 1.2 (was 1.75), so it is no longer the main threat button once Lacerate is talented.",
        "lvl": 10
       },
       {
@@ -5847,23 +5874,9 @@
        "lvl": 14
       },
       {
-       "icon": "ability_druid_lacerate",
-       "name": "Lacerate",
-       "tip": "Stack to 5 on anything that lives long enough. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
-       "lvl": 25,
-       "talent": "Lacerate"
-      },
-      {
-       "icon": "ability_druid_mangle2",
-       "name": "Primal Bite",
-       "tip": "On cooldown once you take the talent. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
-       "lvl": 40,
-       "talent": "Primal Bite"
-      },
-      {
        "icon": "ability_bullrush",
        "name": "Frenzied Regeneration",
-       "tip": "Panic heal with Rage to spend.",
+       "tip": "Panic heal with Rage to spend. Stay in Bear. Each point of Rage is 1% of maximum health for 10 seconds (Forever; Classic was a flat 10 health at this rank). 3 minute cooldown, one rank only.",
        "lvl": 36
       }
      ],
@@ -5883,7 +5896,7 @@
        "url": "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
       }
      ],
-     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard).",
+     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, due Dec 4 and Monday Dec 7 (re-checked late morning ET Dec 7: the official hotfix list still ends at Dec 4, Hunter only, so not confirmed live): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (Icy Veins Feral leveling last updated Nov 15; yumytv Nov 14; Visp bear-tank changelog through Dec 2). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
      "seq": "feral_wh"
     },
     "dungeon": {
@@ -5920,24 +5933,24 @@
        "lvl": 16
       },
       {
-       "icon": "ability_druid_maul",
-       "name": "Maul",
-       "tip": "On the skull.",
-       "lvl": 10
-      },
-      {
        "icon": "ability_druid_lacerate",
        "name": "Lacerate",
-       "tip": "To 5 stacks on bosses. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
+       "tip": "To 5 stacks on the skull and on bosses, and refresh before it drops; highest remaining threat multiplier once the Dec 4-7 numbers are live (bleed 2.3, hit 1.5). Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Announced, not in the official hotfix list as of late morning ET Dec 7. Also 20% weapon damage per stack (was 10%). Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
        "lvl": 25,
        "talent": "Lacerate"
       },
       {
        "icon": "ability_druid_mangle2",
        "name": "Primal Bite",
-       "tip": "On cooldown: very high threat. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
+       "tip": "On cooldown after Lacerate is rolling. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 2.1 (was 3). Useful, no longer 'very high' relative to the old number. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
        "lvl": 40,
        "talent": "Primal Bite"
+      },
+      {
+       "icon": "ability_druid_maul",
+       "name": "Maul",
+       "tip": "Filler on the skull after Lacerate is at 5 and Primal Bite has been pressed. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 1.2 (was 1.75).",
+       "lvl": 10
       },
       {
        "icon": "ability_druid_demoralizingroar",
@@ -5966,7 +5979,7 @@
       {
        "icon": "ability_bullrush",
        "name": "Frenzied Regeneration",
-       "tip": "When the healer is behind.",
+       "tip": "When the healer is behind. Stay in Bear. Each point of Rage is 1% of maximum health for 10 seconds. 3 minute cooldown, one rank only.",
        "lvl": 36
       }
      ],
@@ -5985,7 +5998,7 @@
        "url": "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
       }
      ],
-     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard).",
+     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, due Dec 4 and Monday Dec 7 (re-checked late morning ET Dec 7: the official hotfix list still ends at Dec 4, Hunter only, so not confirmed live): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (Icy Veins Feral leveling last updated Nov 15; yumytv Nov 14; Visp bear-tank changelog through Dec 2). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
      "seq": "feral_wh"
     }
    },
@@ -6088,8 +6101,15 @@
       {
        "icon": "spell_nature_nullifypoison",
        "name": "Cure Poison",
-       "tip": "Mouseover. Abolish Poison from 26.",
-       "lvl": 14
+       "tip": "Mouseover. Replaced by Abolish Poison at 26.",
+       "lvl": 14,
+       "until": 26
+      },
+      {
+       "icon": "spell_nature_nullifypoison",
+       "name": "Abolish Poison",
+       "tip": "Mouseover. Replaces Cure Poison at 26.",
+       "lvl": 26
       },
       {
        "icon": "spell_holy_removecurse",
@@ -6664,7 +6684,7 @@
       "n": 1,
       "spell": "Curse macro",
       "icon": "spell_shadow_chilltouch",
-      "note": "Elements · Ctrl Reck · Alt Tongues"
+      "note": "Plain: Weakness to 19, Elements from 20. Ctrl: Reck to 25, Tongues from 26. No Alt branch; Alt is self-cast. Recklessness moves to a Bottom Right click at 26."
      },
      {
       "n": 2,
@@ -7886,7 +7906,7 @@
        "icon": "ability_druid_supriseattack",
        "kind": "util",
        "lvl": 36,
-       "note": "From Prowl it stuns with Pounce, otherwise it charges."
+       "note": "From Prowl it stuns with Pounce (must be behind the target; 50 Energy, 2 sec stun, 18 sec bleed). Otherwise it charges. Check the cat Feral Charge name in the spellbook if the charge press does nothing. Rend and Tear counts the Pounce bleed (Official hotfix 11 Nov 2026)."
       },
       {
        "slot": 6,
@@ -8168,7 +8188,8 @@
        "lvl": 36,
        "covers": [
         "Frenzied Regeneration"
-       ]
+       ],
+       "note": "Stay in Bear. 3 min cooldown. Forever converts each point of Rage into 1% of maximum health for 10 seconds (Classic was a flat 10 health at this rank). One rank only."
       },
       {
        "slot": 10,
@@ -9081,11 +9102,11 @@
     "spec": "both",
     "where": "Shift + Naga 6",
     "code": "#showtooltip\n/use [@mouseover,help,nodead][help,nodead][@player] Minor Soulstone",
-    "does": "Ctrl on the Healthstone key: Soulstone your mouseover, then friendly target, then you. Create Soulstone is level 18 (ranks at 30, 40, 50, 60).",
+    "does": "Soulstone your mouseover, then a friendly target, then you. Create Soulstone is level 18 (ranks at 30, 40, 50, 60). This book still uses Minor Soulstone; edit the item name to the stone in your bag after you create one. An all-ranks /use list is not published until those Forever item names are confirmed in game.",
     "tag": "FIXED",
-    "src": "Trainer levels; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)",
+    "src": "Trainer levels; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07); item names still unconfirmed Dec 7 2026.",
     "url": "https://wowfdb.com/classes/warlock/affliction/macros/",
-    "flag": "Edit 'Minor' to the stone you carry (Lesser 30, plain 40, Greater 50, Major 60).",
+    "flag": "Edit 'Minor' to the stone you carry (Classic names were Lesser 30, plain 40, Greater 50, Major 60). Confirm the Forever bag name before pasting a multi-rank list; a missing /use may or may not fall through.",
     "bind": [
      "sstone"
     ],
@@ -9162,9 +9183,9 @@
     "icon": "spell_shadow_summonimp",
     "spec": "both",
     "where": "F1",
-    "code": "#showtooltip\n/cast [mod:shift] Summon Voidwalker; [mod:ctrl] Summon Succubus; [mod:alt] Summon Felhunter; Summon Imp",
-    "does": "Every demon on one key. Plain is Imp.",
-    "src": "Your notes",
+    "code": "#showtooltip\n/cast [mod:shift] Summon Voidwalker; [mod:ctrl] Summon Succubus; Summon Imp",
+    "does": "Every demon you can actually have before 20 on one key. Plain is Imp. Shift Voidwalker (10). Ctrl Succubus (only useful at 20, when the 20-29 macro takes over). Felhunter is not sold until 30, so the old Alt branch was a dead key.",
+    "src": "Your notes; Alt Felhunter dropped Dec 7 2026 (trainer sells Felhunter at 30; same dead-key class as the 20-29 macro).",
     "flag": "If your spellbook says Summon Sayaad or Incubus, swap the name. Used until 20; the Succubus-default version takes over at 20.",
     "fkey": "F1",
     "until": 20
@@ -10014,6 +10035,20 @@
     "lvl": 40
    },
    {
+    "title": "Frenzied Regeneration",
+    "icon": "ability_bullrush",
+    "spec": "bear",
+    "where": "Shift+Naga 5 on the Bear bar (Naga 11 on the 12-button plate)",
+    "code": "#showtooltip\n/cast Frenzied Regeneration",
+    "does": "Converts up to 10 Rage per second into health for 10 seconds while you stay in Bear Form. Each point of Rage is 1% of your maximum health (Forever; Classic Rank 1 was a flat 10 health). 3 minute cooldown, one rank only; nothing more to train. Use it when you have Rage to spend. Do not leave Bear until it finishes.",
+    "src": "The Forever Era Frenzied Regeneration page, client 1.60.1.71091, updated 25 Nov 2026 (https://theforeverera.com/en/spells/druid/frenzied-regeneration/); Talents Forever, checked against build 1.60.1.71139 hotfixes on 25 Nov 2026. Unofficial, client data. Wowhead's abilities list also marks a shorter cooldown; client tooltips still said 3 min as of the Nov 28 review, so that claim is not used. Applied Dec 7 2026 to the live plate slot (key frenzy, slot 11); do not move the key.",
+    "tag": "NEW",
+    "bind": [
+     "frenzy"
+    ],
+    "lvl": 36
+   },
+   {
     "title": "Roots and Hibernate",
     "icon": "spell_nature_stranglevines",
     "spec": "caster",
@@ -10046,14 +10081,30 @@
     "icon": "spell_nature_nullifypoison",
     "spec": "caster",
     "where": "Shift+Naga 4 on the caster bar",
-    "code": "#showtooltip\n/cast [mod:ctrl,@mouseover,help,nodead][mod:ctrl,@player] Remove Curse; [@mouseover,help,nodead][@player] Abolish Poison",
-    "does": "Plain: Cure Poison. Ctrl: Remove Curse (24). At 26 change Cure Poison to Abolish Poison.",
-    "src": "Your notes (Druid - Feral.md, Nov 16 2026); not run in game yet",
+    "code": "#showtooltip\n/cast [mod:ctrl,@mouseover,help,nodead][mod:ctrl,@player] Remove Curse; [@mouseover,help,nodead][@player] Cure Poison",
+    "does": "Plain: Cure Poison (14). Ctrl: Remove Curse (24). Heals the frame under your mouse, else you. Replaced at 26 by the Abolish Poison version on the same key.",
+    "src": "Your notes (Druid - Feral.md, Nov 16 2026); split Dec 7 2026 so levels below 26 still preview Cure Poison.",
     "tag": "NEW",
     "bind": [
      "cure"
     ],
-    "lvl": 14
+    "lvl": 14,
+    "until": 26,
+    "flag": "At 26 this is replaced by Abolish Poison and Remove Curse on the same bind (cure)."
+   },
+   {
+    "title": "Abolish Poison and Remove Curse",
+    "icon": "spell_nature_nullifypoison",
+    "spec": "caster",
+    "where": "Shift+Naga 4 on the caster bar (Naga 10 on the 12-button plate)",
+    "code": "#showtooltip\n/cast [mod:ctrl,@mouseover,help,nodead][mod:ctrl,@player] Remove Curse; [@mouseover,help,nodead][@player] Abolish Poison",
+    "does": "Plain: Abolish Poison (26). Ctrl: Remove Curse. Heals the frame under your mouse, else you. Replaces the Cure Poison version at 26. Wowhead Feral leveling has said Abolish Poison can be skipped to save gold; train it before using this macro.",
+    "src": "Trainer ranks (Abolish Poison at 26) in trainers.TRAINER_RAW.druid, cross-checked 28 Nov 2026 with The Forever Era spellbook by level and WoWGuildHub spellbook. Same mouseover shape as the existing Cure Poison macro (Druid - Feral.md, 16 Nov 2026). Applied Dec 7 2026.",
+    "tag": "NEW",
+    "bind": [
+     "cure"
+    ],
+    "lvl": 26
    },
    {
     "title": "Druid buffs",
@@ -25258,11 +25309,11 @@
   }
  },
  "_meta": {
-  "version": 76,
-  "generated_at": "2026-12-07T09:02-05:00",
-  "source": "WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 77,
+  "generated_at": "2026-12-07T10:39-05:00",
+  "source": "WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "c736213",
-  "notes": "Dec 7: Official Dec 1-4 hotfixes and Dec 4-7 tuning (Enhancement Maelstrom Weapon, Bear threat); sims: Enhancement up, Demonology and Affliction to B; druid tree renames; Tanaris Surf Gliders gold farm."
+  "notes": "Dec 7: rotation and macro refresh for all five characters. Re-validated Nov 21 and Nov 28 pending macros against live v76 (Totemic Call, Purge mouseover, Life Tap tooltip, and Rank 1 Shadow Bolt already published). Added Frenzied Regeneration macro, split Kestrik cleanse at 26, dropped the dead pre-20 Felhunter branch, fixed stale Wrack 10% text and bear threat tips, and restamped Dec 4-7 tuning as still unlisted on the official hotfix page as of late morning ET."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25965,13 +26016,13 @@
  },
  "osric": {
   "key": "P",
-  "last_checked": "2026-12-06",
+  "last_checked": "2026-12-07",
   "title": "Osric Palebrand · Protection Paladin",
   "lead": "Undead Prot Paladin, level 23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
   "status": {
-   "text": "Wowhead's reader page (r.jina.ai) refused reads on Dec 6 (401). The Wowhead order below comes from search-index excerpts of the guide plus a video that follows it. Not a full read. Re-read next run.",
-   "_tag": "Read gap",
-   "_date": "2026-12-06"
+   "text": "Rotation rechecked Dec 7. Icy Veins Protection Paladin rotation page and Wowhead reader (r.jina.ai) both refused a fresh full read this run (Icy Veins 403; r.jina.ai 401). The press order above still matches the last good reads (Icy Veins Nov 27; Wowhead excerpts plus the Dec 6 video notes). Announced Dec 4-7 Paladin numbers are in osric.tuning and on the pre-pull list; they are not confirmed in the official hotfix list as of late morning ET Dec 7.",
+   "_tag": "Read gap; announced tuning not yet in the hotfix list",
+   "_date": "2026-12-07"
   },
   "primary": {
    "label": "Wowhead Protection leveling (0/32/19)",
@@ -26291,7 +26342,8 @@
     "Righteous Fury on (30 min; tanks keep it up, solo too with Improved Righteous Fury).",
     "Seal of Fury up (30 s). With a shield, every swing also gives an absorb.",
     "Aura: Retribution Aura (16) while leveling, Devotion if another Paladin runs Retribution.",
-    "Blessing of Kings on yourself (20, lasts 1 hour). Use Blessing of Wisdom instead while mana is tight, then swap back to Kings (Paladin overview video, unofficial; foreverdb and Mobalytics still default Kings)."
+    "Blessing of Kings on yourself (20, lasts 1 hour). Use Blessing of Wisdom instead while mana is tight, then swap back to Kings (Paladin overview video, unofficial; foreverdb and Mobalytics still default Kings).",
+    "Announced Dec 4-7 (re-checked late morning ET Dec 7: still not in the official hotfix list; Hunter is the only Dec 4 class line there): Righteous Fury threat bonus 80% (was 33%), Seal of Fury absorb 100% of its damage (was 50%), and Seal of Fury, Judgement of Fury and Holy Shield damage about 18% lower. Keep Righteous Fury and Seal of Fury; the press order does not change."
    ],
    "solo_single": [
     "Judgement on cooldown. It's off the GCD and doesn't consume the seal, so press it with Holy Strike.",
@@ -26323,7 +26375,7 @@
    ],
    "runners": "Mobalytics: judge a runner with Seal of Justice (22) so it can't flee, then put Seal of Fury back up. Hammer of Justice (8) is your only interrupt-like stun.",
    "_source": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-leveling-tips (search-index excerpt: rotation priority) ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-rotation-cooldowns-abilities ; https://www.icy-veins.com/wow-forever/protection-paladin-leveling ; https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://foreverdb.net/class/Paladin/protection?ht=talents",
-   "_date": "2026-12-06",
+   "_date": "2026-12-07",
    "_tag": "Unofficial, guides (3+ agree on the core loop)"
   },
   "seals": [
@@ -26919,7 +26971,7 @@
   "tuning": [
    {
     "text": "Righteous Fury threat bonus 33% to 80%. Seal of Fury, Judgement of Fury and Holy Shield damage about -18%. Seal of Fury absorb 50% to 100% of its damage. Improved Righteous Fury 3/6/9% to 4/8/12% damage reduction. Holy Shock heal +20%, Oath of Light +50% (Holy).",
-    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 7 about 9 AM ET: Blizzard's hotfix list still ends at Dec 4 (Hunter only), so not confirmed live. Datamine (Unofficial): 1mw's Dec 5 hotfix diff already shows Righteous Fury 80%, Improved Righteous Fury 12%, Holy Shield 62 per block and Seal of Fury 29 damage with a 100% absorb in the game data. Treat as landing; confirm in the hotfix list.",
+    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 7 late morning ET: Blizzard's hotfix list still ends at Dec 4 (Hunter only), and the article's dateModified is still Dec 5, so not confirmed live. Datamine (Unofficial): 1mw's Dec 5 hotfix diff already shows Righteous Fury 80%, Improved Righteous Fury 12%, Holy Shield 62 per block and Seal of Fury 29 damage with a 100% absorb in the game data. Treat as landing; confirm in the hotfix list.",
     "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes",
     "_date": "2026-12-07",
     "_tag": "Official, announced, not yet in the hotfix list; in hotfix data per datamine (Unofficial)"
