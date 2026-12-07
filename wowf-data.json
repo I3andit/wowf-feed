@@ -347,78 +347,79 @@
     "spec": "Demonology Warlock",
     "icon": "spell_shadow_metamorphosis",
     "mine": true,
-    "mythic": 7,
-    "mythicNote": "1,020 DPS (was 1,036); All playstyles view #8 (was #9) (tier A)",
-    "broken": "C",
-    "tVoid": "A",
+    "mythic": 12,
+    "mythicNote": "988 DPS (was 1,020); All playstyles view #14 (was #8) (tier B, below the 1,001 median; was A)",
+    "broken": "B",
+    "tVoid": "B",
     "cogm": "S",
     "lfc": "A",
     "wowhead": "S",
-    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 30",
-    "brokenNote": "#6, 1,067 DPS"
+    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Dec 7",
+    "brokenNote": "#11, 960 DPS, 85.3% of the best (was C #6)",
+    "mythicMove": "▼5 vs Nov 30 (#7): DPS 1,020 → 988 and tier A → B; Rogue and Enhancement buffs in MythicSim's Dec 1/4 tuning pass moved others past it, and Brilliant Wizard Oil left the defaults (-1.8%); sim change, not a Warlock nerf"
    },
    {
     "spec": "Affliction Warlock",
     "icon": "spell_shadow_deathcoil",
     "mine": true,
-    "mythic": 9,
-    "mythicNote": "1,007 DPS (was 1,020); All playstyles view #10 (unchanged) (tier A)",
+    "mythic": 13,
+    "mythicNote": "983 DPS (was 1,007); All playstyles view #15 (was #10) (tier B; was A)",
     "broken": "B",
-    "brokenNote": "#4, 1,177 DPS (was S #1)",
+    "brokenNote": "#12, 958 DPS, 85.1% (was B #4)",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
     "wowhead": "A",
-    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 30"
+    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Dec 7",
+    "mythicMove": "▼4 vs Nov 30 (#9): DPS 1,007 → 983 and tier A → B; others rose with the Dec 1/4 tuning and Brilliant Wizard Oil left the defaults (-1.9%); sim change, not a Warlock nerf"
    },
    {
     "spec": "Destruction Warlock",
     "icon": "spell_shadow_rainoffire",
     "mine": false,
-    "mythic": 15,
-    "mythicNote": "966 DPS (was 978); All playstyles view #18 (was #16) (tier B)",
-    "broken": "C",
+    "mythic": 16,
+    "mythicNote": "937 DPS (was 966); All playstyles view #19 (was #18) (tier B)",
+    "broken": "B",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
     "wowhead": "S",
-    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 30",
-    "brokenNote": "#8, 1,033 DPS",
-    "mythicMove": "▼2 vs Nov 22 (#13): DPS 978 → 966; Enhancement (985) and Arms Warrior (969) passed it in the Nov 30 snapshot; sim change, not a game change"
+    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Dec 7",
+    "brokenNote": "#16, 909 DPS, 80.7% (was C #8)"
    },
    {
     "spec": "Enhancement Shaman",
     "icon": "ability_shaman_stormstrike",
     "mine": true,
-    "mythic": 11,
-    "mythicNote": "985 DPS (was 973); All playstyles view #14 (was #17) (tier A, above the 979 median; was B)",
-    "broken": "D",
-    "tVoid": "A",
+    "mythic": 4,
+    "mythicNote": "1,088 DPS (was 985); All playstyles view #4 (was #14) (tier A)",
+    "broken": "A",
+    "tVoid": "S",
     "cogm": "S",
     "lfc": "S",
     "wowhead": "A",
-    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 30",
-    "brokenNote": "#10, 968 DPS (was B)",
-    "mythicMove": "▲3 vs Nov 22 (#14): DPS 973 → 985, now above the median 979 (tier B → A); MythicSim did not publish why"
+    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Dec 7",
+    "brokenNote": "#6, 1,007 DPS, 89.5% (was D #10)",
+    "mythicMove": "▲7 vs Nov 30 (#11): DPS 985 → 1,088; MythicSim credits +11.1% to the Maelstrom Weapon spell hit and Lightning Bolt damage from the announced Dec 7 tuning"
    },
    {
     "spec": "Elemental Shaman",
     "icon": "spell_nature_lightning",
     "mine": false,
-    "mythic": 20,
-    "mythicNote": "866 DPS (was 878); All playstyles view #26 (was #25) (tier B)",
-    "broken": "D",
+    "mythic": 21,
+    "mythicNote": "847 DPS (was 866); All playstyles view #27 (was #26) (tier C; was B)",
+    "broken": "C",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "A",
     "wowhead": "C",
-    "_source": "MythicSim Nov 30 snapshot (engine a667dce, client 71139; header still 'up to date with the 10 to 13 November hotfixes'), 'Best of each spec' view (22 DPS specs, median 979 DPS), read Nov 30; Enhancement #14 to #11 (973 to 985 DPS, now above the median so tier B to A), Affliction #8 to #9 (1,020 to 1,007), Destruction #13 to #15 (978 to 966, tier B), Demonology #7 (1,036 to 1,020, A), Elemental #20 (878 to 866, B); reason not published. voidsim Nov 27 (engine e856992, read Nov 30; Enhancement A #5 891 DPS (was 853), Demonology A #10 803 (was 800), Destruction B #12 800 (DPS unchanged; Assassination Rogue passed it), Affliction B #17 733 (was 742), Elemental B #13 791 (was 777); no spec changed tier; Feral (Cat) A 886 unchanged but #3 → #7 as Fury Warrior, Marksmanship Hunter and others rose; reason not published); BrokenMeta updated Nov 10 (last read Nov 14; tiers from its thresholds: S 95%, A 88%, B 80%, C 72% of the best); Wowhead Nov 3 level-60 update (last read Nov 9); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Nov 30",
-    "brokenNote": "#16, 859 DPS"
+    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
+    "_date": "Dec 7",
+    "brokenNote": "#20, 873 DPS, 77.6% (was D #16)"
    }
   ]
  },
@@ -1592,15 +1593,15 @@
      "icon": "spell_nature_starfall",
      "t": [
       [
-       "Improved Wrath",
+       "Starlight Wrath",
        0,
        1,
        5,
        "spell_nature_abolishmagic",
        "",
        0,
-       "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
-       "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
+       "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
+       "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
       ],
       [
        "Genesis",
@@ -1625,15 +1626,15 @@
        "Reduces the Mana cost of your damaging spells by 25%."
       ],
       [
-       "Improved Moonfire",
+       "Moon and Stars",
        1,
        1,
        2,
        "spell_nature_starfall",
        "",
        0,
-       "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
-       "Increases the damage and critical strike chance of your Moonfire spell by 10%."
+       "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
+       "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
       ],
       [
        "Nature's Majesty",
@@ -1696,7 +1697,7 @@
        1,
        5,
        "spell_nature_purge",
-       "Improved Moonfire",
+       "Moon and Stars",
        0,
        "Increases the critical strike damage bonus of your Arcane and Nature spells by 20%.",
        "Increases the critical strike damage bonus of your Arcane and Nature spells by 100%."
@@ -1705,12 +1706,12 @@
        "Improved Starfire",
        3,
        2,
-       5,
+       2,
        "spell_nature_starfall",
        "",
        0,
-       "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-       "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+       "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+       "Your Starfire spell has a 15% chance to stun its target for 3 sec."
       ],
       [
        "Overgrowth",
@@ -1742,19 +1743,19 @@
        "spell_shadow_twilight",
        "",
        1,
-       "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
-       "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
+       "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+       "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
       ],
       [
-       "Moonfury",
+       "Dreamstate",
        5,
        1,
        5,
        "spell_nature_moonglow",
        "",
-       0,
-       "Increases the damage done by your Arcane and Nature spells by 2%.",
-       "Increases the damage done by your Arcane and Nature spells by 10%."
+       1,
+       "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+       "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
       ],
       [
        "Moonkin Form",
@@ -1764,8 +1765,8 @@
        "spell_nature_eyeofthestorm",
        "",
        0,
-       "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. · The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-       "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. · The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+       "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. · The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+       "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells. · The act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
       ]
      ]
     },
@@ -1836,7 +1837,7 @@
        "inv_misc_pelt_bear_ruin_02",
        "",
        0,
-       "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+       "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
        "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
       ],
       [
@@ -1902,8 +1903,8 @@
        "ability_druid_lacerate",
        "Savage Fury",
        1,
-       "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
-       "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+       "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+       "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
       ],
       [
        "Predatory Discipline",
@@ -1968,8 +1969,8 @@
        "ability_bullrush",
        "",
        1,
-       "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
-       "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+       "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+       "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
       ],
       [
        "Primal Bite",
@@ -3614,7 +3615,7 @@
    "Shamanistic Focus": "Shocks and Lightning Shield cost 45% less mana: you stop rationing shocks (wowfdb). Only applies once the point is actually spent, not automatically at 20 (Nicktew, Nov 4, read Nov 7). Levels · Icy Veins: 20 · Nicktew: 20 · Mobalytics (Yebb): 20 · Your notes: 20. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
    "Improved Stormstrike": "Dodges and parries can reset Stormstrike; also 50% mana regen while casting (wowfdb). Levels · Icy Veins: 30–31 · Nicktew: 30–31 · Mobalytics (Yebb): 30–31 · Your notes: 30, 32.",
    "Water Shield": "Restoration talent: restores mana when you are struck or when you crit (Icy Veins, Nov 13: 46 in both its text and calculator). Nicktew: its value versus earlier deep Enhancement is untested (Nov 4, read Nov 7). Levels · Icy Veins: 46 · Nicktew: 46 (Nov 15 update). https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
-   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks only raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13): one point is worth it, more delays the mana talents. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
+   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Official Dec 4 tuning, due Dec 7 (not in the hotfix list yet on Dec 7 morning): each rank also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack. Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13): one point is worth it, more delays the mana talents. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
    "Rage of the Farseer": "+30% attack speed for 25 s on a 3-minute cooldown (wowfdb; marked unconfirmed there). Not in Icy Veins' build since Nov 13. Levels · Nicktew: 51 · Your notes: 41.",
    "Malevolence": "+1% Shadow crit per point (5% at 5/5); pairs with Pandemic. Crix's respec build takes 4/5 since Nov 15. Levels · Mobalytics respec 26: 57–60 (4/5) · Icy Veins Affliction: 27–29, 42–43 · Mobalytics Affliction 1-60: 57–60 (4/5).",
    "Wrack": "Channel that makes your Siphon Life, Corruption and Bane of Agony on the target tick twice as fast while you channel (Official Nov 10 hotfix, damage cut 30%). Affliction's 31-point talent; needs Siphon Life. Crix (video, Nov 21): rush it, then 'dots up, Wrack'; Improved Drains no longer boosts it. Not in the Mobalytics respec build. Levels · Icy Veins Affliction: 51 · Mobalytics Affliction 1-60: 40.",
@@ -3652,8 +3653,8 @@
    "druid:Naturalist": "+10% to all damage you deal at 5/5, and faster Healing Touch. Mobalytics: 55-59; Icy Veins: 47-51; Wowhead: 53-57.",
    "druid:Natural Shapeshifter": "Shapeshifting costs 30% less mana at 3/3 (1 point here). Mobalytics: 60; Icy Veins: not taken; Wowhead: 47-49.",
    "druid:Feral Instinct": "Swipe deals 30% more damage and Prowl is harder to spot (3/3). Mobalytics: not taken; Icy Veins: 15-17; Wowhead: 17-19.",
-   "druid:Lacerate": "Bear bleed that stacks up to 5 times, adds weapon damage per stack and causes high threat. Mobalytics: not taken; Icy Veins: 25; Wowhead: 28.",
-   "druid:Primal Bite": "Bear bite for 100% weapon damage plus 42, with high threat. Mobalytics: not taken; Icy Veins: 40; Wowhead: 41.",
+   "druid:Lacerate": "Bear bleed that stacks up to 5 times, adds weapon damage per stack and causes high threat. Dec 4 tuning: 20% weapon damage per stack (was 10%), threat multipliers cut (hit 3.33 to 1.5, bleed 3.33 to 2.3). Mobalytics: not taken; Icy Veins: 25; Wowhead: 28.",
+   "druid:Primal Bite": "Bear bite for 100% weapon damage plus 42, with high threat. Dec 4 tuning: threat multiplier 3 to 2.1. Mobalytics: not taken; Icy Veins: 40; Wowhead: 41.",
    "druid:Reflection": "50% of your mana regeneration continues while casting (3/3). Mobalytics: not taken; Icy Veins: not taken; Wowhead: 50-52.",
    "druid:Swiftmend": "Instantly heals a target with your Rejuvenation or Regrowth on it for that effect's full amount. Mobalytics: not taken; Icy Veins: not taken; Wowhead: 58.",
    "druid:Brutal Impact": "Bash and Pounce stun 1 sec longer and Bash's cooldown is 30 sec shorter (2/2). Mobalytics: not taken; Icy Veins: not taken; Wowhead: 59-60.",
@@ -3832,7 +3833,7 @@
    }
   ],
   "TREE_SRC": {
-   "druid": "talentsforever calculator (beta client 1.60.1.70755 plus the server hotfixes of Nov 3 and Nov 6), layout cross-checked with Icy Veins' calculator data for build 70959 (Nov 17); read Nov 17. Talents without a sprite icon use a stand-in icon"
+   "druid": "talentsforever calculator (beta client 1.60.1.70755 plus the server hotfixes of Nov 3 and Nov 6), layout cross-checked with Icy Veins' calculator data for build 70959 (Nov 17); read Nov 17. Talents without a sprite icon use a stand-in icon; Balance renames and ranks from the official Nov 25 hotfixes (Starlight Wrath, Moon and Stars, Improved Starfire 2 ranks, Dreamstate replaces Moonfury, Eclipse and Moonkin Form text) and Natural Reaction, Thick Hide and Lacerate numbers from the Dec 4 tuning as talentsforever shows them from the hotfix data, read Dec 7"
   },
   "PATH_NODES_D": [
    {
@@ -23381,34 +23382,34 @@
   "meta_raid_watch": {
    "lead": "Raid watch",
    "tone": "warning",
-   "text": "Official Nov 25 hotfixes (post also lists Nov 23-24): Warlock pets no longer have 0% crit on melee basic attacks, Succubus and Incubus lose 5% extra crit, Warlocks learn Journeyman Riding from the Dreadsteed of Xoroth quest, Chain Lightning consumes Clearcasting alongside 5 Maelstrom Weapon stacks, the Revelation enchant rolls once per wave and not on channels, Totem of the Storm is now Totem of the Maelstrom, Balance Druid reworked; Official Nov 23: Destruction Intensity works on Incinerate, Feralheart 4-piece gives 4 Energy per second for 5 sec. Official Nov 20 hotfixes: Demonology's Demonic Aegis can no longer be snapshotted into Demon Armor/Demon Skin and kept after untalenting (Corvin's build skips Aegis); dungeons can be reset and entered 5 times an hour (was 10). Official Nov 19 hotfixes: nothing for Shaman, Warlock or Feral; Skyborne riding discount fixed. Official Nov 17 hotfixes: Flurry no longer loses stacks when Windfury Totem attacks land; Upper Blackrock Spire enemy health and damage restored (much harder again); Might of Stormwind and Warchief's Blessing cancel on death; skinners can no longer skin a few creatures that aren't normally skinnable; Alterac Valley quests need level 58. Official Nov 16 hotfixes: Windfury Totem extra attacks now respect armor and have an internal cooldown, and no longer give Rage; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes crit works without a weapon; Formula: Enchant Boots - Speed (reputation) is now bind-on-pickup; Vampiric Embrace heals 10% (Priest). Official Nov 14: dungeon enemies give no XP only when the top player is more than 12 levels above them. Official Nov 13 hotfixes: Windfury Totem now procs from every melee ability's main-hand strike (Stormstrike included); Siphon Life Rank 1 can't be cast while silenced; trivial dungeon mobs give no XP to the whole party; Action Bar settings no longer reset for characters with Secondary Talents. Lost Nov 9 training refunded by mail. Official Nov 12 note: the Nov 10 Shaman changes only went live on all realms Nov 12, 1:45 PM ET. Official Nov 11 hotfixes: Flametongue Totem Rank 2 fixed; Woolen, Silk and Mageweave bags need more bolts but hold more slots; Auction House changes moved to the Nov 17 maintenance. Official Nov 10 hotfixes: Enhancement rework (Stormstrike 100% weapon damage on 8 s, Maelstrom Weapon 20% a stack with 6-10 procs a minute, Mental Dexterity 33/66/100%, imbues and Windfury Totem now stack, Rage of the Storm now Strength); Warlock demons +~15% health; Affliction Wrack now speeds up your DoTs. Icy Veins Enhancement leveling updated Nov 13 (one Maelstrom point, no Rage of the Farseer). Mobalytics Crix Warlock guide updated Nov 15-16 (Rank 1 Shadow Bolt main filler, Felhunter option, Soul Harvest 46-47) and Nov 20 (rotation rewritten: levels 1-25 and 26-60, Curse of the Elements after the DoTs, Felhunter sacrifice option, Imp/Succubus swap for Hellfire; talents and respec 26 unchanged). MythicSim Nov 30 (Best of each spec): Demo #7, Aff #9, Destro #15, Enh #11 (tier B → A). voidsim Nov 27: Enh A (#5, 891), Demo A, Destro B, Aff B (no tier changes). BrokenMeta Nov 10: Aff B, Demo C, Destro C, Enh D. Forever Logs: no confirmed level-60 DPS boards.",
-   "_source": "Blizzard forum topics 2403040 (posts 11-14, Nov 16-20), 2416343 (Nov 14) and 2415068; Mobalytics Crix Nov 20; Icy Veins Enhancement leveling Nov 13; MythicSim Nov 30; voidsim Nov 27; BrokenMeta Nov 10; Forever Logs Nov 30; Blizzard hotfix post Nov 25 (Nov 23-25 sections), read Nov 30",
-   "_date": "Nov 30"
+   "text": "Official Dec 4 class tuning, due Dec 4 and Monday Dec 7 (only the Hunter part is in Blizzard's hotfix list as of Dec 7 morning): Maelstrom Weapon adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack; Bear gets more dodge (Natural Reaction), armor (Thick Hide) and Lacerate damage, with lower Maul, Lacerate and Primal Bite threat; nothing for Warlocks. Official Dec 1 and 3 hotfixes: 15 health per Stamina, food and drink +25%, outdoor enemies +20% damage and 50+ dungeons +10%; Windfury Totem attack power fixed; Succubus spell crit, Demonic Sacrifice at login and Demonic Aegis armor fixes; Touch of the Grave no longer hits crowd-controlled or rooted targets. Raids open Dec 9, 3 PM PST. Official Nov 25 hotfixes (post also lists Nov 23-24): Warlock pets no longer have 0% crit on melee basic attacks, Succubus and Incubus lose 5% extra crit, Warlocks learn Journeyman Riding from the Dreadsteed of Xoroth quest, Chain Lightning consumes Clearcasting alongside 5 Maelstrom Weapon stacks, the Revelation enchant rolls once per wave and not on channels, Totem of the Storm is now Totem of the Maelstrom, Balance Druid reworked; Official Nov 23: Destruction Intensity works on Incinerate, Feralheart 4-piece gives 4 Energy per second for 5 sec. Official Nov 20 hotfixes: Demonology's Demonic Aegis can no longer be snapshotted into Demon Armor/Demon Skin and kept after untalenting (Corvin's build skips Aegis); dungeons can be reset and entered 5 times an hour (was 10). Official Nov 19 hotfixes: nothing for Shaman, Warlock or Feral; Skyborne riding discount fixed. Official Nov 17 hotfixes: Flurry no longer loses stacks when Windfury Totem attacks land; Upper Blackrock Spire enemy health and damage restored (much harder again); Might of Stormwind and Warchief's Blessing cancel on death; skinners can no longer skin a few creatures that aren't normally skinnable; Alterac Valley quests need level 58. Official Nov 16 hotfixes: Windfury Totem extra attacks now respect armor and have an internal cooldown, and no longer give Rage; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes crit works without a weapon; Formula: Enchant Boots - Speed (reputation) is now bind-on-pickup; Vampiric Embrace heals 10% (Priest). Official Nov 14: dungeon enemies give no XP only when the top player is more than 12 levels above them. Official Nov 13 hotfixes: Windfury Totem now procs from every melee ability's main-hand strike (Stormstrike included); Siphon Life Rank 1 can't be cast while silenced; trivial dungeon mobs give no XP to the whole party; Action Bar settings no longer reset for characters with Secondary Talents. Lost Nov 9 training refunded by mail. Official Nov 12 note: the Nov 10 Shaman changes only went live on all realms Nov 12, 1:45 PM ET. Official Nov 11 hotfixes: Flametongue Totem Rank 2 fixed; Woolen, Silk and Mageweave bags need more bolts but hold more slots; Auction House changes moved to the Nov 17 maintenance. Official Nov 10 hotfixes: Enhancement rework (Stormstrike 100% weapon damage on 8 s, Maelstrom Weapon 20% a stack with 6-10 procs a minute, Mental Dexterity 33/66/100%, imbues and Windfury Totem now stack, Rage of the Storm now Strength); Warlock demons +~15% health; Affliction Wrack now speeds up your DoTs. Icy Veins Enhancement leveling updated Nov 13 (one Maelstrom point, no Rage of the Farseer). Mobalytics Crix Warlock guide updated Nov 15-16 (Rank 1 Shadow Bolt main filler, Felhunter option, Soul Harvest 46-47) and Nov 20 (rotation rewritten: levels 1-25 and 26-60, Curse of the Elements after the DoTs, Felhunter sacrifice option, Imp/Succubus swap for Hellfire; talents and respec 26 unchanged). MythicSim Dec 7 (Best of each spec): Enh #4, Demo #12 (A → B), Aff #13 (A → B), Destro #16. voidsim Dec 7: Enh S (#1, 1,023), Demo B (was A), Destro B, Aff B. BrokenMeta Dec 5 (WoWSims engine): Enh A, Demo B, Aff B, Destro B. Forever Logs: no confirmed level-60 DPS boards.",
+   "_source": "Blizzard forum topics 2403040 (posts 11-14, Nov 16-20), 2416343 (Nov 14) and 2415068; Mobalytics Crix Nov 20; Icy Veins Enhancement leveling Nov 13; MythicSim Dec 7; voidsim Dec 7; BrokenMeta Dec 5; Forever Logs Dec 7; Blizzard hotfix post Nov 25 (Nov 23-25 sections), read Nov 30; Blizzard hotfix list (Dec 1-4 sections) and Class Tuning Incoming Dec 4-7 post, read Dec 7",
+   "_date": "Dec 7"
   },
   "meta_links": [
    {
-    "title": "MythicSim tier list (Nov 30 snapshot, 'Best of each spec' view)",
+    "title": "MythicSim tier list (Dec 7 snapshot, 'Best of each spec' view)",
     "site": "mythicsim.com",
-    "date": "Nov 30",
+    "date": "Dec 7",
     "href": "https://mythicsim.com/wow-forever/tier-list",
     "_source": "mythicsim.com",
-    "_date": "Nov 30"
+    "_date": "Dec 7"
    },
    {
-    "title": "BrokenMeta tier list (updated Nov 9, build 70753 tables)",
+    "title": "BrokenMeta tier list (Dec 5, WoWSims Forever engine, Pre-BiS)",
     "site": "brokenmeta.gg",
-    "date": "Nov 10",
+    "date": "Dec 5",
     "href": "https://brokenmeta.gg/en/wow-forever/tier-list/",
     "_source": "brokenmeta.gg",
-    "_date": "Nov 10 (read Nov 14)"
+    "_date": "Dec 5 (read Dec 7)"
    },
    {
-    "title": "voidsim.io tier list (Nov 27, engine e856992)",
+    "title": "voidsim.io tier list (Dec 7, engine c3d3e47)",
     "site": "voidsim.io",
-    "date": "Nov 27",
+    "date": "Dec 7",
     "href": "https://voidsim.io/forever/tier-list",
     "_source": "voidsim.io",
-    "_date": "Nov 27 (read Nov 30)"
+    "_date": "Dec 7 (read Dec 7)"
    },
    {
     "title": "CoGM DPS tier list",
@@ -23524,6 +23525,54 @@
    }
   ],
   "feed_rows": [
+   {
+    "lead": "Dec 4",
+    "title": "Official class tuning for Dec 4 and 7: Enhancement Maelstrom Weapon buff, Bear threat down and survivability up",
+    "detail": "Kaivax, Blizzard forums, Dec 4: changes go live 'today and on Monday, December 7'. Zanjiro: Maelstrom Weapon now also gives 1/3/5/7/9% spell hit and 3/6/9/12/15% more Lightning Bolt damage per stack (Icy Veins' order takes one point at 43, so rank 1 values). Kestrik's Bear: Natural Reaction dodge 2/4/6/8/10% (was 1-5%), Thick Hide 1/2/3 armor per level (was 0.66/1.33/2), Lacerate 20% weapon damage per stack (was 10%); threat multipliers cut: Maul 1.75 to 1.2, Lacerate hit 3.33 to 1.5, Lacerate bleed 3.33 to 2.3, Primal Bite 3 to 2.1. Cat is not touched. Also Rogue buffs, Shadow Priest, Elemental, Protection and Holy Paladin (Osric's notes carry his part). Hunter part is in the Dec 4 hotfix list; the rest is not in Blizzard's list as of Dec 7, about 9 AM ET. Datamine (Unofficial): 1mw's Dec 5 hotfix file and talentsforever already show the Druid and Paladin tooltip numbers; the Maelstrom Weapon change was not in that file. No Warlock or Undead change in this pass.",
+    "meta": "Blizzard forums (Kaivax, Dec 4) and hotfix list, read Dec 7; 1mw.io Dec 5 hotfix diff and talentsforever druid talents, read Dec 7",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes ; https://talentsforever.com/druid",
+    "_date": "2026-12-07"
+   },
+   {
+    "lead": "Dec 1-3",
+    "title": "Official hotfixes Dec 1 and 3: Windfury Totem attack power, Succubus spell crit, Demonic Sacrifice login, Touch of the Grave, 15 health per Stamina",
+    "detail": "Blizzard's hotfix list (read Dec 7). Dec 1: Stamina gives 15 health per point above 20 (was 10); food, bandage and potion healing +25%, drinks +25% mana; outdoor enemies deal 20% more damage and level 50+ dungeon enemies 10% more. Zanjiro: Windfury Totem grants its attack power on the extra attack again. Corvin and Drazhul: Succubus and Incubus get the correct spell crit; Demonic Sacrifice no longer drops at login with a Demonic Pact pet out; Wrack no longer lands on the action bars. Undead (Corvin, Osric): Touch of the Grave no longer triggers on targets in breakable crowd control or roots. Kestrik: Demoralizing Roar now tags enemies for the druid; Feral Charge (Cat) no longer breaks Prowl on No Path or No Line of Sight; Plated Armorfish armor is no longer multiplied by Bear Form. Dec 3: Demonic Aegis no longer makes Demon Skin and Demon Armor fall off when entering or leaving instances; Dire Maul Tribute buffs end on death. Nothing for Tailoring, Enchanting, Leatherworking or Skinning.",
+    "meta": "Blizzard WoW: Forever hotfix list (Dec 1, 3, 4 sections), read Dec 7",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes",
+    "_date": "2026-12-07"
+   },
+   {
+    "lead": "Dec 7",
+    "title": "Sims after the tuning: Enhancement #4 MythicSim, S on voidsim, A on BrokenMeta; Demonology and Affliction drop to B",
+    "detail": "MythicSim Dec 7 (client 71309, median 1,001, simming the Dec 1/4 hotfixes and the announced Dec 7 tuning), Best of each spec: Enhancement #11 → #4 (1,088), Demonology #7 → #12 (988, A → B), Affliction #9 → #13 (983, A → B), Destruction #16, Elemental #21 (B → C). Kestrik: Feral #5 → #7 (1,045); Bear tank TPS -15.7% (2,580, still #1). voidsim Dec 7 (engine c3d3e47): Enhancement A → S and #5 → #1 (1,023), Demonology A → B (#11, 853), Destruction, Elemental and Affliction stay B; Feral (Cat) A #8 909; Bear 2,685 TPS (was 2,966). BrokenMeta Dec 5 switched to the WoWSims Forever engine: Enhancement A #6, Demonology B, Affliction B, Destruction B, Elemental C, Feral A #4. Sims, pre-raid gear; raids open Dec 9 and Forever Logs still has no level-60 boards.",
+    "meta": "MythicSim and voidsim Dec 7, BrokenMeta Dec 5, read Dec 7",
+    "status": {
+     "label": "Sim, pre-launch",
+     "tone": "warning"
+    },
+    "_source": "https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list ; https://brokenmeta.gg/en/wow-forever/tier-list/",
+    "_date": "2026-12-07"
+   },
+   {
+    "lead": "Dec 7",
+    "title": "Gold: Tanaris Surf Gliders added (about 41-42 gold an hour at 47 with Skinning and Mining)",
+    "detail": "Two gold guides agree on the south-shore Tanaris Surf Glider turtles (48-50) as the best timed farm for the 40s: ConquestCapped (about 42 gold an hour at level 47 with Skinning and Mining, more than 20 without, a third from grey items) and vi.ki's Dec 5 gold guide (about 41 gold an hour, 55g in 80 minutes, Frostadamus, Nov 14). Both may trace to the same timed run. Added after the existing camps; nothing reordered. ConquestCapped's 30-45 per-kill table is unchanged (EU, 15 Nov). No farm on the list was nerfed in the Dec 1-4 hotfixes; outdoor enemies hit 20% harder since Dec 1.",
+    "meta": "ConquestCapped gold guide (updated Dec 4), vi.ki gold guide (Dec 5), Blizzard hotfix list, read Dec 7",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://wowforever.vi.ki/gold-guide ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
+    "_date": "2026-12-07"
+   },
    {
     "lead": "Dec 6",
     "title": "Watch track fields for the in-game tracker bar",
@@ -25209,11 +25258,11 @@
   }
  },
  "_meta": {
-  "version": 75,
-  "generated_at": "2026-12-06T16:01-05:00",
-  "source": "WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
-  "notes_commit": "1d132d7",
-  "notes": "Dec 6: watch.track added for the addon tracker bar. Character first names unchanged (Corvin, Zanjiro, Kestrik, Drazhul, Osric). plate_plan unchanged."
+  "version": 76,
+  "generated_at": "2026-12-07T09:02-05:00",
+  "source": "WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "notes_commit": "c736213",
+  "notes": "Dec 7: Official Dec 1-4 hotfixes and Dec 4-7 tuning (Enhancement Maelstrom Weapon, Bear threat); sims: Enhancement up, Demonology and Affliction to B; druid tree renames; Tanaris Surf Gliders gold farm."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25231,9 +25280,9 @@
   "macros": "Drazhul: the shared warlock macros (Mobalytics, Nov 10: Searing Pain + pet from 26, Succubus summon, Fel Domination resummon, Imp sacrifice at 41, Torment + attack) plus your Orc Blood Fury macro."
  },
  "gold": {
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-07",
   "title": "Horde gold farms",
-  "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch.",
+  "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch. Since Dec 1 (Official) outdoor enemies deal 20% more damage, and players have about 25% more health while leveling.",
   "watch": "On each weekly Monday meta watch, re-read the official Forever hotfix post and the ConquestCapped gold-farming guide. Replace or demote a farm if it is officially hotfixed, or if two independent sources agree a better Horde spot has taken its place. Keep conflicting figures, each with its source and date.",
   "sell_rules": [
    {
@@ -25619,6 +25668,84 @@
     "_tag": "Unofficial",
     "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://gamingcy.com/blog/wow-forever-gold-farming-guide",
     "_date": "2026-11-30"
+   },
+   {
+    "key": "gf_tanaris_surf_gliders",
+    "name": "Tanaris Surf Gliders (turtles, greys plus Skinning and Mining)",
+    "zone": "Tanaris",
+    "place": "Surf Gliders (48-50) along the south shore of Tanaris; a second strip along the east coast. Walk around the elite Giant Surf Gliders, which pull from farther away.",
+    "coords": [
+     {
+      "text": "South shore 48-61, 86-97; east coast 60-72, 53-65",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-12-07",
+      "_tag": "Unofficial",
+      "_note": "Ranges as ConquestCapped prints them, not a measured route"
+     }
+    ],
+    "levels": "Surf Glider 48-50; ConquestCapped's figure was timed at level 47.",
+    "horde": "Gadgetzan is neutral and both factions fly there; the shore is away from faction towns.",
+    "loot": "Speckled Shell Fragment more than half the time (vendor 9s 3c), Thick Scaly Tail about half (vendor 1s 55c), Turtle Meat 39%, Big-mouth Clam 29% (can hold a Golden Pearl), Turtle Scale 8%, plus Thick and Rugged Leather from Skinning.",
+    "items": [
+     {
+      "name": "Speckled Shell Fragment, Thick Scaly Tail",
+      "sell": "Vendor",
+      "why": "Grey items: about 6 silver a kill from greys alone, about a third of the hourly gold.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-12-07",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Golden Pearl",
+      "sell": "AH (vendor floor 1 gold)",
+      "why": "ConquestCapped says it sells well on the AH; a vendor pays 1 gold, so never list below that.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-12-07",
+      "_tag": "Unofficial"
+     },
+     {
+      "name": "Thick Leather, Rugged Leather, Turtle Scale",
+      "sell": "AH, not vendor",
+      "why": "Same AH-vs-vendor rule as the other leather on this board; check your house first.",
+      "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
+      "_date": "2026-12-07",
+      "_tag": "Unofficial"
+     }
+    ],
+    "gph": "About 42 gold an hour at level 47 with Skinning and Mining (ConquestCapped), more than 20 without a profession; vi.ki lists about 41 gold an hour (55g in 80 minutes, Frostadamus, 14 Nov).",
+    "gph_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://wowforever.vi.ki/gold-guide",
+    "gph_date": "2026-11-14",
+    "gph_note": "Higher than the 10-14 gold an hour camps above because it counts Skinning, Mining and greys, not only AH loot, and it is a timed run, not a per-kill table. Both guides may trace to the same creator's run. Prices are not dated on ConquestCapped since its Dec 2 update.",
+    "fits": [
+     {
+      "who": "V",
+      "name": "Zanjiro",
+      "note": "Later, at about 47. Skinning applies; no Mining, so expect less than the 42 figure."
+     },
+     {
+      "who": "K",
+      "name": "Kestrik",
+      "note": "Later, at about 47. Skinning applies; no Mining."
+     },
+     {
+      "who": "P",
+      "name": "Osric",
+      "note": "Much later. Mining applies (no Skinning); the greys alone are over 20 gold an hour."
+     },
+     {
+      "who": "C",
+      "name": "Corvin",
+      "note": "Later. No gathering; greys and cloth only, over 20 gold an hour per ConquestCapped."
+     },
+     {
+      "who": "D",
+      "name": "Drazhul",
+      "note": "Same as Corvin."
+     }
+    ],
+    "_tag": "Unofficial",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://wowforever.vi.ki/gold-guide",
+    "_date": "2026-12-07"
    }
   ],
   "later_60": {
@@ -25685,8 +25812,8 @@
    {
     "name": "Scarlet Monastery chest or Graveyard reset loops as a high-yield farm",
     "when": "2026-11-20",
-    "why": "No separate official hotfix that emptied Scarlet Monastery chests was found as of 30 Nov 2026. What did change officially on 20 Nov is the dungeon reset cap: 5 entries per hour, was 10, so a loop shorter than about 12 minutes hits the cap. A Horde rogue still planned to farm Scarlet Monastery Graveyard for mount gold on 22 Nov 2026 (Unofficial, single source, US forums) and was waiting on that cap. Jason's characters are not Rogues, so a stealth chest route is a poor fit anyway. Do not treat SM chests as a current top farm.",
-    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.wowhead.com/forever/news/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf-383950 ; https://us.forums.blizzard.com/en/wow/t/dungeon-runs-nerfed-from-10-to-5/2426109",
+    "why": "No separate official hotfix that emptied Scarlet Monastery chests was found as of 30 Nov 2026. What did change officially on 20 Nov is the dungeon reset cap: 5 entries per hour, was 10, so a loop shorter than about 12 minutes hits the cap. A Horde rogue still planned to farm Scarlet Monastery Graveyard for mount gold on 22 Nov 2026 (Unofficial, single source, US forums) and was waiting on that cap. Jason's characters are not Rogues, so a stealth chest route is a poor fit anyway. Do not treat SM chests as a current top farm. ConquestCapped (Dec 2 update, read 7 Dec 2026, Unofficial) lists the Scarlet Monastery chest farm under farms that are not worth it: the chests do not spawn.",
+    "_source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.wowhead.com/forever/news/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf-383950 ; https://us.forums.blizzard.com/en/wow/t/dungeon-runs-nerfed-from-10-to-5/2426109 ; https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/",
     "_tag": "Official (reset cap); Unofficial, single source (the 22 Nov Graveyard mention). No official chest-loot hotfix found on 30 Nov 2026."
    },
    {
@@ -25700,14 +25827,14 @@
   "conflicts": [
    {
     "what": "Live calculators disagree with ConquestCapped's mid-level gold-per-hour.",
-    "detail": "ConquestCapped's mid-level ranking is 10–14 gold an hour at about 100 kills, from volume AH items only, EU 15 Nov 2026. metabot.gg (read 30 Nov 2026, Americas PvP Horde prices, unofficial, single source) puts other top spots in front, for example Kurzen Jungle Fighter in STV at about 7g 26s an hour for levels 30–39, and Redstone Basilisk in the Blasted Lands at about 28g an hour for 40–49; its level-60 top is Jadefire Trickster in Felwood at about 48g an hour, a figure it says is driven in part by Pattern: Wicked Leather Headband. wowgoldfarms.com (read 30 Nov 2026, unofficial, single source) lists Whirlwind Shredder in Desolace near level 31 at about 36g 75s an hour. Those calculators were not given a second independent source, and the Desolace and pattern-inclusive figures can inflate a farm the ConquestCapped method would rank lower. Both sets are kept; the board uses ConquestCapped for the mid-level ranking and flags the others as unofficial, single source.",
-    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://metabot.gg/en/wow-forever/gold-farming ; https://wowgoldfarms.com/farm/",
+    "detail": "ConquestCapped's mid-level ranking is 10–14 gold an hour at about 100 kills, from volume AH items only, EU 15 Nov 2026. metabot.gg (read 30 Nov 2026, Americas PvP Horde prices, unofficial, single source) puts other top spots in front, for example Kurzen Jungle Fighter in STV at about 7g 26s an hour for levels 30–39, and Redstone Basilisk in the Blasted Lands at about 28g an hour for 40–49; its level-60 top is Jadefire Trickster in Felwood at about 48g an hour, a figure it says is driven in part by Pattern: Wicked Leather Headband. wowgoldfarms.com (read 30 Nov 2026, unofficial, single source) lists Whirlwind Shredder in Desolace near level 31 at about 36g 75s an hour. Those calculators were not given a second independent source, and the Desolace and pattern-inclusive figures can inflate a farm the ConquestCapped method would rank lower. Both sets are kept; the board uses ConquestCapped for the mid-level ranking and flags the others as unofficial, single source. vi.ki's gold guide (Dec 5, read 7 Dec 2026, unofficial) ranks timed creator runs instead: Riverglades coyotes 13-14 gold an hour for 30-39 and the Tanaris Surf Gliders about 41 for 40-49.",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://metabot.gg/en/wow-forever/gold-farming ; https://wowgoldfarms.com/farm/ ; https://wowforever.vi.ki/gold-guide",
     "_date": "2026-11-30",
     "_tag": "Unofficial, single source (metabot, wowgoldfarms); Unofficial (ConquestCapped)"
    }
   ],
-  "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
-  "_date": "2026-11-30",
+  "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming ; https://wowforever.vi.ki/gold-guide",
+  "_date": "2026-12-07",
   "gathering": {
    "for": "P",
    "title": "Mining + Herbalism (Osric)",
@@ -26792,10 +26919,10 @@
   "tuning": [
    {
     "text": "Righteous Fury threat bonus 33% to 80%. Seal of Fury, Judgement of Fury and Holy Shield damage about -18%. Seal of Fury absorb 50% to 100% of its damage. Improved Righteous Fury 3/6/9% to 4/8/12% damage reduction. Holy Shock heal +20%, Oath of Light +50% (Holy).",
-    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 6 about 11:30 AM ET: the hotfix notes' Dec 4 section lists only Hunter, Blackmaw Hold and Reginald Windsor, and no Paladin change is in the notes, so it is not live. Left as announced until Blizzard's notes say it shipped.",
-    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
-    "_date": "2026-12-06",
-    "_tag": "Official, announced, not live"
+    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 7 about 9 AM ET: Blizzard's hotfix list still ends at Dec 4 (Hunter only), so not confirmed live. Datamine (Unofficial): 1mw's Dec 5 hotfix diff already shows Righteous Fury 80%, Improved Righteous Fury 12%, Holy Shield 62 per block and Seal of Fury 29 damage with a 100% absorb in the game data. Treat as landing; confirm in the hotfix list.",
+    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes",
+    "_date": "2026-12-07",
+    "_tag": "Official, announced, not yet in the hotfix list; in hotfix data per datamine (Unofficial)"
    },
    {
     "text": "Dec 3 (live): Eye for an Eye fixes, and Sanctified Judgement no longer over-returns mana with Benediction.",
@@ -26843,7 +26970,7 @@
    },
    {
     "topic": "Improved Righteous Fury value",
-    "a": "Blizzard Dec 4: 3/6/9% now, 4/8/12% from the pending change",
+    "a": "Blizzard Dec 4: 3/6/9% now, 4/8/12% from the pending change (1mw's Dec 5 hotfix diff already shows 12%, datamine, Dec 7)",
     "b": "foreverdb tooltip already shows 12% at 3/3 (client 1.60.1.70938). Timesaver shows 9%. Board: 9% until the hotfix notes confirm.",
     "_date": "2026-12-06"
    },
@@ -27953,7 +28080,7 @@
     {
      "name": "Righteous Fury",
      "type": "buff",
-     "why": "From 10, 30 min. Tanks keep it up, and solo too with Improved Righteous Fury (later on the Wowhead path). The current live bonus is in the feed as 33% threat plus 90% more from Holy, with a Dec 4-7 change to 80% announced and not confirmed live as of Dec 6 11:30 AM ET.",
+     "why": "From 10, 30 min. Tanks keep it up, and solo too with Improved Righteous Fury (later on the Wowhead path). The current live bonus is in the feed as 33% threat plus 90% more from Holy, with a Dec 4-7 change to 80% announced; still not in Blizzard's hotfix list on Dec 7 about 9 AM ET, though 1mw's Dec 5 hotfix diff (datamine, Unofficial) already shows 80%.",
      "action": "Check it before every pull. Recast if it is missing. Ctrl-press the Seal of Fury macro.",
      "from_level": 10,
      "icon": "spell_holy_sealoffury",
