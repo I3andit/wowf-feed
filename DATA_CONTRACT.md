@@ -454,3 +454,27 @@ What the page reads:
   - Without `track` the addon guesses: a `cooldown` row is a spellbook cooldown and anything else an aura, with `"A / B"` read as two names and `"A (B)"` as A, then B. A built-in table covers the warlock pets, Healthstone, Soulstone, Windfury Weapon, the three totems in the v73 lists, Omen of Clarity (Clearcasting) and Searing Pain (Demonic Brand). A `track` object always wins over the guess.
   - A `cooldown` row whose spell is not in his spellbook is left off the bar (not trained, or a talent he did not take). An item's own cooldown is not drawn.
 - **Daylight UI's Cooldown Manager (War Table 1.16.0).** `/war track daylight` in the game writes the same rows as a layout text that Jason pastes into the Cooldown Manager's Import box. A row becomes a piece only when it has a spell id (from his spellbook, from `track.ids`, or learned by the addon), so `track.ids` on procs and judgement debuffs matters here too. Pets become the one pet piece (warlock, hunter), a weapon row the main-hand piece, an item a piece only while one is in his bags.
+
+## Consumables (page side added 2026-12-07)
+
+Optional top-level key `consumables`. The page draws it as its own section, "Consumables" in the sticky bar, between Professions and Gold, in every view (Osric's too). One board per character; the All view has a picker. A missing or misshapen part is skipped, and unknown fields are ignored. Nothing in it is a tick id and nothing is saved.
+
+| Key | Shape | Drawn as |
+|---|---|---|
+| `title` | text | the section heading |
+| `rules` | list of `{name, text, tag}` | a closed fold on top, "Rules: how food, elixirs, potions and weapon buffs stack" |
+| `C`, `V`, `K`, `D`, `P` | object per character | his board |
+| `<letter>.name`, `.spec`, `.lead` | text | board title, the line under it, the paragraph under that |
+| `<letter>.level`, `.level_source` | number or null, text | the line at the bottom ("The feed wrote this list with him at level N"); `level_source` is its hover text |
+| `<letter>.rows[]` | `{name, type, action, why, how, note, from_level, until_level}` | one row each: `name` and `action` visible, `why`, `how` and `note` behind "Why / How" |
+| `<letter>.top_picks[]` | `{slot, now[], next[]}` | only `slot` is read: which kinds get a box in the "Top picks" strip, in that order |
+| `<letter>.coming_later` | text | first line of the "Coming later" fold, only while `level` equals the level on the page |
+| `_tag`, `_source`, `_date` | text | under the board |
+
+- **Levels.** Rows follow the level on the page (the game sync writes it), not `<letter>.level`. A row counts from `from_level` up to **and including** `until_level`. This differs from `watch`, where `until_level` is the first level a row no longer counts. A row with no `until_level` never ends. A row past `until_level` is left out; a row above his level sits greyed in the "Coming later" fold, by level.
+- **No level anywhere.** Only when `level` is null and the page still has him at 1 does the board list every row by `from_level` with no split.
+- **Kinds.** Rows are grouped by `type` in this order: food, drink, health potion, mana potion, combat potion, elixir, flask, weapon oil, weapon stone, healthstone, soulstone, armor kit, scroll, bandage, profession. Any other `type` (rune) is drawn after those, by name. `type` is matched in lower case.
+- **Top picks.** The strip is worked out from the rows at the level on the page: "now" is every row of that kind he can use, "Next" the next four above his level with their level. So `now` and `next` in `top_picks` are not shown as sent; at the level the feed wrote them they come out the same. With no `top_picks` the strip uses food, drink, health potion, mana potion, elixir, flask, weapon oil, weapon stone, healthstone, armor kit and bandage.
+- **`how`.** " | " between two ways to get an item makes two lines.
+- **Not drawn:** `consumables.lead` (it describes the fields and says the page does not draw the section), `key`, `show`. The caption is the page's own; `captions.consumables` replaces it.
+- **Checker.** No rule for this key yet. The page reads it defensively, so a bad part is skipped, not fatal.

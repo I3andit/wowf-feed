@@ -4005,6 +4005,173 @@ function WatchSection({ view, lvOf }: { view: View; lvOf: (w: Who) => number }) 
   );
 }
 
+// ===== Consumables (Dec 7, Bot request): per-character food, potions, elixirs and the rest from the feed's optional
+// top-level `consumables` key, read defensively like the watch lists: a missing or misshapen part is skipped and
+// unknown fields are ignored. Nothing here is ticked or saved. Unlike a watch row, a consumable counts from its
+// from_level up to AND including its until_level (the feed's own top_picks are built that way), against the level set
+// on the page (the game sync writes it). The summary strip is worked out from the rows at that level, for the slots the
+// feed's top_picks names, so it stays right when the page is ahead of the level the feed was written at.
+const CONS: any = WF_DATA.consumables && typeof WF_DATA.consumables === "object" && !Array.isArray(WF_DATA.consumables) ? WF_DATA.consumables : null;
+const C_ORDER: string[] = ["food", "drink", "health potion", "mana potion", "combat potion", "elixir", "flask", "weapon oil", "weapon stone", "healthstone", "soulstone", "armor kit", "scroll", "bandage", "profession"];
+const C_STRIP: string[] = ["food", "drink", "health potion", "mana potion", "elixir", "flask", "weapon oil", "weapon stone", "healthstone", "armor kit", "bandage"];
+const C_COLOR: Record<string, string> = { food: "#7fd66b", drink: "#3fa9ff", "health potion": "#ff6a5a", "mana potion": "#5b8cff", "combat potion": ORANGE, elixir: "#c78bff", flask: "#e05cff", "weapon oil": GOLD_HI, "weapon stone": "#b9b3a3", healthstone: FEL, soulstone: "#a66bff", "armor kit": "#c98d4c", scroll: "#e8dcb0", bandage: "#f2f2f2", profession: GOLD };
+const cColor = (t: string): string => C_COLOR[t] || GOLD;
+const cLabel = (t: string): string => (t ? t.charAt(0).toUpperCase() + t.slice(1) : "Other");
+const cRank = (t: string): number => { const i = C_ORDER.indexOf(t); return i < 0 ? C_ORDER.length : i; };
+// The kinds in a list of rows, in the Bot's order; a kind the page does not know (rune) comes after them, by name.
+const cTypes = (rows: CRow[]): string[] => rows.map((r: CRow) => r.type).filter((t: string, i: number, a: string[]) => a.indexOf(t) === i).sort((a: string, b: string) => cRank(a) - cRank(b) || (a < b ? -1 : a > b ? 1 : 0));
+type CRow = { name: string; type: string; action: string; why: string; how: string; note: string; from: number; until: number };
+function cRows(who: Who): CRow[] {
+  const num = (x: unknown, d: number): number => (typeof x === "number" && isFinite(x) ? x : d);
+  return gl(oo(oo(CONS)[who]).rows).filter((r: any) => !!gs(r.name)).map((r: any) => ({
+    name: gs(r.name), type: gs(r.type).toLowerCase() || "other", action: gs(r.action), why: gs(r.why), how: gs(r.how), note: gs(r.note),
+    from: num(r.from_level, 1), until: num(r.until_level, 99),
+  }));
+}
+const CONS_WHOS: Who[] = (["C", "V", "K", "D", "P"] as Who[]).filter((w: Who) => (w === "C" || w === "V" || (w === "K" && HAS_K) || (w === "D" && HAS_D) || (w === "P" && HAS_P)) && cRows(w).length > 0);
+const HAS_CONS: boolean = CONS_WHOS.length > 0;
+const CONS_TITLE: string = gs(oo(CONS).title) || "Consumables";
+const CONS_CAPTION = "What to eat, drink and carry at the level set on the page, by kind, and what the next step up is. Open Why / How for the reasoning and where to get it.";
+
+// One consumable. `all` is the every-level list (no level known): the level chip shows and nothing is greyed.
+function ConsRow({ r, lv, all }: { r: CRow; lv: number; all?: boolean }) {
+  const late = !all && r.from > lv;
+  const c = cColor(r.type);
+  const how = r.how ? r.how.split(/\s+\|\s+/).filter((x: string) => !!x) : [];
+  return (
+    <div style={{ ...P_BOX, borderLeft: `3px solid ${late ? "#555" : c}`, opacity: late ? 0.6 : 1 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
+        <span style={{ color: "#fff", fontSize: 13, fontWeight: 600 }}>{r.name}</span>
+        {late || all ? <OLv lv={r.from} cur={lv} /> : null}
+        {late ? <span style={{ fontSize: 10, color: MUTED }}>{cLabel(r.type)}</span> : null}
+        {!late && r.until < 99 ? <span title="The last level this one is the pick" style={{ fontSize: 10, color: MUTED, whiteSpace: "nowrap" }}>through {r.until}</span> : null}
+      </div>
+      {r.action ? <div style={P_TEXT}>{r.action}</div> : null}
+      {r.why || how.length || r.note ? (
+        <OFold label={r.why && how.length ? "Why / How" : how.length ? "How" : "Why"}>
+          {r.why ? <span><b style={{ color: GOLD_HI }}>Why: </b>{r.why}</span> : null}
+          {how.length ? <span><b style={{ color: GOLD_HI }}>How to get it: </b>{how.length === 1 ? how[0] : null}</span> : null}
+          {how.length > 1 ? how.map((x: string, i: number) => <span key={i} style={{ paddingLeft: 10 }}>· {x}</span>) : null}
+          {r.note ? <span className="wf-acq-note">{r.note}</span> : null}
+        </OFold>
+      ) : null}
+    </div>
+  );
+}
+
+function ConsBoard({ who, lv }: { who: Who; lv: number }) {
+  const w = oo(oo(CONS)[who]);
+  const rows = cRows(who);
+  if (!rows.length) return <Text>{`${whoName(who)}'s consumables are not on the table yet. The research feed adds them under the top-level consumables key.`}</Text>;
+  const fed: number | null = typeof w.level === "number" && isFinite(w.level) ? w.level : null;
+  const src = gs(w.level_source);
+  const byFrom = (a: CRow, b: CRow): number => a.from - b.from;
+  // No level anywhere (the feed has none and the page is still on its starting 1): every row, by level.
+  const all = fed === null && lv <= 1;
+  const live = all ? rows.slice().sort(byFrom) : rows.filter((r: CRow) => r.from <= lv && lv <= r.until);
+  const later = all ? [] : rows.filter((r: CRow) => r.from > lv).sort(byFrom);
+  // Two columns of kinds, in order, cut where the rows are closest to half and half.
+  const left: string[] = [];
+  const right: string[] = [];
+  let run = 0;
+  let cut = false;
+  cTypes(live).forEach((t: string) => {
+    const n = live.filter((r: CRow) => r.type === t).length;
+    if (!cut && (!left.length || run + n / 2 <= live.length / 2)) { left.push(t); run += n; } else { cut = true; right.push(t); }
+  });
+  const sent = gl(w.top_picks).map((p: any) => gs(p.slot).toLowerCase()).filter((s: string) => !!s);
+  const slots = all ? [] : (sent.length ? sent : C_STRIP).map((s: string) => ({
+    slot: s,
+    now: live.filter((r: CRow) => r.type === s).map((r: CRow) => r.name),
+    next: later.filter((r: CRow) => r.type === s).slice(0, 4).map((r: CRow) => `${r.name} (${r.from})`),
+  })).filter((s: { now: string[]; next: string[] }) => s.now.length > 0 || s.next.length > 0);
+  const group = (t: string) => {
+    const xs = live.filter((r: CRow) => r.type === t);
+    return (
+      <div key={t} style={{ display: "grid", gap: 4, alignContent: "start" }}>
+        <span style={P_LABEL}><span style={{ color: cColor(t) }}>●</span> {cLabel(t)} ({xs.length})</span>
+        {xs.map((r: CRow, i: number) => <ConsRow key={i} r={r} lv={lv} all={all} />)}
+      </div>
+    );
+  };
+  return (
+    <Frame accent={whoColor(who)} title={`${gs(w.name) || whoName(who)} · level ${lv}`} icon={whoIcon(who)} right={<span style={{ fontSize: 11, color: MUTED, whiteSpace: "nowrap" }}>{all ? `${rows.length} at every level` : `${live.length} now${later.length ? ` · ${later.length} later` : ""}`}</span>}>
+      {gs(w.spec) ? <div style={{ fontSize: 12, color: MUTED, marginTop: -6, marginBottom: 10 }}>{gs(w.spec)}</div> : null}
+      {gs(w.lead) ? <div style={{ ...P_TEXT, marginBottom: 10 }}>{gs(w.lead)}</div> : null}
+      {slots.length ? (
+        <div style={{ display: "grid", gap: 4, marginBottom: 12 }}>
+          <span style={P_LABEL}>Top picks at level {lv}</span>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(200px, 100%), 1fr))", gap: 6, alignItems: "stretch" }}>
+            {slots.map((s: { slot: string; now: string[]; next: string[] }) => (
+              <div key={s.slot} style={{ ...P_BOX, borderTop: `2px solid ${cColor(s.slot)}` }}>
+                <div style={{ ...P_LABEL, color: cColor(s.slot) }}>{cLabel(s.slot)}</div>
+                {s.now.length ? s.now.map((n: string, i: number) => <div key={i} style={{ color: "#fff", fontSize: 12, fontWeight: 600, lineHeight: 1.35 }}>{n}</div>) : <div style={{ fontSize: 12, color: MUTED }}>Nothing yet</div>}
+                {s.next.length ? <div style={{ fontSize: 10, color: MUTED, marginTop: 3, lineHeight: 1.4 }}>Next: {s.next.join(", ")}</div> : null}
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
+      {live.length ? (
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: 12, alignItems: "start" }}>
+          <div style={{ display: "grid", gap: 12, alignContent: "start" }}>{left.map(group)}</div>
+          {right.length ? <div style={{ display: "grid", gap: 12, alignContent: "start" }}>{right.map(group)}</div> : null}
+        </div>
+      ) : <div style={{ ...P_TEXT, color: MUTED }}>Nothing on this list is for level {lv} yet.</div>}
+      {later.length || (fed !== null && fed === lv && gs(w.coming_later)) ? (
+        <div style={{ marginTop: 10 }}>
+          <OFold label={later.length ? `Coming later (${later.length})` : "Coming later"}>
+            {fed !== null && fed === lv && gs(w.coming_later) ? <span>{gs(w.coming_later)}</span> : null}
+            {later.map((r: CRow, i: number) => <ConsRow key={i} r={r} lv={lv} />)}
+          </OFold>
+        </div>
+      ) : null}
+      {all ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed has no confirmed level for him and the page has none either, so every row is shown, by level.</div>
+        : fed === null ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed has no confirmed level for him, so the rows follow the level on the page, {lv}.</div>
+        : fed !== lv ? <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed wrote this list with him at level {fed}; the page has him at {lv}, so the rows and the top picks follow {lv}.</div>
+        : <div title={src || undefined} style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>The feed wrote this list with him at level {fed}.</div>}
+    </Frame>
+  );
+}
+
+// The feed's stacking and cooldown rules, on top of the boards. Folded: nine boxes of text are three phone screens,
+// and the board is what he came for.
+function ConsRules() {
+  const rules = gl(oo(CONS).rules).filter((x: any) => !!gs(x.name) || !!gs(x.text));
+  if (!rules.length) return null;
+  return (
+    <div style={{ marginBottom: 12 }}>
+      <OFold label={`Rules: how food, elixirs, potions and weapon buffs stack (${rules.length})`}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: 6, alignItems: "start" }}>
+          {rules.map((x: any, k: number) => (
+            <div key={k} style={P_BOX}>
+              {gs(x.name) ? <div style={{ color: "#fff", fontSize: 12, fontWeight: 600 }}>{gs(x.name)}</div> : null}
+              {gs(x.text) ? <div style={P_TEXT}>{gs(x.text)}</div> : null}
+              {gs(x.tag) ? <div style={{ fontSize: 10, color: MUTED, marginTop: 2 }}>{gs(x.tag)}</div> : null}
+            </div>
+          ))}
+        </div>
+      </OFold>
+    </div>
+  );
+}
+
+// One character's board in his own view; in the All view a picker over the characters that have a list.
+function ConsSection({ view, lvOf }: { view: View; lvOf: (w: Who) => number }) {
+  const [pick, setPick] = useState<Who>(CONS_WHOS[0] || "C");
+  const who: Who = view === "both" || CONS_WHOS.indexOf(view) < 0 ? (CONS_WHOS.indexOf(pick) >= 0 ? pick : CONS_WHOS[0] || "C") : view;
+  const c = oo(CONS);
+  return (
+    <>
+      <ConsRules />
+      {view === "both" && CONS_WHOS.length > 1 ? <Segmented options={CONS_WHOS.map((w: Who) => ({ value: w, label: `${whoName(w)} · ${lvOf(w)}` }))} value={who} onChange={(v: string) => setPick(v as Who)} /> : null}
+      <ConsBoard who={who} lv={lvOf(who)} />
+      {gs(c._tag) ? <div style={{ fontSize: 10, color: MUTED, marginTop: 8 }}>{gs(c._tag)}</div> : null}
+      <div style={{ marginTop: 4 }}><GoldSrc src={c._source} date={c._date} lead="Sources" /></div>
+    </>
+  );
+}
+
 const OSRIC_NAV: NavGroup[] = [
   { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Talent plan", id: "osric" }, { label: "Rotation", id: "osric-rotation" }, ...(HAS_WATCH ? [{ label: "Watch list", id: "watch" }] : []), { label: "Macros", id: "osric-macros" }, { label: "Trainer", id: "osric-trainer" }] },
   { label: "Plan", items: [{ label: "Stats and gear", id: "osric-gear" }, { label: "Dungeons", id: "osric-dungeons" }, { label: "Tuning", id: "osric-news" }] },
@@ -4332,9 +4499,9 @@ export default function App() {
     >
       <Hero view={view} setView={setView} />
       {/* Layout Nov 6 (Claude, for Jason): in-session sections first, reference after, launch night folded at the bottom. Keep this order and the sticky bar. */}
-      <StickyNav lvC={lvC} lvV={lvV} lvK={lvK} lvD={lvD} lvP={lvP} view={view} setView={setView} groups={pOnly ? [...OSRIC_NAV.slice(0, 1), { label: "Plan", items: [...OSRIC_NAV[1].items, ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] }, { label: "Reference", items: [{ label: "Addons", id: "addons" }, { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }] }] : [
+      <StickyNav lvC={lvC} lvV={lvV} lvK={lvK} lvD={lvD} lvP={lvP} view={view} setView={setView} groups={pOnly ? [...OSRIC_NAV.slice(0, 1), { label: "Plan", items: [...OSRIC_NAV[1].items, ...(HAS_CONS ? [{ label: "Consumables", id: "consumables" }] : []), ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] }, { label: "Reference", items: [{ label: "Addons", id: "addons" }, { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }] }] : [
         { label: "Play", items: [{ label: "Next ding", id: "ding" }, { label: "Dungeon gear", id: "runs" }, { label: "Rotations", id: "rotations" }, ...(HAS_WATCH ? [{ label: "Watch list", id: "watch" }] : []), { label: "Naga binds", id: "naga" }, { label: "Macros", id: "macros" }, { label: "Talents", id: "builds" }] },
-        { label: "Plan", items: [...(showC || view === "D" ? [{ label: "Leveling path", id: "path" }] : []), { label: "Gear and dungeons", id: "gear" }, { label: "Professions", id: "profs" }, ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] },
+        { label: "Plan", items: [...(showC || view === "D" ? [{ label: "Leveling path", id: "path" }] : []), { label: "Gear and dungeons", id: "gear" }, { label: "Professions", id: "profs" }, ...(HAS_CONS ? [{ label: "Consumables", id: "consumables" }] : []), ...(HAS_GOLD ? [{ label: "Gold", id: "gold" }] : [])] },
         { label: "Reference", items: [{ label: "Addons", id: "addons" }, ...(view === "both" ? [{ label: "Characters", id: "chars" }] : []), { label: "Meta board", id: "meta" }, { label: "Patch feed", id: "feed" }, { label: "Saves", id: "progress" }, { label: "Launch night", id: "launch" }] },
       ]} />
       <Section heading={view === "both" ? "Next ding" : `Next ding · ${view === "C" ? "Corvin" : view === "K" ? K_NAME : view === "D" ? D_NAME : view === "P" ? P_NAME : V_NAME}`} id="ding" caption="Set each character's level here (or on the character cards). Talents, rotations, Naga stage, macros and these cards all follow it.">
@@ -4480,6 +4647,13 @@ export default function App() {
       </Section>
 
       </>}
+
+      {/* Dec 7 (Bot request): food, potions, elixirs and the rest per character, next to Professions and Gold. */}
+      {HAS_CONS ? (
+      <Section heading={CONS_TITLE} id="consumables" caption={CONS_CAPTION}>
+        <ConsSection view={view} lvOf={lvOf} />
+      </Section>
+      ) : null}
 
       {HAS_GOLD ? (
       <Section heading={GOLD_TITLE} id="gold" caption={gs(GOLD_RAW.lead) || undefined}>
