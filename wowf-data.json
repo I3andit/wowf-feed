@@ -9639,8 +9639,8 @@
     "where": "Shift + Naga 6",
     "code": "#showtooltip\n/cast [mod:ctrl] Totemic Recall; Totemic Call",
     "lvl": 22,
-    "does": "Brings your totems to where you stand; hold Ctrl to pick them up for mana instead.",
-    "src": "Existing Totemic Recall macro. Both names confirmed on Jason's spellbook/Training pane, 29 Nov 2026. Official Nov 2 notes: Totemic Projection becomes Totemic Call (relocate, 30 s cooldown). Fan trainer list used the beta name Totemic Projection at 22 (dated source note).",
+    "does": "Brings your totems to where you stand; hold Ctrl to pick them up for mana instead. Totemic Call is instant, 252 mana, 30 sec cooldown, 30 yd range (Jason's level 41 spellbook, 7 Dec 2026).",
+    "src": "Existing Totemic Recall macro. Both names confirmed on Jason's spellbook/Training pane, 29 Nov 2026. Official Nov 2 notes: Totemic Projection becomes Totemic Call (relocate, 30 s cooldown). Fan trainer list used the beta name Totemic Projection at 22 (dated source note). Totemic Call numbers (instant, 252 mana, 30 s cooldown, 30 yd range) from Jason's level 41 spellbook, 7 Dec 2026.",
     "url": "https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
     "bind": [
      "tcall"
@@ -25309,11 +25309,11 @@
   }
  },
  "_meta": {
-  "version": 79,
-  "generated_at": "2026-12-07T12:12-05:00",
-  "source": "Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "version": 80,
+  "generated_at": "2026-12-07T12:42-05:00",
+  "source": "WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
   "notes_commit": "c736213",
-  "notes": "Dec 7: new top-level consumables section (food, drink, potions, elixirs, flasks, scrolls, oils and stones, healthstones, bandages) for Corvin, Zanjiro, Kestrik, Drazhul and Osric, with how to obtain each item. Added as a new key shaped like watch; no existing key changed. The page does not draw it yet (site code request sent with this publish). Previous note: Dec 7: rotation and macro refresh for all five characters. Re-validated Nov 21 and Nov 28 pending macros against live v76 (Totemic Call, Purge mouseover, Life Tap tooltip, and Rank 1 Shadow Bolt already published). Added Frenzied Regeneration macro, split Kestrik cleanse at 26, dropped the dead pre-20 Felhunter branch, fixed stale Wrack 10% text and bear threat tips, and restamped Dec 4-7 tuning as still unlisted on the official hotfix page as of late morning ET."
+  "notes": "Dec 7: consumables levels and lead set to the game-sync page levels (Corvin 20, Zanjiro 41, Kestrik 40 last confirmed, Drazhul 33, Osric 24), captions.consumables added, stale 'page does not draw this' lead fixed, until_level documented as inclusive in this key. Totemic Call / Recall macro code kept exactly as v79 (commit 28e5aea); spellbook numbers added to does and src only. Previous note: Dec 7: new top-level consumables section (food, drink, potions, elixirs, flasks, scrolls, oils and stones, healthstones, bandages) for Corvin, Zanjiro, Kestrik, Drazhul and Osric, with how to obtain each item. Added as a new key shaped like watch; no existing key changed. The page does not draw it yet (site code request sent with this publish). Previous note: Dec 7: rotation and macro refresh for all five characters. Re-validated Nov 21 and Nov 28 pending macros against live v76 (Totemic Call, Purge mouseover, Life Tap tooltip, and Rank 1 Shadow Bolt already published). Added Frenzied Regeneration macro, split Kestrik cleanse at 26, dropped the dead pre-20 Felhunter branch, fixed stale Wrack 10% text and bear threat tips, and restamped Dec 4-7 tuning as still unlisted on the official hotfix page as of late morning ET."
  },
  "captions": {
   "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25321,7 +25321,8 @@
   "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update, re-read Nov 29) drives auto layout, Nicktew alternative documented. The drawn plate is the auto.pool in rotation order (not the NAGA12.buttons map); Chain Lightning (32) is in that pool. Windfury Totem stays in presets, not on a Naga button. Jason's Training pane, 29 Nov 2026, shows him at 34 (card level is game-sync). No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
   "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13, page updated Nov 21, re-read Nov 29: Windfury Weapon always from 30, Windfury Totem in the Air presets from 32, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; Chain Lightning is in the drawn auto.pool from 32; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
   "path": "Mobalytics (Crix, plan since Nov 10, respec at 26 unchanged; Nov 15 talent change moves 2 points into Soul Harvest at 46-47): your 4 Suppression points stay, Affliction-style talents to 25, then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). Unofficial, single source. Previous Icy Veins plan kept as a reference build.",
-  "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first."
+  "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first.",
+  "consumables": "Food, drink, potions, elixirs, flasks, oils and bandages for each character at this level, plus where to get them and what comes next."
  },
  "captions_D": {
   "path": "Mobalytics (Crix), the same plan as Corvin: the guide's pre-26 order as written (Improved Corruption, Suppression, Unholy Power, Demonic Energies), then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). At 21 you have Affliction 6 / Demonology 6 (screenshot, Nov 21). Unofficial, single source.",
@@ -28410,11 +28411,16 @@
  },
  "consumables": {
   "title": "Food, potions, elixirs and other consumables",
-  "lead": "For each character: the best food, drink, potions, elixirs, flasks, scrolls, weapon oils and stones, healthstones (warlocks) and bandages for the current level and the brackets up to 60, with where to get each one (Horde vendor and location, profession recipe and its source, drop or quest). Values are Forever client data read on ForeverDB (build 71309, Dec 5). Nothing here is invented: where a source is not listed it says unverified. The page does not draw this section yet.",
+  "lead": "For each character: the best food, drink, potions, elixirs, flasks, scrolls, weapon oils and stones, healthstones (warlocks) and bandages for the current level and the brackets up to 60, with where to get each one (Horde vendor and location, profession recipe and its source, drop or quest). Values are Forever client data read on ForeverDB (build 71309, Dec 5). Nothing here is invented: where a source is not listed it says unverified. The page draws this section per character. Rows follow the level on the page (game sync), not the level stored here. In this key, until_level is inclusive.",
   "_source": "https://foreverdb.net/consumables ; https://foreverdb.net/vendors ; https://foreverdb.net/professions ; https://foreverdb.net/spell/6201 ; https://foreverdb.net/spell/693 ; https://foreverdb.net/spell/2362 ; https://foreverdb.net/spell/6366 ; https://foreverdb.net/npc/12794 ; https://www.wowhead.com/forever/news/how-consumables-stack-in-wow-forever-384115 ; https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide ; https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank ; https://www.wowhead.com/forever/guide/classes/warlock/destruction/enchants-consumables-pve-dps ; https://www.wowhead.com/forever/guide/classes/shaman/enhancement/enchants-consumables-pve-dps ; https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-consumables-consumables ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-consumables-consumables ; https://www.method.gg/wow-forever/class-guides/protection-paladin/enchants-and-consumables ; https://conquestcapped.com/guides/wow-forever/raid-consumables/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-enhancement-shaman-enchants/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-affliction-warlock-enchants/ ; https://theforeverguides.com/classes/warlock/affliction-enchants-consumables/ ; https://www.zockify.com/forever/professions/first-aid/",
   "_date": "2026-12-07",
   "_tag": "Forever-confirmed (item effects, recipe skill and vendors read from ForeverDB client data, build 71309, Dec 5; Classic vendor data until seen in Forever); Unofficial (class picks and stacking rules from Wowhead, Icy Veins, Method, ConquestCapped, theforeverguides, read via search excerpts or page text Dec 7; Wowhead pages were not read in full because the reader site returned 401); Official tags stay with the individual facts",
   "rules": [
+   {
+    "name": "until_level in this section",
+    "text": "In consumables, until_level is inclusive: a row counts from from_level through until_level. This differs from watch, where until_level is the first level a row no longer counts. Each key keeps its own rule.",
+    "tag": "Page convention (DATA_CONTRACT, Consumables section, 7 Dec 2026)"
+   },
    {
     "name": "Well Fed",
     "text": "One Well Fed food at a time, eaten seated for 10 seconds, lasts 15 minutes. In Forever almost every cooked food gives a stat plus +5% experience from kills while Well Fed, so any food is worth eating while leveling.",
@@ -28465,8 +28471,8 @@
    "key": "C",
    "name": "Corvin Ashmourne",
    "spec": "Undead Warlock, Demonology main",
-   "level": null,
-   "level_source": "Level not confirmed (game sync); CHARS says 1 and is a fallback only. All brackets 1 to 60 are listed and hide by from_level once the page knows his level.",
+   "level": 20,
+   "level_source": "Game sync on the page, 7 Dec 2026. CHARS[1].level 1 is a stale fallback.",
    "rows": [
     {
      "name": "Rainbow Fin Albacore",
@@ -29199,16 +29205,119 @@
      "show": "list"
     }
    ],
-   "lead": "Corvin's level is unconfirmed. He has Tailoring, Enchanting, First Aid and Cooking listed, so he can make food, healing potions, bandages and wizard oils himself.",
-   "top_picks": null,
-   "coming_later": "Level not confirmed, so there is no 'now' split; every row carries from_level."
+   "lead": "Corvin is level 20 from the game sync on the page (7 Dec 2026). He has Tailoring, Enchanting, First Aid and Cooking listed, so he can make food, healing potions, bandages and wizard oils himself.",
+   "top_picks": [
+    {
+     "slot": "food",
+     "now": [
+      "Smoked Sagefish"
+     ],
+     "next": [
+      "Briny Seafood Stew (25)",
+      "Raging Raptor Ribs / Raptor Rouladen / Soaring Pamplona (25)",
+      "Nightfin Soup (35)"
+     ]
+    },
+    {
+     "slot": "drink",
+     "now": [
+      "Melon Juice"
+     ],
+     "next": [
+      "Sweet Nectar (25)",
+      "Moonberry Juice (35)"
+     ]
+    },
+    {
+     "slot": "health potion",
+     "now": [
+      "Healing Potion"
+     ],
+     "next": [
+      "Greater Healing Potion (21)"
+     ]
+    },
+    {
+     "slot": "mana potion",
+     "now": [
+      "Lesser Mana Potion"
+     ],
+     "next": [
+      "Mana Potion (22)",
+      "Greater Mana Potion (31)"
+     ]
+    },
+    {
+     "slot": "elixir",
+     "now": [
+      "Minor Arcane Elixir"
+     ],
+     "next": [
+      "Lesser Arcane Elixir (25)"
+     ]
+    },
+    {
+     "slot": "flask",
+     "now": [],
+     "next": [
+      "Flask of Supreme Power (50)"
+     ]
+    },
+    {
+     "slot": "weapon oil",
+     "now": [
+      "Minor Wizard Oil"
+     ],
+     "next": [
+      "Lesser Wizard Oil (30)",
+      "Wizard Oil (40)"
+     ]
+    },
+    {
+     "slot": "weapon stone",
+     "now": [],
+     "next": [
+      "Spellstone (36)"
+     ]
+    },
+    {
+     "slot": "healthstone",
+     "now": [
+      "Minor Healthstone"
+     ],
+     "next": [
+      "Lesser Healthstone (22)"
+     ]
+    },
+    {
+     "slot": "armor kit",
+     "now": [
+      "Mystic Medium Armor Kit"
+     ],
+     "next": [
+      "Mystic Heavy Armor Kit (30)",
+      "Mystic Thick Armor Kit (40)"
+     ]
+    },
+    {
+     "slot": "bandage",
+     "now": [
+      "Wool Bandage"
+     ],
+     "next": [
+      "Heavy Wool Bandage (23)",
+      "Silk Bandage (30)"
+     ]
+    }
+   ],
+   "coming_later": "Ahead (level: items): 21: Greater Healing Potion; 22: Mana Potion, Lesser Healthstone; 25: Briny Seafood Stew, Raging Raptor Ribs / Raptor Rouladen / Soaring Pamplona, Spellblasting Potion, Lesser Arcane Elixir; 30: Lesser Wizard Oil, Lesser Soulstone; 31: Greater Mana Potion; 34: Healthstone; 35: Nightfin Soup, Superior Healing Potion, Greater Spellblasting Potion; 36: Spellstone; 37: Arcane Elixir; 40: Elixir of Shadow Power, Wizard Oil, Soulstone; 41: Superior Mana Potion; 45: Baked Salmon, Major Healing Potion, Superior Spellblasting Potion, Brilliant Wizard Oil; 46: Greater Healthstone; 47: Greater Arcane Elixir; 49: Major Mana Potion; 50: Flask of Supreme Power, Greater Soulstone; 55: Major Spellblasting Potion, Elixir of the Owl; 58: Major Healthstone; 60: Major Soulstone."
   },
   "V": {
    "key": "V",
    "name": "Zanjiro Tidetusk",
    "spec": "Troll Enhancement Shaman",
-   "level": 34,
-   "level_source": "Last confirmed level 34 (Jason Training screenshot, 29 Nov 2026). The page should follow game sync.",
+   "level": 41,
+   "level_source": "Game sync on the page, 7 Dec 2026. Jason's spellbook screenshot the same day also shows him at 41. CHARS[0].level 25 is a stale fallback.",
    "rows": [
     {
      "name": "Bear Brisket",
@@ -29741,49 +29850,45 @@
      "show": "list"
     }
    ],
-   "lead": "Strength or Attack Power food, a Strength and an Agility elixir, a mana potion, an Elemental Sharpening Stone later, Flask of Supreme Power at 50. Elixirs are Alchemy-made; none of you has Alchemy.",
+   "lead": "At 41: Strength or Attack Power food (Savory Stag Sliders, Poached Sunscale Salmon or Grilled Squid), Superior Healing Potion, Superior Mana Potion, Elixir of Greater Agility and Mageblood Elixir, Dense Sharpening Stone. Elixir of the Mongoose at 46, Flask of Supreme Power at 50. Elixirs are Alchemy-made; none of you has Alchemy.",
    "top_picks": [
     {
      "slot": "food",
      "now": [
-      "Bear Brisket",
-      "Mithril Head Trout",
-      "Dragonbreath Chili"
+      "Dragonbreath Chili",
+      "Savory Stag Sliders",
+      "Poached Sunscale Salmon",
+      "Grilled Squid"
      ],
      "next": [
-      "Savory Stag Sliders (35)",
-      "Poached Sunscale Salmon (35)",
-      "Grilled Squid (35)",
-      "Bear Bruscitti (45)"
+      "Bear Bruscitti (45)",
+      "Mightfish Steak (45)"
      ]
     },
     {
      "slot": "drink",
      "now": [
-      "Sweet Nectar"
+      "Moonberry Juice"
      ],
      "next": [
-      "Moonberry Juice (35)",
       "Morning Glory Dew (45)"
      ]
     },
     {
      "slot": "health potion",
      "now": [
-      "Greater Healing Potion"
+      "Superior Healing Potion"
      ],
      "next": [
-      "Superior Healing Potion (35)",
       "Major Healing Potion (45)"
      ]
     },
     {
      "slot": "mana potion",
      "now": [
-      "Greater Mana Potion"
+      "Superior Mana Potion"
      ],
      "next": [
-      "Superior Mana Potion (41)",
       "Major Mana Potion (49)"
      ]
     },
@@ -29791,15 +29896,15 @@
      "slot": "elixir",
      "now": [
       "Elixir of Ogre Strength",
-      "Lesser Mageblood Elixir",
-      "Lesser Arcane Elixir",
-      "Elixir of Agility"
+      "Arcane Elixir",
+      "Elixir of Greater Agility",
+      "Mageblood Elixir"
      ],
      "next": [
-      "Arcane Elixir (37)",
-      "Elixir of Greater Agility (38)",
-      "Mageblood Elixir (40)",
-      "Elixir of the Mongoose (46)"
+      "Elixir of the Mongoose (46)",
+      "Greater Arcane Elixir (47)",
+      "Elixir of Greater Strength (48)",
+      "Elixir of the Grizzly (55)"
      ]
     },
     {
@@ -29819,41 +29924,41 @@
     {
      "slot": "weapon stone",
      "now": [
-      "Solid Sharpening Stone"
+      "Dense Sharpening Stone"
      ],
      "next": [
-      "Dense Sharpening Stone (35)"
+      "Elemental Sharpening Stone (50)"
      ]
     },
     {
      "slot": "armor kit",
      "now": [
-      "Forceful Heavy Armor Kit"
+      "Forceful Thick Armor Kit"
      ],
      "next": [
-      "Forceful Thick Armor Kit (40)",
       "Forceful Rugged Armor Kit (50)"
      ]
     },
     {
      "slot": "bandage",
      "now": [
-      "Silk Bandage"
+      "Heavy Silk Bandage"
      ],
      "next": [
-      "Heavy Silk Bandage (36)",
-      "Mageweave Bandage (42)"
+      "Mageweave Bandage (42)",
+      "Heavy Mageweave Bandage (48)",
+      "Runecloth Bandage (52)"
      ]
     }
    ],
-   "coming_later": "Ahead (level: items): 35: Savory Stag Sliders, Poached Sunscale Salmon, Grilled Squid, Superior Healing Potion, Dense Sharpening Stone; 37: Arcane Elixir; 38: Elixir of Greater Agility; 40: Mageblood Elixir; 41: Superior Mana Potion; 45: Bear Bruscitti, Mightfish Steak, Major Healing Potion; 46: Elixir of the Mongoose; 47: Greater Arcane Elixir; 48: Elixir of Greater Strength; 49: Major Mana Potion; 50: Flask of Supreme Power, Elemental Sharpening Stone; 55: Elixir of the Grizzly, Greater Mageblood Elixir, Elixir of Nature Power."
+   "coming_later": "Ahead (level: items): 45: Bear Bruscitti, Mightfish Steak, Major Healing Potion, Superior Frenzy Potion; 46: Elixir of the Mongoose; 47: Greater Arcane Elixir; 48: Elixir of Greater Strength; 49: Major Mana Potion; 50: Flask of Supreme Power, Elemental Sharpening Stone; 55: Major Frenzy Potion, Elixir of the Grizzly, Greater Mageblood Elixir, Elixir of Nature Power."
   },
   "K": {
    "key": "K",
    "name": "Kestrik Galecrest",
    "spec": "Skyborne Feral Druid, cat and bear",
    "level": 40,
-   "level_source": "Last confirmed level 40 (Jason, 28 Nov 2026). The page should follow game sync.",
+   "level_source": "Last confirmed level 40 (Jason, 28 Nov 2026). Game sync was not re-read this run. CHARS[2].level 22 is a stale fallback.",
    "rows": [
     {
      "name": "Rumsey Rum Black Label",
@@ -30347,7 +30452,7 @@
      "show": "list"
     }
    ],
-   "lead": "Cat: Agility or AP food, Mongoose at 46, Grizzly at 55. Bear: Stamina food (Dirge's Chops), Greater Defense at 43, Phalanx at 55, Stoneshield potions, Flask of the Titans at 50. He has Leatherworking for armor kits.",
+   "lead": "At 40. Cat: Agility or Attack Power food, Elixir of Greater Agility now, Mongoose at 46, Grizzly at 55. Bear: Stamina food (Dirge's Chops from 45), Elixir of Defense now, Greater Defense at 43, Phalanx at 55, Stoneshield potions, Flask of the Titans at 50. He has Leatherworking for armor kits.",
    "top_picks": [
     {
      "slot": "food",
@@ -30446,14 +30551,14 @@
      ]
     }
    ],
-   "coming_later": "Ahead (level: items): 41: Superior Mana Potion; 43: Elixir of Greater Defense; 45: Swiftstrike Steak, Mightfish Steak, Dirge's Kickin' Chimaerok Chops, Major Healing Potion, Elixir of Fortitude; 46: Elixir of the Mongoose; 48: Elixir of Greater Strength; 49: Major Mana Potion; 50: Flask of the Titans; 55: Elixir of the Grizzly, Elixir of Greater Fortitude, Elixir of the Phalanx."
+   "coming_later": "Ahead (level: items): 41: Superior Mana Potion; 43: Elixir of Greater Defense; 45: Swiftstrike Steak, Mightfish Steak, Dirge's Kickin' Chimaerok Chops, Major Healing Potion, Superior Frenzy Potion and 1 more; 46: Greater Stoneshield Potion, Elixir of the Mongoose; 48: Elixir of Greater Strength; 49: Major Mana Potion; 50: Flask of the Titans; 55: Major Frenzy Potion, Elixir of the Grizzly, Elixir of Greater Fortitude, Elixir of the Phalanx."
   },
   "D": {
    "key": "D",
    "name": "Drazhul Fellbrand",
    "spec": "Orc Warlock, Enchanting and Tailoring",
-   "level": 21,
-   "level_source": "Last confirmed level 21 (Jason, 21 Nov 2026). The page should follow game sync.",
+   "level": 33,
+   "level_source": "Game sync on the page, 7 Dec 2026. CHARS[3].level 21 is a stale fallback.",
    "rows": [
     {
      "name": "Smoked Sagefish",
@@ -31086,27 +31191,27 @@
      "show": "list"
     }
    ],
-   "lead": "Spell damage food, drinks, wizard oils he can make himself with Enchanting, Healthstones from level 10, Arcane and Shadow Power elixirs, Flask of Supreme Power at 50.",
+   "lead": "At 33: spell damage food (Briny Seafood Stew or the raptor dishes), Sweet Nectar, Greater Healing Potion, Greater Mana Potion, Lesser Wizard Oil he can make himself with Enchanting, Lesser Healthstone (Healthstone at 34). Arcane Elixir at 37, Elixir of Shadow Power at 40, Flask of Supreme Power at 50.",
    "top_picks": [
     {
      "slot": "food",
      "now": [
-      "Smoked Sagefish"
+      "Briny Seafood Stew",
+      "Raging Raptor Ribs / Raptor Rouladen / Soaring Pamplona"
      ],
      "next": [
-      "Briny Seafood Stew (25)",
-      "Raging Raptor Ribs / Raptor Rouladen / Soaring Pamplona (25)",
-      "Nightfin Soup (35)"
+      "Nightfin Soup (35)",
+      "Baked Salmon (45)"
      ]
     },
     {
      "slot": "drink",
      "now": [
-      "Melon Juice"
+      "Sweet Nectar"
      ],
      "next": [
-      "Sweet Nectar (25)",
-      "Moonberry Juice (35)"
+      "Moonberry Juice (35)",
+      "Morning Glory Dew (45)"
      ]
     },
     {
@@ -31122,20 +31227,22 @@
     {
      "slot": "mana potion",
      "now": [
-      "Lesser Mana Potion"
+      "Greater Mana Potion"
      ],
      "next": [
-      "Mana Potion (22)",
-      "Greater Mana Potion (31)"
+      "Superior Mana Potion (41)",
+      "Major Mana Potion (49)"
      ]
     },
     {
      "slot": "elixir",
      "now": [
-      "Minor Arcane Elixir"
+      "Lesser Arcane Elixir"
      ],
      "next": [
-      "Lesser Arcane Elixir (25)"
+      "Arcane Elixir (37)",
+      "Elixir of Shadow Power (40)",
+      "Greater Arcane Elixir (47)"
      ]
     },
     {
@@ -31148,11 +31255,11 @@
     {
      "slot": "weapon oil",
      "now": [
-      "Minor Wizard Oil"
+      "Lesser Wizard Oil"
      ],
      "next": [
-      "Lesser Wizard Oil (30)",
-      "Wizard Oil (40)"
+      "Wizard Oil (40)",
+      "Brilliant Wizard Oil (45)"
      ]
     },
     {
@@ -31165,41 +31272,41 @@
     {
      "slot": "healthstone",
      "now": [
-      "Minor Healthstone"
+      "Lesser Healthstone"
      ],
      "next": [
-      "Lesser Healthstone (22)"
+      "Healthstone (34)"
      ]
     },
     {
      "slot": "armor kit",
      "now": [
-      "Mystic Medium Armor Kit"
+      "Mystic Heavy Armor Kit"
      ],
      "next": [
-      "Mystic Heavy Armor Kit (30)",
-      "Mystic Thick Armor Kit (40)"
+      "Mystic Thick Armor Kit (40)",
+      "Mystic Rugged Armor Kit (50)"
      ]
     },
     {
      "slot": "bandage",
      "now": [
-      "Wool Bandage"
+      "Silk Bandage"
      ],
      "next": [
-      "Heavy Wool Bandage (23)",
-      "Silk Bandage (30)"
+      "Heavy Silk Bandage (36)",
+      "Mageweave Bandage (42)"
      ]
     }
    ],
-   "coming_later": "Ahead (level: items): 22: Mana Potion, Lesser Healthstone; 25: Briny Seafood Stew, Raging Raptor Ribs / Raptor Rouladen / Soaring Pamplona, Lesser Arcane Elixir; 30: Lesser Wizard Oil, Lesser Soulstone; 31: Greater Mana Potion; 34: Healthstone; 35: Nightfin Soup, Superior Healing Potion; 36: Spellstone; 37: Arcane Elixir; 40: Elixir of Shadow Power, Wizard Oil, Soulstone; 41: Superior Mana Potion; 45: Baked Salmon, Major Healing Potion, Brilliant Wizard Oil; 46: Greater Healthstone; 47: Greater Arcane Elixir; 49: Major Mana Potion; 50: Flask of Supreme Power, Greater Soulstone; 55: Elixir of the Owl; 58: Major Healthstone; 60: Major Soulstone."
+   "coming_later": "Ahead (level: items): 34: Healthstone; 35: Nightfin Soup, Superior Healing Potion, Greater Spellblasting Potion; 36: Spellstone; 37: Arcane Elixir; 40: Elixir of Shadow Power, Wizard Oil, Soulstone; 41: Superior Mana Potion; 45: Baked Salmon, Major Healing Potion, Superior Spellblasting Potion, Brilliant Wizard Oil; 46: Greater Healthstone; 47: Greater Arcane Elixir; 49: Major Mana Potion; 50: Flask of Supreme Power, Greater Soulstone; 55: Major Spellblasting Potion, Elixir of the Owl; 58: Major Healthstone; 60: Major Soulstone."
   },
   "P": {
    "key": "P",
    "name": "Osric Palebrand",
    "spec": "Undead Protection Paladin, Mining and Herbalism",
-   "level": 23,
-   "level_source": "Game sync and osric.at_level, 6 Dec 2026.",
+   "level": 24,
+   "level_source": "Game sync on the page, 7 Dec 2026. CHARS[4].level 23 is a stale fallback.",
    "rows": [
     {
      "name": "Rumsey Rum Black Label",
@@ -31835,7 +31942,7 @@
      "show": "list"
     }
    ],
-   "lead": "Stamina and armor food, Defense and Fortitude elixirs, Stoneshield potions, wizard oils made by Corvin or Drazhul, Flask of the Titans at 50. His Herbalism feeds First Aid and Alchemy; his Mining feeds stones and Stoneshield.",
+   "lead": "At 24: Stamina and armor food (Curiously Tasty Omelet still, then Giant Clam Scorcho at 25), Elixir of Lesser Defense, Mana Potion, Minor Wizard Oil made by Corvin or Drazhul, Flask of the Titans at 50. His Herbalism feeds First Aid and Alchemy; his Mining feeds stones and Stoneshield.",
    "top_picks": [
     {
      "slot": "food",
@@ -31929,7 +32036,8 @@
      ]
     }
    ],
-   "coming_later": "Ahead (level: items): 25: Giant Clam Scorcho, Briny Seafood Stew, Dragonbreath Chili, Elixir of Lesser Fortitude, Lesser Arcane Elixir; 29: Elixir of Defense; 30: Lesser Wizard Oil; 31: Greater Mana Potion; 35: Spider Sausage, Nightfin Soup, Plated Armorfish, Superior Healing Potion; 37: Arcane Elixir; 38: Gift of Arthas; 40: Elixir of Holy Power, Wizard Oil; 41: Superior Mana Potion; 43: Elixir of Greater Defense; 45: Dirge's Kickin' Chimaerok Chops, Baked Salmon, Major Healing Potion, Elixir of Fortitude, Brilliant Wizard Oil; 47: Greater Arcane Elixir; 49: Major Mana Potion; 50: Flask of the Titans; 55: Elixir of Greater Fortitude, Elixir of the Phalanx."
-  }
+   "coming_later": "Ahead (level: items): 25: Giant Clam Scorcho, Briny Seafood Stew, Dragonbreath Chili, Elixir of Lesser Fortitude, Lesser Arcane Elixir; 29: Elixir of Defense; 30: Lesser Wizard Oil; 31: Greater Mana Potion; 33: Lesser Stoneshield Potion; 35: Spider Sausage, Nightfin Soup, Plated Armorfish, Superior Healing Potion, Greater Spellblasting Potion; 37: Arcane Elixir; 38: Gift of Arthas; 40: Elixir of Holy Power, Wizard Oil; 41: Superior Mana Potion; 43: Elixir of Greater Defense; 45: Dirge's Kickin' Chimaerok Chops, Baked Salmon, Major Healing Potion, Superior Spellblasting Potion, Elixir of Fortitude and 1 more; 46: Greater Stoneshield Potion; 47: Greater Arcane Elixir; 49: Major Mana Potion; 50: Flask of the Titans; 55: Major Spellblasting Potion, Elixir of Greater Fortitude, Elixir of the Phalanx."
+  },
+  "_note": "until_level is inclusive in this key (a row counts from from_level through until_level). In watch, until_level is the first level a row no longer counts. Keep each key on its own rule."
  }
 }
