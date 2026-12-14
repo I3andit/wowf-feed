@@ -133,7 +133,7 @@
      {
       "name": "Touch of the Grave",
       "icon": "spell_shadow_lifedrain",
-      "detail": "15 s internal cooldown (was 25)"
+      "detail": "15 s internal cooldown (was 25). Official Dec 8: damage now 4% of your max health (was 5%), healing 25% more, to match the Dec 1 Stamina change."
      },
      {
       "name": "Will of the Forsaken",
@@ -289,9 +289,9 @@
      {
       "name": "Touch of the Grave",
       "icon": "spell_shadow_lifedrain",
-      "detail": "Your attacks have a 20% chance to drain up to 5% of your max health, at most once every 15 s. Official Dec 1: it no longer fires on targets in breakable crowd control or roots (Frost Nova etc.).",
-      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
-      "_date": "2026-12-06",
+      "detail": "Your attacks have a 20% chance to drain part of your max health, at most once every 15 s. Official Dec 1: it no longer fires on targets in breakable crowd control or roots (Frost Nova etc.). Official Dec 8: damage now 4% of your max health (was 5%), healing 25% more, to match the Dec 1 Stamina change.",
+      "_source": "https://mobalytics.gg/wow-forever/profile/whiter/classes/protection-paladin-leveling-guide-1-60-talents-rotation-tanking-and-bis ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+      "_date": "2026-12-14",
       "_tag": "Official (Dec 1 fix); Unofficial (numbers, Mobalytics)"
      }
     ],
@@ -347,79 +347,92 @@
     "spec": "Demonology Warlock",
     "icon": "spell_shadow_metamorphosis",
     "mine": true,
-    "mythic": 12,
-    "mythicNote": "988 DPS (was 1,020); All playstyles view #14 (was #8) (tier B, below the 1,001 median; was A)",
+    "mythic": 11,
+    "mythicNote": "1,035 DPS on Tier 1 BiS (tier A, at the 1,035 median); Pre-BiS 972 (was 988)",
     "broken": "B",
     "tVoid": "B",
     "cogm": "S",
     "lfc": "A",
-    "wowhead": "S",
-    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Dec 7",
-    "brokenNote": "#11, 960 DPS, 85.3% of the best (was C #6)",
-    "mythicMove": "▼5 vs Nov 30 (#7): DPS 1,020 → 988 and tier A → B; Rogue and Enhancement buffs in MythicSim's Dec 1/4 tuning pass moved others past it, and Brilliant Wizard Oil left the defaults (-1.8%); sim change, not a Warlock nerf"
+    "wowhead": "A",
+    "_source": "Live raid logs first (they outrank sims and tier lists since level-60 logs exist): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses, logs read Dec 10, page refreshed Dec 13; read Dec 14): Subtlety Rogue #1 826, Affliction #2 764, Enhancement #3 753, Demonology #12 640, Elemental #14 627, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 14, read Dec 14): Enhancement #3, Affliction #4, Elemental #12, Demonology #14, Destruction #18. Forever Logs (foreverlogs.gg) itself could not be read: the page is a script app and its API answered 403 'API access not allowed'. MythicSim Dec 10 (engine dcb8ea2; the board now shows Tier 1 BiS by default, median 1,035; Pre-BiS numbers from each card), read Dec 14: Enhancement #5, Demonology #11 (A), Affliction #14, Destruction #17, Elemental #20; Feral #7. voidsim Dec 14 (engine 434b494, read Dec 14): Enhancement S #1 1,046, Demonology B 868, Destruction B 857, Elemental B 815, Affliction B 780. BrokenMeta Dec 11 (WoWSims Forever, Pre-BiS, Dec 8-9 pet hotfix and Hyjal presets), read Dec 14: Enhancement A #4 1,055, Affliction B #10 958, Demonology B #11 956, Destruction B #16 908, Elemental C #19 879. Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement S #2, Affliction A #9, Demonology A #12, Destruction B #16, Elemental B #19 (was Demo S, Destro S, Enh A, Ele C on Nov 3). LFCarry Dec 2 and CoGM Nov 11 (level 30) unchanged.",
+    "_date": "Dec 14",
+    "brokenNote": "#11, 956 DPS (was #11, 960)",
+    "mythicMove": "▲1 vs Dec 7 (#12), but the board now defaults to Tier 1 raid gear (BiS); on Pre-BiS numbers Demonology is 972 (was 988). B → A is the gear switch, not a Warlock buff",
+    "logs": 12,
+    "logsNote": "640 DPS, 78% of the top spec, 11 bosses; wow.gg Barrow Deeps #14, 752 avg",
+    "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
    },
    {
     "spec": "Affliction Warlock",
     "icon": "spell_shadow_deathcoil",
     "mine": true,
-    "mythic": 13,
-    "mythicNote": "983 DPS (was 1,007); All playstyles view #15 (was #10) (tier B; was A)",
+    "mythic": 14,
+    "mythicNote": "1,015 DPS on Tier 1 BiS (tier B); Pre-BiS 980 (was 983)",
     "broken": "B",
-    "brokenNote": "#12, 958 DPS, 85.1% (was B #4)",
+    "brokenNote": "#10, 958 DPS (was #12)",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
     "wowhead": "A",
-    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Dec 7",
-    "mythicMove": "▼4 vs Nov 30 (#9): DPS 1,007 → 983 and tier A → B; others rose with the Dec 1/4 tuning and Brilliant Wizard Oil left the defaults (-1.9%); sim change, not a Warlock nerf"
+    "_source": "Live raid logs first (they outrank sims and tier lists since level-60 logs exist): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses, logs read Dec 10, page refreshed Dec 13; read Dec 14): Subtlety Rogue #1 826, Affliction #2 764, Enhancement #3 753, Demonology #12 640, Elemental #14 627, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 14, read Dec 14): Enhancement #3, Affliction #4, Elemental #12, Demonology #14, Destruction #18. Forever Logs (foreverlogs.gg) itself could not be read: the page is a script app and its API answered 403 'API access not allowed'. MythicSim Dec 10 (engine dcb8ea2; the board now shows Tier 1 BiS by default, median 1,035; Pre-BiS numbers from each card), read Dec 14: Enhancement #5, Demonology #11 (A), Affliction #14, Destruction #17, Elemental #20; Feral #7. voidsim Dec 14 (engine 434b494, read Dec 14): Enhancement S #1 1,046, Demonology B 868, Destruction B 857, Elemental B 815, Affliction B 780. BrokenMeta Dec 11 (WoWSims Forever, Pre-BiS, Dec 8-9 pet hotfix and Hyjal presets), read Dec 14: Enhancement A #4 1,055, Affliction B #10 958, Demonology B #11 956, Destruction B #16 908, Elemental C #19 879. Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement S #2, Affliction A #9, Demonology A #12, Destruction B #16, Elemental B #19 (was Demo S, Destro S, Enh A, Ele C on Nov 3). LFCarry Dec 2 and CoGM Nov 11 (level 30) unchanged.",
+    "_date": "Dec 14",
+    "logs": 2,
+    "logsNote": "764 DPS, 92% of the top spec, 15 bosses; wow.gg Barrow Deeps #4, 879 avg",
+    "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
    },
    {
     "spec": "Destruction Warlock",
     "icon": "spell_shadow_rainoffire",
     "mine": false,
-    "mythic": 16,
-    "mythicNote": "937 DPS (was 966); All playstyles view #19 (was #18) (tier B)",
+    "mythic": 17,
+    "mythicNote": "981 DPS on Tier 1 BiS (tier B); Pre-BiS 920 (was 937)",
     "broken": "B",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "B",
-    "wowhead": "S",
-    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Dec 7",
-    "brokenNote": "#16, 909 DPS, 80.7% (was C #8)"
+    "wowhead": "B",
+    "_source": "Live raid logs first (they outrank sims and tier lists since level-60 logs exist): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses, logs read Dec 10, page refreshed Dec 13; read Dec 14): Subtlety Rogue #1 826, Affliction #2 764, Enhancement #3 753, Demonology #12 640, Elemental #14 627, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 14, read Dec 14): Enhancement #3, Affliction #4, Elemental #12, Demonology #14, Destruction #18. Forever Logs (foreverlogs.gg) itself could not be read: the page is a script app and its API answered 403 'API access not allowed'. MythicSim Dec 10 (engine dcb8ea2; the board now shows Tier 1 BiS by default, median 1,035; Pre-BiS numbers from each card), read Dec 14: Enhancement #5, Demonology #11 (A), Affliction #14, Destruction #17, Elemental #20; Feral #7. voidsim Dec 14 (engine 434b494, read Dec 14): Enhancement S #1 1,046, Demonology B 868, Destruction B 857, Elemental B 815, Affliction B 780. BrokenMeta Dec 11 (WoWSims Forever, Pre-BiS, Dec 8-9 pet hotfix and Hyjal presets), read Dec 14: Enhancement A #4 1,055, Affliction B #10 958, Demonology B #11 956, Destruction B #16 908, Elemental C #19 879. Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement S #2, Affliction A #9, Demonology A #12, Destruction B #16, Elemental B #19 (was Demo S, Destro S, Enh A, Ele C on Nov 3). LFCarry Dec 2 and CoGM Nov 11 (level 30) unchanged.",
+    "_date": "Dec 14",
+    "brokenNote": "#16, 908 DPS",
+    "logs": 18,
+    "logsNote": "551 DPS, 67%, only 3 bosses; wow.gg Barrow Deeps #18, 595 avg",
+    "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
    },
    {
     "spec": "Enhancement Shaman",
     "icon": "ability_shaman_stormstrike",
     "mine": true,
-    "mythic": 4,
-    "mythicNote": "1,088 DPS (was 985); All playstyles view #4 (was #14) (tier A)",
+    "mythic": 5,
+    "mythicNote": "1,131 DPS on Tier 1 BiS (tier A); Pre-BiS 1,095 (was 1,088)",
     "broken": "A",
     "tVoid": "S",
     "cogm": "S",
     "lfc": "S",
-    "wowhead": "A",
-    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Dec 7",
-    "brokenNote": "#6, 1,007 DPS, 89.5% (was D #10)",
-    "mythicMove": "▲7 vs Nov 30 (#11): DPS 985 → 1,088; MythicSim credits +11.1% to the Maelstrom Weapon spell hit and Lightning Bolt damage from the announced Dec 7 tuning"
+    "wowhead": "S",
+    "_source": "Live raid logs first (they outrank sims and tier lists since level-60 logs exist): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses, logs read Dec 10, page refreshed Dec 13; read Dec 14): Subtlety Rogue #1 826, Affliction #2 764, Enhancement #3 753, Demonology #12 640, Elemental #14 627, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 14, read Dec 14): Enhancement #3, Affliction #4, Elemental #12, Demonology #14, Destruction #18. Forever Logs (foreverlogs.gg) itself could not be read: the page is a script app and its API answered 403 'API access not allowed'. MythicSim Dec 10 (engine dcb8ea2; the board now shows Tier 1 BiS by default, median 1,035; Pre-BiS numbers from each card), read Dec 14: Enhancement #5, Demonology #11 (A), Affliction #14, Destruction #17, Elemental #20; Feral #7. voidsim Dec 14 (engine 434b494, read Dec 14): Enhancement S #1 1,046, Demonology B 868, Destruction B 857, Elemental B 815, Affliction B 780. BrokenMeta Dec 11 (WoWSims Forever, Pre-BiS, Dec 8-9 pet hotfix and Hyjal presets), read Dec 14: Enhancement A #4 1,055, Affliction B #10 958, Demonology B #11 956, Destruction B #16 908, Elemental C #19 879. Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement S #2, Affliction A #9, Demonology A #12, Destruction B #16, Elemental B #19 (was Demo S, Destro S, Enh A, Ele C on Nov 3). LFCarry Dec 2 and CoGM Nov 11 (level 30) unchanged.",
+    "_date": "Dec 14",
+    "brokenNote": "#4, 1,055 DPS, 91.3% of the best (was #6, 1,007)",
+    "logs": 3,
+    "logsNote": "753 DPS, 91% of the top spec, 14 bosses; wow.gg Barrow Deeps #3, 883 avg",
+    "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
    },
    {
     "spec": "Elemental Shaman",
     "icon": "spell_nature_lightning",
     "mine": false,
-    "mythic": 21,
-    "mythicNote": "847 DPS (was 866); All playstyles view #27 (was #26) (tier C; was B)",
+    "mythic": 20,
+    "mythicNote": "899 DPS on Tier 1 BiS (tier B); Pre-BiS 847 (was 847)",
     "broken": "C",
     "tVoid": "B",
     "cogm": "A",
     "lfc": "A",
-    "wowhead": "C",
-    "_source": "MythicSim Dec 7 snapshot (engine a667dce, client 71309, 'up to date with the 1 and 4 December hotfixes' and simming the announced Dec 7 class tuning), 'Best of each spec' view (22 DPS specs, median 1,001 DPS), read Dec 7: Enhancement #11 → #4 (985 → 1,088), Demonology #7 → #12 (1,020 → 988, tier A → B), Affliction #9 → #13 (1,007 → 983, A → B), Destruction #15 → #16 (966 → 937, B), Elemental #20 → #21 (866 → 847, B → C); Survival Hunter #1 1,204. voidsim Dec 7 (engine c3d3e47, read Dec 7): Enhancement S #1 1,023 DPS (was A #5 891), Demonology B #11 853 (was A #10 803), Destruction B #12 846, Elemental B #16 815, Affliction B #17 773; reason not published. BrokenMeta updated Dec 5 (now the WoWSims Forever engine on Pre-BiS presets, with the announced Dec 7 tuning; tiers S 95%, A 88%, B 80%, C 72% of the best, Subtlety Rogue 1,126 best), read Dec 7: Enhancement A #6 1,007, Demonology B #11 960, Affliction B #12 958, Destruction B #16 909, Elemental C #20 873; its own note says the numbers do not compare with its former simulator. Wowhead Nov 3 level-60 update (last read Nov 9; reader page refused Dec 6 and Dec 7); CoGM Oct 21 and LFCarry unchanged",
-    "_date": "Dec 7",
-    "brokenNote": "#20, 873 DPS, 77.6% (was D #16)"
+    "wowhead": "B",
+    "_source": "Live raid logs first (they outrank sims and tier lists since level-60 logs exist): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses, logs read Dec 10, page refreshed Dec 13; read Dec 14): Subtlety Rogue #1 826, Affliction #2 764, Enhancement #3 753, Demonology #12 640, Elemental #14 627, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 14, read Dec 14): Enhancement #3, Affliction #4, Elemental #12, Demonology #14, Destruction #18. Forever Logs (foreverlogs.gg) itself could not be read: the page is a script app and its API answered 403 'API access not allowed'. MythicSim Dec 10 (engine dcb8ea2; the board now shows Tier 1 BiS by default, median 1,035; Pre-BiS numbers from each card), read Dec 14: Enhancement #5, Demonology #11 (A), Affliction #14, Destruction #17, Elemental #20; Feral #7. voidsim Dec 14 (engine 434b494, read Dec 14): Enhancement S #1 1,046, Demonology B 868, Destruction B 857, Elemental B 815, Affliction B 780. BrokenMeta Dec 11 (WoWSims Forever, Pre-BiS, Dec 8-9 pet hotfix and Hyjal presets), read Dec 14: Enhancement A #4 1,055, Affliction B #10 958, Demonology B #11 956, Destruction B #16 908, Elemental C #19 879. Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement S #2, Affliction A #9, Demonology A #12, Destruction B #16, Elemental B #19 (was Demo S, Destro S, Enh A, Ele C on Nov 3). LFCarry Dec 2 and CoGM Nov 11 (level 30) unchanged.",
+    "_date": "Dec 14",
+    "brokenNote": "#19, 879 DPS (was #20)",
+    "logs": 14,
+    "logsNote": "627 DPS, 76%, 11 bosses; wow.gg Barrow Deeps #12, 780 avg",
+    "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
    }
   ]
  },
@@ -2457,7 +2470,7 @@
      1
     ],
     [
-     "Elemental Weapons",
+     "Anticipation",
      3
     ],
     [
@@ -2501,7 +2514,7 @@
      1
     ],
     [
-     "Totemic Focus",
+     "Improved Reincarnation",
      2
     ],
     [
@@ -2509,7 +2522,7 @@
      1
     ],
     [
-     "Concussion",
+     "Convection",
      5
     ],
     [
@@ -3411,13 +3424,13 @@
   "BUILD_DEFS": [
    {
     "key": "enh_lvl",
-    "label": "Icy Veins leveling (updated Nov 13)",
+    "label": "Icy Veins leveling (updated Dec 7)",
     "cls": "shaman",
     "seq": "enh_lvl",
-    "src": "Icy Veins (Wordup), its talent calculator order, updated Nov 13 2026, read Nov 14 (Unofficial, single source)",
-    "date": "Nov 13; read Nov 14",
+    "src": "Icy Veins (Wordup), its talent calculator order (client 71309), updated Dec 7 2026 for the Maelstrom Weapon hotfix, read Dec 14 2026 (Unofficial, single source)",
+    "date": "Dec 7; read Dec 14",
     "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
-    "blurb": "Stormstrike at 25, Improved Ghost Wolf 26–27, Improved Stormstrike 30–31, Spirit Weapons 32, then Restoration for Mindfulness (38–40) and Water Shield (46), one point of Maelstrom Weapon at 43, Elemental to Elemental Focus at 57 and Flurry 5/5 at 60. No Rage of the Farseer any more. Ends 11/29/11. Changed Nov 13 for the post-launch hotfixes; the order stored here before (Improved Ghost Wolf 18–19, Maelstrom 5/5 at 51, Rage of the Farseer 52) is replaced. Levels 10–31 match Icy Veins' calculator since Nov 4."
+    "blurb": "Stormstrike at 25, Improved Ghost Wolf 26–27, Improved Stormstrike 30–31, Spirit Weapons 32, then Restoration for Mindfulness (38–40) and Water Shield (46), one point of Maelstrom Weapon at 43, Elemental to Elemental Focus at 57 and Flurry 5/5 at 60. Ends 11/29/11. Changed Dec 7: Anticipation 21–23 (was Elemental Weapons), Improved Reincarnation 44–45 (was Totemic Focus), Convection 47–51 (was Concussion); every other level is as before. Icy Veins adds that if your mana is fine you can skip Water Shield for Maelstrom Weapon 5/5 and Rage of the Farseer (more damage, less mana). No Rage of the Farseer in the default order."
    },
    {
     "key": "enh_notes",
@@ -3615,7 +3628,7 @@
    "Shamanistic Focus": "Shocks and Lightning Shield cost 45% less mana: you stop rationing shocks (wowfdb). Only applies once the point is actually spent, not automatically at 20 (Nicktew, Nov 4, read Nov 7). Levels · Icy Veins: 20 · Nicktew: 20 · Mobalytics (Yebb): 20 · Your notes: 20. https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
    "Improved Stormstrike": "Dodges and parries can reset Stormstrike; also 50% mana regen while casting (wowfdb). Levels · Icy Veins: 30–31 · Nicktew: 30–31 · Mobalytics (Yebb): 30–31 · Your notes: 30, 32.",
    "Water Shield": "Restoration talent: restores mana when you are struck or when you crit (Icy Veins, Nov 13: 46 in both its text and calculator). Nicktew: its value versus earlier deep Enhancement is untested (Nov 4, read Nov 7). Levels · Icy Veins: 46 · Nicktew: 46 (Nov 15 update). https://mobalytics.gg/wow-forever/classes/shaman-leveling-guide-nicktew",
-   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: still not in the official hotfix list): each rank also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack. Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13): one point is worth it, more delays the mana talents. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
+   "Maelstrom Weapon": "Each stack cuts your next Lightning Bolt's cast time and mana by 20% at every rank, so 5 stacks make it free and instant; more ranks raise the proc rate (6 to 10 a minute, Official Nov 10 hotfix). Official, live Dec 7 (Blizzard hotfix list, Dec 7 section, read Dec 14): each rank also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack. Since the Nov 16 hotfix a full stack is spent on one cast only (it used to benefit two). Icy Veins (Nov 13, re-read Dec 14 after its Dec 7 update): one point is the leveling default; 5/5 plus Rage of the Farseer only if mana is fine. Levels · Icy Veins: 43 · Nicktew: 35, 47–48, 53 (4/5, Nov 15 update) · Mobalytics (Yebb): 60 (Nov 16) · Your notes: 36–40.",
    "Rage of the Farseer": "+30% attack speed for 25 s on a 3-minute cooldown (wowfdb; marked unconfirmed there). Not in Icy Veins' build since Nov 13. Levels · Nicktew: 51 · Your notes: 41.",
    "Malevolence": "+1% Shadow crit per point (5% at 5/5); pairs with Pandemic. Crix's respec build takes 4/5 since Nov 15. Levels · Mobalytics respec 26: 57–60 (4/5) · Icy Veins Affliction: 27–29, 42–43 · Mobalytics Affliction 1-60: 57–60 (4/5).",
    "Wrack": "Channel that makes your Siphon Life, Corruption and Bane of Agony on the target tick twice as fast while you channel (Official Nov 10 hotfix, damage cut 30%). Affliction's 31-point talent; needs Siphon Life. Crix (video, Nov 21): rush it, then 'dots up, Wrack'; Improved Drains no longer boosts it. Not in the Mobalytics respec build. Levels · Icy Veins Affliction: 51 · Mobalytics Affliction 1-60: 40.",
@@ -3993,7 +4006,7 @@
       {
        "icon": "spell_shaman_maelstromweapon",
        "name": "Lightning Bolt at 5 Maelstrom",
-       "tip": "Max rank, instant and free at 5 stacks. Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: not in the official hotfix list yet): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 is even more important once that is live. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
+       "tip": "Max rank, instant and free at 5 stacks. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 matters even more. Icy Veins (Nov 13, re-read Dec 14): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
        "lvl": 43
       },
       {
@@ -4182,7 +4195,7 @@
       {
        "icon": "spell_shaman_maelstromweapon",
        "name": "Lightning Bolt at 5 Maelstrom",
-       "tip": "Spend stacks as they hit 5. Official Dec 4 tuning, due Dec 7 (re-checked late morning ET Dec 7: not in the official hotfix list yet): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 is even more important once that is live. Icy Veins (Nov 13): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
+       "tip": "Spend stacks as they hit 5. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): each stack also adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage, so spending at 5 matters even more. Icy Veins (Nov 13, re-read Dec 14): one Maelstrom point at 43; Nicktew (updated Dec 4): 1 point at 35, 4/5 at 53.",
        "lvl": 43
       },
       {
@@ -4352,7 +4365,7 @@
       {
        "icon": "spell_shadow_lifedrain02",
        "name": "Drain Life",
-       "tip": "Whenever you need health.",
+       "tip": "Whenever you need health. Official Dec 11: Drain Life Ranks 1-4 heal and hit 20% harder, Rank 5 9%, Rank 6 unchanged (leveling ranks only).",
        "lvl": 14
       },
       {
@@ -5113,7 +5126,7 @@
       {
        "icon": "spell_shadow_lifedrain02",
        "name": "Drain Life",
-       "tip": "Whenever you need health. From Rank 5 (46) one or two ticks bring back about half your health (Crix, Nov 21 video).",
+       "tip": "Whenever you need health. From Rank 5 (46) one or two ticks bring back about half your health (Crix, Nov 21 video). Official Dec 11: Drain Life Ranks 1-4 heal and hit 20% harder, Rank 5 9%, Rank 6 unchanged (leveling ranks only).",
        "lvl": 14
       },
       {
@@ -5850,21 +5863,21 @@
       {
        "icon": "ability_druid_lacerate",
        "name": "Lacerate",
-       "tip": "Stack to 5 on anything that lives long enough; this is your best remaining single-target threat once the talent is in. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Announced Dec 4-7 (not in the hotfix list as of late morning ET Dec 7): 20% weapon damage per stack (was 10%), hit threat 1.5, bleed threat 2.3. Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
+       "tip": "Stack to 5 on anything that lives long enough; this is your best remaining single-target threat once the talent is in. Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): 20% weapon damage per stack (was 10%), hit threat 1.5, bleed threat 2.3. Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
        "lvl": 25,
        "talent": "Lacerate"
       },
       {
        "icon": "ability_druid_mangle2",
        "name": "Primal Bite",
-       "tip": "On cooldown once you take the talent. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 2.1 (was 3). Still the next spender after Lacerate, not as high as the old 3x. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
+       "tip": "On cooldown once you take the talent. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): threat multiplier 2.1 (was 3). Still the next spender after Lacerate, not as high as the old 3x. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
        "lvl": 40,
        "talent": "Primal Bite"
       },
       {
        "icon": "ability_druid_maul",
        "name": "Maul",
-       "tip": "Single-target Rage spender after Lacerate is stacked and Primal Bite has been pressed. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 1.2 (was 1.75), so it is no longer the main threat button once Lacerate is talented.",
+       "tip": "Single-target Rage spender after Lacerate is stacked and Primal Bite has been pressed. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): threat multiplier 1.2 (was 1.75), so it is no longer the main threat button once Lacerate is talented.",
        "lvl": 10
       },
       {
@@ -5896,7 +5909,7 @@
        "url": "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
       }
      ],
-     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, due Dec 4 and Monday Dec 7 (re-checked late morning ET Dec 7: the official hotfix list still ends at Dec 4, Hunter only, so not confirmed live): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (Icy Veins Feral leveling last updated Nov 15; yumytv Nov 14; Visp bear-tank changelog through Dec 2). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
+     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, live Dec 7 (Blizzard hotfix list, Dec 7 section, read Dec 14; also Natural Reaction dodge 2/4/6/8/10% and Thick Hide 1/2/3 armor per level): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (re-read Dec 14: Icy Veins Feral leveling last updated Nov 15; yumytv page dated Dec 4, talents unchanged; Wowhead Lexolas updated Dec 2, talents unchanged). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
      "seq": "feral_wh"
     },
     "dungeon": {
@@ -5935,21 +5948,21 @@
       {
        "icon": "ability_druid_lacerate",
        "name": "Lacerate",
-       "tip": "To 5 stacks on the skull and on bosses, and refresh before it drops; highest remaining threat multiplier once the Dec 4-7 numbers are live (bleed 2.3, hit 1.5). Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Announced, not in the official hotfix list as of late morning ET Dec 7. Also 20% weapon damage per stack (was 10%). Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
+       "tip": "To 5 stacks on the skull and on bosses, and refresh before it drops; highest remaining threat multiplier with the Dec 7 numbers (bleed 2.3, hit 1.5). Talent from 25 (Blizzard Nov 2 notes); trainer ranks at 34, 42, 50, 58. Official, live Dec 7 (Blizzard hotfix list, read Dec 14). Also 20% weapon damage per stack (was 10%). Mobalytics (yumytv) skips it; Icy Veins takes it at 25, Wowhead at 28.",
        "lvl": 25,
        "talent": "Lacerate"
       },
       {
        "icon": "ability_druid_mangle2",
        "name": "Primal Bite",
-       "tip": "On cooldown after Lacerate is rolling. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 2.1 (was 3). Useful, no longer 'very high' relative to the old number. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
+       "tip": "On cooldown after Lacerate is rolling. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): threat multiplier 2.1 (was 3). Useful, no longer 'very high' relative to the old number. Mobalytics (yumytv) skips it; Icy Veins takes it at 40, Wowhead at 41.",
        "lvl": 40,
        "talent": "Primal Bite"
       },
       {
        "icon": "ability_druid_maul",
        "name": "Maul",
-       "tip": "Filler on the skull after Lacerate is at 5 and Primal Bite has been pressed. Announced Dec 4-7 (not confirmed live as of late morning ET Dec 7): threat multiplier 1.2 (was 1.75).",
+       "tip": "Filler on the skull after Lacerate is at 5 and Primal Bite has been pressed. Official, live Dec 7 (Blizzard hotfix list, read Dec 14): threat multiplier 1.2 (was 1.75).",
        "lvl": 10
       },
       {
@@ -5998,7 +6011,7 @@
        "url": "https://www.warcrafttavern.com/forever/guides/druid-leveling/"
       }
      ],
-     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, due Dec 4 and Monday Dec 7 (re-checked late morning ET Dec 7: the official hotfix list still ends at Dec 4, Hunter only, so not confirmed live): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (Icy Veins Feral leveling last updated Nov 15; yumytv Nov 14; Visp bear-tank changelog through Dec 2). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
+     "caveat": "Built Nov 16 from the Forever guides and your Druid - Feral note. Not run in game yet. Feral Charge, Lacerate, Shifting Power and Primal Bite are talents: their levels follow the guide picked in Next ding (Wowhead by default: Lacerate 28, Shifting Power 40, Primal Bite 41). Mobalytics never takes Lacerate or Primal Bite, so with Mobalytics picked those two show Icy Veins' levels (25 and 40). Berserk and Tiger's Fury are gone in Forever (Blizzard). Official Dec 4 tuning, live Dec 7 (Blizzard hotfix list, Dec 7 section, read Dec 14; also Natural Reaction dodge 2/4/6/8/10% and Thick Hide 1/2/3 armor per level): Lacerate 20% weapon damage per stack (was 10%); threat multipliers Maul 1.2 (was 1.75), Lacerate hit 1.5 (was 3.33), Lacerate bleed 2.3 (was 3.33), Primal Bite 2.1 (was 3). No post-tuning guide rotation was published yet (re-read Dec 14: Icy Veins Feral leveling last updated Nov 15; yumytv page dated Dec 4, talents unchanged; Wowhead Lexolas updated Dec 2, talents unchanged). Priority below follows those official multipliers: keep Lacerate at 5, press Primal Bite on cooldown, and use Maul as the remaining single-target spender.",
      "seq": "feral_wh"
     }
    },
@@ -23433,34 +23446,34 @@
   "meta_raid_watch": {
    "lead": "Raid watch",
    "tone": "warning",
-   "text": "Official Dec 4 class tuning, due Dec 4 and Monday Dec 7 (only the Hunter part is in Blizzard's hotfix list as of Dec 7 morning): Maelstrom Weapon adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack; Bear gets more dodge (Natural Reaction), armor (Thick Hide) and Lacerate damage, with lower Maul, Lacerate and Primal Bite threat; nothing for Warlocks. Official Dec 1 and 3 hotfixes: 15 health per Stamina, food and drink +25%, outdoor enemies +20% damage and 50+ dungeons +10%; Windfury Totem attack power fixed; Succubus spell crit, Demonic Sacrifice at login and Demonic Aegis armor fixes; Touch of the Grave no longer hits crowd-controlled or rooted targets. Raids open Dec 9, 3 PM PST. Official Nov 25 hotfixes (post also lists Nov 23-24): Warlock pets no longer have 0% crit on melee basic attacks, Succubus and Incubus lose 5% extra crit, Warlocks learn Journeyman Riding from the Dreadsteed of Xoroth quest, Chain Lightning consumes Clearcasting alongside 5 Maelstrom Weapon stacks, the Revelation enchant rolls once per wave and not on channels, Totem of the Storm is now Totem of the Maelstrom, Balance Druid reworked; Official Nov 23: Destruction Intensity works on Incinerate, Feralheart 4-piece gives 4 Energy per second for 5 sec. Official Nov 20 hotfixes: Demonology's Demonic Aegis can no longer be snapshotted into Demon Armor/Demon Skin and kept after untalenting (Corvin's build skips Aegis); dungeons can be reset and entered 5 times an hour (was 10). Official Nov 19 hotfixes: nothing for Shaman, Warlock or Feral; Skyborne riding discount fixed. Official Nov 17 hotfixes: Flurry no longer loses stacks when Windfury Totem attacks land; Upper Blackrock Spire enemy health and damage restored (much harder again); Might of Stormwind and Warchief's Blessing cancel on death; skinners can no longer skin a few creatures that aren't normally skinnable; Alterac Valley quests need level 58. Official Nov 16 hotfixes: Windfury Totem extra attacks now respect armor and have an internal cooldown, and no longer give Rage; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes crit works without a weapon; Formula: Enchant Boots - Speed (reputation) is now bind-on-pickup; Vampiric Embrace heals 10% (Priest). Official Nov 14: dungeon enemies give no XP only when the top player is more than 12 levels above them. Official Nov 13 hotfixes: Windfury Totem now procs from every melee ability's main-hand strike (Stormstrike included); Siphon Life Rank 1 can't be cast while silenced; trivial dungeon mobs give no XP to the whole party; Action Bar settings no longer reset for characters with Secondary Talents. Lost Nov 9 training refunded by mail. Official Nov 12 note: the Nov 10 Shaman changes only went live on all realms Nov 12, 1:45 PM ET. Official Nov 11 hotfixes: Flametongue Totem Rank 2 fixed; Woolen, Silk and Mageweave bags need more bolts but hold more slots; Auction House changes moved to the Nov 17 maintenance. Official Nov 10 hotfixes: Enhancement rework (Stormstrike 100% weapon damage on 8 s, Maelstrom Weapon 20% a stack with 6-10 procs a minute, Mental Dexterity 33/66/100%, imbues and Windfury Totem now stack, Rage of the Storm now Strength); Warlock demons +~15% health; Affliction Wrack now speeds up your DoTs. Icy Veins Enhancement leveling updated Nov 13 (one Maelstrom point, no Rage of the Farseer). Mobalytics Crix Warlock guide updated Nov 15-16 (Rank 1 Shadow Bolt main filler, Felhunter option, Soul Harvest 46-47) and Nov 20 (rotation rewritten: levels 1-25 and 26-60, Curse of the Elements after the DoTs, Felhunter sacrifice option, Imp/Succubus swap for Hellfire; talents and respec 26 unchanged). MythicSim Dec 7 (Best of each spec): Enh #4, Demo #12 (A → B), Aff #13 (A → B), Destro #16. voidsim Dec 7: Enh S (#1, 1,023), Demo B (was A), Destro B, Aff B. BrokenMeta Dec 5 (WoWSims engine): Enh A, Demo B, Aff B, Destro B. Forever Logs: no confirmed level-60 DPS boards.",
-   "_source": "Blizzard forum topics 2403040 (posts 11-14, Nov 16-20), 2416343 (Nov 14) and 2415068; Mobalytics Crix Nov 20; Icy Veins Enhancement leveling Nov 13; MythicSim Dec 7; voidsim Dec 7; BrokenMeta Dec 5; Forever Logs Dec 7; Blizzard hotfix post Nov 25 (Nov 23-25 sections), read Nov 30; Blizzard hotfix list (Dec 1-4 sections) and Class Tuning Incoming Dec 4-7 post, read Dec 7",
-   "_date": "Dec 7"
+   "text": "Raid logs (since Dec 9): Forever Meta, from Warcraft Logs (logs read Dec 10, refreshed Dec 13): Subtlety Rogue #1 (826), Affliction #2 (764), Enhancement #3 (753), Demonology #12 (640), Destruction #18 (551, 3 bosses only); wow.gg Barrow Deeps Dec 14: Enhancement #3, Affliction #4, Demonology #14. Raid loot changes with Monday Dec 14 hotfixes (Blizzard advised keeping drops until then). Official Dec 15 class tuning (announced Dec 12): Holy Paladin, Priest healing, Restoration Shaman (Riptide 8 s, Purification, Tidal Focus, Mana Tide) and Warrior; nothing for Enhancement, Warlock or Feral. Official Dec 11: Drain Life Ranks 1-4 +20% and Rank 5 +9%; stat elixirs last 1 hour; flasks and many elixirs need fewer herbs; Anara Chillwind softened. Official Dec 10: both raids' enemies hit 25% softer in melee, many bosses lose 10-25% health; Warsong Gulch flag 180 honor. Official Dec 9: Warchief's Blessing and Might of Stormwind reach all six capitals but no longer Durotar, the Barrens, Elwynn, Westfall or Redridge. Official Dec 8: Warlock and Hunter pets +25% health, pet auto attacks -20% (bug fix), Health Funnel and Healthstones +25%; Touch of the Grave 4% damage (was 5%), heals 25% more; Craftsman's Writs one-time with more reputation and gold. Official Dec 7 (now in the hotfix list): Maelstrom Weapon adds 1/3/5/7/9% spell hit and 3/6/9/12/15% Lightning Bolt damage per stack; Bear more dodge, armor and Lacerate damage, lower Maul, Lacerate and Primal Bite threat; Righteous Fury 80%; dungeon BoP loot only for players present at the kill. Official Dec 1 and 3 hotfixes: 15 health per Stamina, food and drink +25%, outdoor enemies +20% damage and 50+ dungeons +10%; Windfury Totem attack power fixed; Succubus spell crit, Demonic Sacrifice at login and Demonic Aegis armor fixes. Sims and tier lists (read Dec 14): MythicSim Dec 10 Tier 1 BiS: Enh #5, Demo #11 (A), Aff #14, Destro #17. voidsim Dec 14: Enh S #1, Demo B, Aff B. BrokenMeta Dec 11: Enh A #4, Aff B #10, Demo B #11. Wowhead Dec 9: Enh S (was A), Demo A (was S), Destro B (was S), Aff A. Icy Veins Enhancement leveling updated Dec 7 (Anticipation, Improved Reincarnation, Convection swaps). Crix Warlock guide re-dated Dec 13 (talents unchanged).",
+   "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026 ; https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984 ; https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever ; https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list ; https://brokenmeta.gg/en/wow-forever/tier-list/ ; https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+   "_date": "2026-12-14"
   },
   "meta_links": [
    {
-    "title": "MythicSim tier list (Dec 7 snapshot, 'Best of each spec' view)",
+    "title": "MythicSim tier list (Dec 10, Tier 1 BiS board; Pre-BiS on each card)",
     "site": "mythicsim.com",
-    "date": "Dec 7",
+    "date": "Dec 10",
     "href": "https://mythicsim.com/wow-forever/tier-list",
     "_source": "mythicsim.com",
-    "_date": "Dec 7"
+    "_date": "Dec 10 (read Dec 14)"
    },
    {
-    "title": "BrokenMeta tier list (Dec 5, WoWSims Forever engine, Pre-BiS)",
+    "title": "BrokenMeta tier list (Dec 11, WoWSims Forever engine, Pre-BiS)",
     "site": "brokenmeta.gg",
-    "date": "Dec 5",
+    "date": "Dec 11",
     "href": "https://brokenmeta.gg/en/wow-forever/tier-list/",
     "_source": "brokenmeta.gg",
-    "_date": "Dec 5 (read Dec 7)"
+    "_date": "Dec 11 (read Dec 14)"
    },
    {
-    "title": "voidsim.io tier list (Dec 7, engine c3d3e47)",
+    "title": "voidsim.io tier list (Dec 14, engine 434b494)",
     "site": "voidsim.io",
-    "date": "Dec 7",
+    "date": "Dec 14",
     "href": "https://voidsim.io/forever/tier-list",
     "_source": "voidsim.io",
-    "_date": "Dec 7 (read Dec 7)"
+    "_date": "Dec 14 (read Dec 14)"
    },
    {
     "title": "CoGM DPS tier list",
@@ -23477,12 +23490,12 @@
     "_date": null
    },
    {
-    "title": "Wowhead DPS rankings (level 60, Nov 3)",
+    "title": "Wowhead DPS rankings (level 60, Dec 9)",
     "site": "wowhead.com",
     "href": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
     "_source": "wowhead.com",
-    "_date": "Nov 3",
-    "date": "Nov 3"
+    "_date": "Dec 9 (read Dec 14)",
+    "date": "Dec 9"
    },
    {
     "title": "Enhancement raid concern",
@@ -23492,11 +23505,27 @@
     "_date": null
    },
    {
-    "title": "Forever Logs (live DPS boards after launch)",
+    "title": "Forever Logs (live boards; page not readable by the bot on Dec 14)",
     "site": "foreverlogs.gg",
     "href": "https://foreverlogs.gg/rankings",
     "_source": "foreverlogs.gg",
-    "_date": null
+    "_date": "2026-12-14"
+   },
+   {
+    "title": "Forever Meta: raid DPS from Warcraft Logs (all raids, boss by boss)",
+    "site": "forevermeta.gg",
+    "date": "Dec 13",
+    "href": "https://forevermeta.gg/performance/",
+    "_source": "forevermeta.gg",
+    "_date": "logs read Dec 10, refreshed Dec 13 (read Dec 14)"
+   },
+   {
+    "title": "wow.gg WoW Forever raid tier list (Warcraft Logs averages)",
+    "site": "wow.gg",
+    "date": "Dec 14",
+    "href": "https://wow.gg/meta/forever",
+    "_source": "wow.gg",
+    "_date": "Dec 14 (read Dec 14)"
    }
   ],
   "feed_racials_left": [
@@ -23534,9 +23563,9 @@
   "feed_racials_right": [
    {
     "label": "Undead · Touch of the Grave",
-    "value": "15 s internal cooldown (was 25); now triggers as often as intended (Nov 2 notes)",
-    "_source": null,
-    "_date": null
+    "value": "15 s internal cooldown (was 25); now triggers as often as intended (Nov 2 notes). Dec 8: damage 4% of max health (was 5%), heals 25% more (Official)",
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+    "_date": "2026-12-14"
    },
    {
     "label": "Undead · Cannibalize",
@@ -23576,6 +23605,66 @@
    }
   ],
   "feed_rows": [
+   {
+    "lead": "Dec 14",
+    "title": "First level-60 raid logs: Affliction #2 and Enhancement #3; Demonology #12",
+    "detail": "Raids opened Dec 9, so live logs now outrank sims and tier lists for what tops the DPS boards (meta caption updated; 'Pre-launch only' dropped). Forever Meta, from Warcraft Logs (median of each spec's top 50 parses per boss, 22,934 parses, 15 bosses; logs read Dec 10, page refreshed Dec 13): Subtlety Rogue #1 826 DPS, Affliction Warlock #2 764, Enhancement Shaman #3 753, Fury #4, Demonology #12 640, Elemental #14 627, Feral (Cat) #15 619, Destruction #18 551 (3 bosses). wow.gg Barrow Deeps (Dec 14, Warcraft Logs averages): Subtlety, Assassination, Enhancement #3, Affliction #4, Demonology #14. Hypewire (Dec 11 share of top 300 parses) agrees Enhancement and Affliction are the next most common after Subtlety. Corvin: Demonology (his plan) logs mid-pack while Affliction is near the top; the guild Warlock spot is not in danger either way. Zanjiro: Enhancement is a top-3 raid spec. Forever Logs (foreverlogs.gg) itself could not be read (script app; API 403). Early sample, one lockout; Blizzard changes raid loot Dec 14.",
+    "meta": "Forever Meta (refreshed Dec 13), wow.gg (Dec 14), Hypewire (Dec 12), read Dec 14",
+    "status": {
+     "label": "Unofficial",
+     "tone": "warning"
+    },
+    "_source": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever ; https://hypewire.fyi/wow-forever/best-dps-spec-wow-forever-raids/",
+    "_date": "2026-12-14"
+   },
+   {
+    "lead": "Dec 7-11",
+    "title": "Official hotfixes Dec 7-11: Dec 7 tuning confirmed live, Warlock pets and Healthstones +25%, Drain Life buff, Touch of the Grave, elixirs last 1 hour",
+    "detail": "Blizzard's hotfix list (article now titled Dec 11, read Dec 14). Dec 7: the Dec 4 class tuning is live (Maelstrom Weapon spell hit and Lightning Bolt damage; Bear Natural Reaction, Thick Hide, Lacerate damage and lower Maul, Lacerate and Primal Bite threat; Righteous Fury 80%, Seal of Fury absorb 100%, Improved Righteous Fury 4/8/12%); dungeon Bind-on-Pickup loot only for players present at the kill. Dec 8: Warlock and Hunter pets +25% base health and health scaling, pet auto attacks -20% (bug fix), Health Funnel +25%, every Healthstone +25%; Warlocks and Paladins missing Apprentice Riding get it by mounting the class mount; Undead Touch of the Grave deals 4% of max health (was 5%) and heals 25% more (Corvin, Osric); Craftsman's Writs one-time with more reputation and gold. Dec 9: Warchief's Blessing, Might of Stormwind and Rallying Cry reach all six capitals; the first two no longer cover Durotar, the Barrens, Elwynn, Westfall or Redridge. Dec 10: raid enemies hit 25% softer in melee and many bosses lose health. Dec 11: Drain Life Ranks 1-4 +20%, Rank 5 +9%, Rank 6 unchanged (Corvin and Drazhul while leveling); stat elixirs that lasted 30 min last 1 hour; flasks and many elixirs need fewer herbs (consumables notes updated). Nothing for Feral beyond Dec 7.",
+    "meta": "Blizzard WoW: Forever hotfix list (Dec 7, 8, 9, 10, 11 sections), read Dec 14; 1mw build 71346 diff",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026 ; https://1mw.io/en/news/patch-notes",
+    "_date": "2026-12-14"
+   },
+   {
+    "lead": "Dec 12",
+    "title": "Official: Dec 15 class tuning is for healers and Warriors; nothing for Enhancement, Warlock or Feral",
+    "detail": "Kaivax, Blizzard forums, Dec 12: with the Dec 15 maintenance (Dec 16 in Europe) Holy Paladin (Holy Shock, Oath of Light, Infusion of Light, Illumination, Light's Vigil), Priest healing (Soul Warding, Penance, Power Infusion) and Restoration Shaman (Riptide 8 s cooldown and 20% spell power per tick, Purification faster casts, Tidal Focus 2/4/6/8/10%, Mana Tide +25%) get buffs, and Warriors get Spearing Strike, Mortal Strike 150%, Enrage and Iron Will changes. Zanjiro's Tidal Focus points (Icy Veins order) get the bigger healing-mana discount; no Enhancement, Warlock or Druid line. Announced, Blizzard will confirm in the hotfix post.",
+    "meta": "Blizzard forums (Kaivax, Dec 12), read Dec 14",
+    "status": {
+     "label": "Official",
+     "tone": "success"
+    },
+    "_source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+    "_date": "2026-12-14"
+   },
+   {
+    "lead": "Dec 7",
+    "title": "Zanjiro: Icy Veins Enhancement leveling order changed (Anticipation, Improved Reincarnation, Convection)",
+    "detail": "Icy Veins updated its Enhancement leveling guide Dec 7 for the Maelstrom Weapon hotfix (calculator now client 71309, read Dec 14). Three swaps: Anticipation 21-23 (was Elemental Weapons), Improved Reincarnation 44-45 (was Totemic Focus), Convection 47-51 (was Concussion). Everything else is the same: one Maelstrom point at 43, Water Shield 46, Elemental Focus 57, Flurry 5/5 at 58-60, ends 11/29/11. New in the text: if your mana is fine, skip Water Shield and take Maelstrom Weapon 5/5 plus Rage of the Farseer. Zanjiro is 41, so his next changes are Improved Reincarnation at 44-45 and Convection at 47; the 21-23 points are already spent (Elemental Weapons on his old plan). The planner follows the new order. Nicktew (Dec 4) unchanged.",
+    "meta": "Icy Veins Enhancement Shaman leveling (updated Dec 7), read Dec 14",
+    "status": {
+     "label": "Unofficial, single source",
+     "tone": "warning"
+    },
+    "_source": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
+    "_date": "2026-12-14"
+   },
+   {
+    "lead": "Dec 9-14",
+    "title": "Tier lists: Wowhead moves Enhancement to S and Demonology to A; sims steady",
+    "detail": "Wowhead DPS tier list (Riyani, updated Dec 9, read Dec 14): Enhancement A → S (#2), Demonology S → A (#12), Destruction S → B (#16), Affliction A (#9), Elemental C → B (#19); Subtlety Rogue #1. MythicSim Dec 10 (engine dcb8ea2) now shows Tier 1 BiS gear by default: Enhancement #5 (1,131; Pre-BiS 1,095), Feral #7, Demonology #11 and tier A (1,035; Pre-BiS 972, was 988), Affliction #14, Destruction #17, Elemental #20; the move to A is the gear switch. voidsim Dec 14 (engine 434b494): Enhancement S #1 1,046, Demonology B 868, Affliction B 780. BrokenMeta Dec 11: Enhancement A #6 → #4 (1,055), Affliction B #10, Demonology B #11. LFCarry (Dec 2) and CoGM unchanged. Kestrik: Feral A on Wowhead (#5), #7 on MythicSim, Bear #1 tank TPS on MythicSim and voidsim.",
+    "meta": "Wowhead (Dec 9), MythicSim (Dec 10), BrokenMeta (Dec 11), voidsim (Dec 14), read Dec 14",
+    "status": {
+     "label": "Sim, pre-launch",
+     "tone": "warning"
+    },
+    "_source": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings ; https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list ; https://brokenmeta.gg/en/wow-forever/tier-list/",
+    "_date": "2026-12-14"
+   },
    {
     "lead": "Dec 4",
     "title": "Official class tuning for Dec 4 and 7: Enhancement Maelstrom Weapon buff, Bear threat down and survivability up",
@@ -24886,9 +24975,9 @@
     "_date": "2026-11-10"
    },
    {
-    "text": "Shaman - Enhancement (lines 187 and 191-202): Maelstrom Weapon 5/5 then Rage of the Farseer for 31-41 points. Icy Veins' Nov 13 build takes one Maelstrom point (43), no Rage of the Farseer, and goes Restoration (Mindfulness, Totemic Focus, Water Shield 46) then Elemental (Elemental Focus 57). Vault notes not edited.",
+    "text": "Shaman - Enhancement (lines 187 and 191-202): Maelstrom Weapon 5/5 then Rage of the Farseer for 31-41 points. Icy Veins' build (Nov 13, updated Dec 7) takes one Maelstrom point (43), no Rage of the Farseer, and goes Restoration (Mindfulness, Improved Reincarnation 44-45, Water Shield 46) then Elemental (Convection 47-51, Elemental Focus 57). Vault notes not edited.",
     "_source": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
-    "_date": "2026-11-14"
+    "_date": "2026-12-14"
    },
    {
     "text": "Druid - Feral (The plate: Bear and Cat Shift+5; Macros: 'Primal Bite and Berserk'): Berserk was removed on Nov 2 (official), so those slots have no Berserk. Same note's 'Lacerate when learned': Lacerate is a Feral talent from 25, not trained at 42 (Nov 2 notes, official).",
@@ -24985,9 +25074,9 @@
     "_date": "2026-11-29"
    },
    {
-    "text": "Icy Veins updated the leveling guide Nov 13 for the post-launch hotfixes: one point in Maelstrom Weapon (43), no Rage of the Farseer, Water Shield 46, Totemic Focus 44-45, Elemental Focus 57, Flurry 5/5 last (58-60); ends 11/29/11. Rotation: Windfury Weapon always from 30, Water Shield between pulls, Lesser Healing Wave when in danger. Unofficial, single source. Page last updated Nov 21 (dungeons and gear); Windfury Weapon always from 30 was re-read Nov 29 and is unchanged.",
+    "text": "Icy Veins updated the leveling guide Dec 7 for the Maelstrom Weapon hotfix: Anticipation 21-23 (was Elemental Weapons), Improved Reincarnation 44-45 (was Totemic Focus), Convection 47-51 (was Concussion); still one point in Maelstrom Weapon (43), no Rage of the Farseer, Water Shield 46, Elemental Focus 57, Flurry 5/5 last (58-60); ends 11/29/11. New option in the text: if mana is fine, skip Water Shield and take Maelstrom Weapon 5/5 plus Rage of the Farseer. Rotation: Windfury Weapon always from 30, Water Shield between pulls, Lesser Healing Wave when in danger. Unofficial, single source.",
     "_source": "https://www.icy-veins.com/wow-forever/enhancement-shaman-leveling",
-    "_date": "Nov 13 (page updated Nov 21; Windfury line re-read Nov 29)"
+    "_date": "Dec 7 (calculator read Dec 14)"
    },
    {
     "text": "Official Nov 10 hotfix (live): Stormstrike 100% weapon damage on 8 s, Mental Dexterity 33/66/100% of Intellect, Maelstrom Weapon 20% a stack at every rank with 6-10 procs a minute, imbues and Windfury Totem now stack. Official Nov 16 hotfix: Windfury Totem extra attacks now respect armor and have an internal cooldown; Maelstrom Weapon can no longer benefit two casts; Thundering Strikes now grants its crit without a weapon equipped. Official Nov 17 hotfix: Flurry no longer loses stacks when Windfury Totem attacks land. The Nov 25 official post had no further Windfury change (only a Maelstrom + Clearcasting Chain Lightning fix, not relevant at 33). Collect Strength and Attack Power gear; Intellect is worth less as Attack Power now.",
@@ -25309,20 +25398,21 @@
   }
  },
  "_meta": {
-  "version": 80,
-  "generated_at": "2026-12-07T12:42-05:00",
-  "source": "WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
-  "notes_commit": "c736213",
-  "notes": "Dec 7: consumables levels and lead set to the game-sync page levels (Corvin 20, Zanjiro 41, Kestrik 40 last confirmed, Drazhul 33, Osric 24), captions.consumables added, stale 'page does not draw this' lead fixed, until_level documented as inclusive in this key. Totemic Call / Recall macro code kept exactly as v79 (commit 28e5aea); spellbook numbers added to does and src only. Previous note: Dec 7: new top-level consumables section (food, drink, potions, elixirs, flasks, scrolls, oils and stones, healthstones, bandages) for Corvin, Zanjiro, Kestrik, Drazhul and Osric, with how to obtain each item. Added as a new key shaped like watch; no existing key changed. The page does not draw it yet (site code request sent with this publish). Previous note: Dec 7: rotation and macro refresh for all five characters. Re-validated Nov 21 and Nov 28 pending macros against live v76 (Totemic Call, Purge mouseover, Life Tap tooltip, and Rank 1 Shadow Bolt already published). Added Frenzied Regeneration macro, split Kestrik cleanse at 26, dropped the dead pre-20 Felhunter branch, fixed stale Wrack 10% text and bear threat tips, and restamped Dec 4-7 tuning as still unlisted on the official hotfix page as of late morning ET."
+  "version": 81,
+  "generated_at": "2026-12-14T09:09-05:00",
+  "source": "WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+  "notes_commit": "9732c9c",
+  "notes": "Dec 14 weekly: first level-60 raid logs on the meta board (Affliction #2, Enhancement #3, Demonology #12), Icy Veins Enhancement order swaps (Anticipation, Improved Reincarnation, Convection), Dec 7 tuning confirmed live, Dec 8-11 hotfixes, Wowhead tier moves."
  },
  "captions": {
-  "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Nov 13: one Maelstrom point, no Rage of the Farseer, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
+  "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Dec 7: one Maelstrom point, no Rage of the Farseer, Anticipation 21-23, Improved Reincarnation 44-45, Convection 47-51, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
   "macros": "Corvin: Mobalytics macros added or matched Nov 10 (Searing Pain + pet from 26, Succubus summon key, Fel Domination resummon, Imp sacrifice at 41, Torment + attack). Zanjiro: level-aware manual macros reviewed against Nicktew; Rank1 kick separate from damage. Nov 29: F1 defaults to Windfury Weapon, Purge mouseover, optional Windfury Totem click; Totemic Recall and Totemic Call are both in the level-34 spellbook (29 Nov 2026 screenshot); Recall keeps its macro, no Call macro added. Native triggers are banks, not keyboard modifiers. Troll Berserking macro added Nov 10. Kestrik: form, heal and travel macros from your Druid - Feral note (Nov 16), not run in game yet.",
   "naga": "Corvin: plates follow the Mobalytics leveling rotation (Brand button from 26, Fel Domination 28, no Wrack). Zanjiro: learned-skill level20 options corrected; Icy Veins rotation (Nov 13 update, re-read Nov 29) drives auto layout, Nicktew alternative documented. The drawn plate is the auto.pool in rotation order (not the NAGA12.buttons map); Chain Lightning (32) is in that pool. Windfury Totem stays in presets, not on a Naga button. Jason's Training pane, 29 Nov 2026, shows him at 34 (card level is game-sync). No controller UI added. Nov 10: plate buttons follow each rotation's priority order at every level. Kestrik: fixed plates per form (Cat, Bear, Caster) from your Druid - Feral note; same job on the same button in every form.",
   "rotations": "Corvin: Mobalytics (Crix, Nov 10; Nov 15 update adds the Rank 1 Shadow Bolt filler and the Felhunter option; Nov 16: Rank 1 is his main filler, max rank on dungeon bosses and elites) leveling rotation, Affliction-style to 25 and Demonic Brand Demonology from the 26 respec; Icy Veins rotations kept in the data as reference. Zanjiro: Icy Veins rotation (updated Nov 13, page updated Nov 21, re-read Nov 29: Windfury Weapon always from 30, Windfury Totem in the Air presets from 32, Water Shield between pulls, no Rage of the Farseer) with Nicktew level20/25+ and dungeon alternatives in notes; Chain Lightning is in the drawn auto.pool from 32; learned ranks/talents require checking. Kestrik: Feral leveling from Method (Birra, Nov 14) and Warcraft Tavern; one rotation per form.",
   "path": "Mobalytics (Crix, plan since Nov 10, respec at 26 unchanged; Nov 15 talent change moves 2 points into Soul Harvest at 46-47): your 4 Suppression points stay, Affliction-style talents to 25, then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). Unofficial, single source. Previous Icy Veins plan kept as a reference build.",
   "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first.",
-  "consumables": "Food, drink, potions, elixirs, flasks, oils and bandages for each character at this level, plus where to get them and what comes next."
+  "consumables": "Food, drink, potions, elixirs, flasks, oils and bandages for each character at this level, plus where to get them and what comes next.",
+  "meta": "Level-60 raid logs exist since raids opened Dec 9: live logs (Warcraft Logs, via Forever Meta and wow.gg) now outrank sims and tier lists for what tops the DPS boards. Logs: Affliction #2, Enhancement #3, Demonology #12. The table below is sims and tier lists, each with its date."
  },
  "captions_D": {
   "path": "Mobalytics (Crix), the same plan as Corvin: the guide's pre-26 order as written (Improved Corruption, Suppression, Unholy Power, Demonic Energies), then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). At 21 you have Affliction 6 / Demonology 6 (screenshot, Nov 21). Unofficial, single source.",
@@ -25332,16 +25422,16 @@
   "macros": "Drazhul: the shared warlock macros (Mobalytics, Nov 10: Searing Pain + pet from 26, Succubus summon, Fel Domination resummon, Imp sacrifice at 41, Torment + attack) plus your Orc Blood Fury macro."
  },
  "gold": {
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-14",
   "title": "Horde gold farms",
   "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch. Since Dec 1 (Official) outdoor enemies deal 20% more damage, and players have about 25% more health while leveling.",
   "watch": "On each weekly Monday meta watch, re-read the official Forever hotfix post and the ConquestCapped gold-farming guide. Replace or demote a farm if it is officially hotfixed, or if two independent sources agree a better Horde spot has taken its place. Keep conflicting figures, each with its source and date.",
   "sell_rules": [
    {
     "rule": "Sell trade materials on the Auction House in small stacks. Vendor greys and vendor-trash.",
-    "detail": "Leather, Giant Eggs, elemental essences, warrior charms, cloth, herbs and ore go on the AH. ConquestCapped (updated 28 Nov 2026) says to sell Giant Eggs 20 at a time; dumping 200 crashes the price. Official Nov 10: the minimum AH deposit is 1 copper (was 1 silver), so listing a small stack is cheap. AH prices vary by realm and faction: check your own house before you list.",
-    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/ ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6",
-    "_date": "2026-11-30",
+    "detail": "Leather, Giant Eggs, elemental essences, warrior charms, cloth, herbs and ore go on the AH. ConquestCapped (updated 28 Nov 2026) says to sell Giant Eggs 20 at a time; dumping 200 crashes the price. Official Nov 10: the minimum AH deposit is 1 copper (was 1 silver), so listing a small stack is cheap. AH prices vary by realm and faction: check your own house before you list. Official Dec 11: flasks and many elixirs now need fewer high-level herbs, and Damaged Undermine Supply Crates give more raid herbs (and no longer Devilsaur Leather, Raw Winter Squid, Stonescale Eel or Huge Emerald), so high-level herb demand per craft is lower; no price was read for this, so check your house before holding herbs.",
+    "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/ ; https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-10-2026/2403040/6 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+    "_date": "2026-12-14",
     "_tag": "Unofficial (what to list); Official (deposit)"
    },
    {
@@ -25471,16 +25561,16 @@
      {
       "name": "Heavy Leather",
       "sell": "AH, not vendor",
-      "why": "Vendors pay 1s 50c each (confirmed in Forever). warcraftmaps Horde prices labeled 'this hour' when read 30 Nov 2026: PvP listed 3s 76c / median 3s 85c; Normal listed 2s 80c / median 4s 20c; Roleplay PvP median 8s 40c. All of those beat the vendor. Recheck your own house; if the AH ever falls to 1s 50c, vendor instead.",
+      "why": "Vendors pay 1s 50c each (confirmed in Forever). warcraftmaps Horde prices labeled 'this hour' when read 30 Nov 2026: PvP listed 3s 76c / median 3s 85c; Normal listed 2s 80c / median 4s 20c; Roleplay PvP median 8s 40c. All of those beat the vendor. Recheck your own house; if the AH ever falls to 1s 50c, vendor instead. warcraftmaps, read 14 Dec 2026: about 3s 48c on the auction house (middle of 24 houses that hour), vendor 1s 50c. Still AH.",
       "_source": "https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming",
-      "_date": "2026-11-30",
+      "_date": "2026-12-14",
       "_tag": "Unofficial (AH figures); vendor 1s 50c from the same item page"
      }
     ],
-    "gph": "not published",
+    "gph": "About 9 gold an hour (warcraftmaps estimate for the Battle Ring area Jungle Stalkers, Cold Eye Basilisks and Young Jungle Stalkers, levels 36-41, about 70 skins an hour, priced from auction houses the hour it was read). Unofficial, single source.",
     "gph_source": "https://warcraftmaps.com/gold/heavy-leather",
-    "gph_date": "2026-11-30",
-    "gph_note": "warcraftmaps (updated 17 Nov 2026, read 30 Nov) says it has no recorded gold-per-hour for Heavy Leather routes yet. wow-professions does not publish a g/h either. Do not invent one.",
+    "gph_date": "2026-12-14",
+    "gph_note": "warcraftmaps (item page updated 3 Dec 2026, data 4 Dec, read 14 Dec) now publishes estimates: Badlands Dustbowl (Ridge Huntress, Ridge Stalker, Elder Crag Coyote, 36-40) about 12g 61s an hour, Badlands Apocryphan's Rest about 10g 92s, STV Battle Ring about 9g 9s. Single source, Classic spawn data, prices move hourly; Badlands is not added as a separate farm until a second source agrees. Earlier (30 Nov) it published no figure.",
     "fits": [
      {
       "who": "K",
@@ -25885,8 +25975,8 @@
     "_tag": "Unofficial, single source (metabot, wowgoldfarms); Unofficial (ConquestCapped)"
    }
   ],
-  "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming ; https://wowforever.vi.ki/gold-guide",
-  "_date": "2026-12-07",
+  "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming ; https://wowforever.vi.ki/gold-guide ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+  "_date": "2026-12-14",
   "gathering": {
    "for": "P",
    "title": "Mining + Herbalism (Osric)",
@@ -25968,7 +26058,9 @@
     },
     {
      "rule": "Waylaid Crates: sell them unfilled on the AH, or fill them with 20 ore or herbs.",
-     "detail": "Crates drop from world mobs and dungeons. Unfilled crates aren't soulbound. Bundles of 20 (for example 20 Copper or Tin Ore) sell to players who want Merchant's Favor."
+     "detail": "Crates drop from world mobs and dungeons. Unfilled crates aren't soulbound. Bundles of 20 (for example 20 Copper or Tin Ore) sell to players who want Merchant's Favor. Official Dec 8: Craftsman's Writs are now one-time quests (were daily) with more reputation and gold (Journeyman up to 1g, Expert up to 2g 50s from level 20, Artisan up to 6g from 35), writs drop slightly more often than crates, and two new one-time quests (You're Hired!, Special Deliveries) give 3,000 and 4,000 reputation.",
+     "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+     "_date": "2026-12-14"
     },
     {
      "rule": "Rare herbs have a ceiling.",
@@ -26021,7 +26113,7 @@
   "title": "Osric Palebrand · Protection Paladin",
   "lead": "Undead Prot Paladin, level 23, Horde, Mining + Herbalism for gold. Primary guide: Wowhead Prot leveling (0/32/19: Ret first for Pursuit of Justice, then Protection to Holy Shield and Shieldsworn). Icy Veins (0/35/16 by the same path) and Mobalytics Whiter (12/32/7, tank-first) are references.",
   "status": {
-   "text": "Rotation rechecked Dec 7. Icy Veins Protection Paladin rotation page and Wowhead reader (r.jina.ai) both refused a fresh full read this run (Icy Veins 403; r.jina.ai 401). The press order above still matches the last good reads (Icy Veins Nov 27; Wowhead excerpts plus the Dec 6 video notes). Announced Dec 4-7 Paladin numbers are in osric.tuning and on the pre-pull list; they are not confirmed in the official hotfix list as of late morning ET Dec 7.",
+   "text": "Rotation rechecked Dec 7. Icy Veins Protection Paladin rotation page and Wowhead reader (r.jina.ai) both refused a fresh full read this run (Icy Veins 403; r.jina.ai 401). The press order above still matches the last good reads (Icy Veins Nov 27; Wowhead excerpts plus the Dec 6 video notes). The Dec 4-7 Paladin numbers in osric.tuning and on the pre-pull list are live: Blizzard's hotfix list carries them in its Dec 7 section (read Dec 14).",
    "_tag": "Read gap; announced tuning not yet in the hotfix list",
    "_date": "2026-12-07"
   },
@@ -26344,7 +26436,7 @@
     "Seal of Fury up (30 s). With a shield, every swing also gives an absorb.",
     "Aura: Retribution Aura (16) while leveling, Devotion if another Paladin runs Retribution.",
     "Blessing of Kings on yourself (20, lasts 1 hour). Use Blessing of Wisdom instead while mana is tight, then swap back to Kings (Paladin overview video, unofficial; foreverdb and Mobalytics still default Kings).",
-    "Announced Dec 4-7 (re-checked late morning ET Dec 7: still not in the official hotfix list; Hunter is the only Dec 4 class line there): Righteous Fury threat bonus 80% (was 33%), Seal of Fury absorb 100% of its damage (was 50%), and Seal of Fury, Judgement of Fury and Holy Shield damage about 18% lower. Keep Righteous Fury and Seal of Fury; the press order does not change."
+    "Official, live Dec 7 (Blizzard hotfix list, read Dec 14): Righteous Fury threat bonus 80% (was 33%), Seal of Fury absorb 100% of its damage (was 50%), and Seal of Fury, Judgement of Fury and Holy Shield damage about 18% lower. Keep Righteous Fury and Seal of Fury; the press order does not change."
    ],
    "solo_single": [
     "Judgement on cooldown. It's off the GCD and doesn't consume the seal, so press it with Holy Strike.",
@@ -26972,10 +27064,10 @@
   "tuning": [
    {
     "text": "Righteous Fury threat bonus 33% to 80%. Seal of Fury, Judgement of Fury and Holy Shield damage about -18%. Seal of Fury absorb 50% to 100% of its damage. Improved Righteous Fury 3/6/9% to 4/8/12% damage reduction. Holy Shock heal +20%, Oath of Light +50% (Holy).",
-    "status": "Announced Dec 4 for 'today and Monday Dec 7'. Re-checked Dec 7 late morning ET: Blizzard's hotfix list still ends at Dec 4 (Hunter only), and the article's dateModified is still Dec 5, so not confirmed live. Datamine (Unofficial): 1mw's Dec 5 hotfix diff already shows Righteous Fury 80%, Improved Righteous Fury 12%, Holy Shield 62 per block and Seal of Fury 29 damage with a 100% absorb in the game data. Treat as landing; confirm in the hotfix list.",
-    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes",
-    "_date": "2026-12-07",
-    "_tag": "Official, announced, not yet in the hotfix list; in hotfix data per datamine (Unofficial)"
+    "status": "Live since Dec 7: Blizzard's hotfix list (article now titled Dec 11) carries every line above in its Dec 7 section, read Dec 14. 1mw's Dec 5 hotfix diff (datamine) had already shown the same numbers.",
+    "_source": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026 ; https://1mw.io/en/news/patch-notes ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+    "_date": "2026-12-14",
+    "_tag": "Official (live Dec 7)"
    },
    {
     "text": "Dec 3 (live): Eye for an Eye fixes, and Sanctified Judgement no longer over-returns mana with Benediction.",
@@ -27420,7 +27512,7 @@
     {
      "name": "Touch of the Grave",
      "type": "proc",
-     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Osric's card (same racial) gives a 20% chance to drain, at most once every 15 s, from Mobalytics; those numbers are unofficial. GameMaps Forever racial passives: 1260201 is the Warlock/Priest/Mage version, a 30% chance to drain Health from the target, up to 5% of your maximum Health; 1260189 is the Warrior/Paladin/Rogue version at 20%. Those are always-on passives, not a proc buff. No lasting buff on you or debuff on the target was confirmed in ForeverDB or GameMaps this run, so this row is a list row.",
+     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Osric's card (same racial) gives a 20% chance to drain, at most once every 15 s, from Mobalytics; those numbers are unofficial. GameMaps Forever racial passives: 1260201 is the Warlock/Priest/Mage version, a 30% chance to drain Health from the target, up to 5% of your maximum Health; 1260189 is the Warrior/Paladin/Rogue version at 20%. Those are always-on passives, not a proc buff. No lasting buff on you or debuff on the target was confirmed in ForeverDB or GameMaps this run, so this row is a list row. Official Dec 8: damage now 4% of your max health (was 5%), healing 25% more, to match the Dec 1 Stamina change.",
      "action": "No button. Do not expect it to proc on rooted or crowd-controlled targets.",
      "from_level": 1,
      "icon": "spell_shadow_lifedrain",
@@ -28133,7 +28225,7 @@
     {
      "name": "Righteous Fury",
      "type": "buff",
-     "why": "From 10, 30 min. Tanks keep it up, and solo too with Improved Righteous Fury (later on the Wowhead path). The current live bonus is in the feed as 33% threat plus 90% more from Holy, with a Dec 4-7 change to 80% announced; still not in Blizzard's hotfix list on Dec 7 about 9 AM ET, though 1mw's Dec 5 hotfix diff (datamine, Unofficial) already shows 80%.",
+     "why": "From 10, 30 min. Tanks keep it up, and solo too with Improved Righteous Fury (later on the Wowhead path). The bonus was 33% threat plus 90% more from Holy; since Dec 7 (Official, in Blizzard's hotfix list, read Dec 14) the bonus is 80%.",
      "action": "Check it before every pull. Recast if it is missing. Ctrl-press the Seal of Fury macro.",
      "from_level": 10,
      "icon": "spell_holy_sealoffury",
@@ -28211,7 +28303,7 @@
     {
      "name": "Touch of the Grave",
      "type": "proc",
-     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Mobalytics: 20% chance to drain, at most once every 15 s (unofficial numbers).",
+     "why": "Undead racial. Official Dec 1: it no longer fires on targets in breakable crowd control or roots. Mobalytics: 20% chance to drain, at most once every 15 s (unofficial numbers). Official Dec 8: damage now 4% of your max health (was 5%), healing 25% more, to match the Dec 1 Stamina change.",
      "action": "No button. Do not count on it against rooted or crowd-controlled targets.",
      "from_level": 1,
      "icon": "spell_shadow_lifedrain",
@@ -28413,7 +28505,7 @@
   "title": "Food, potions, elixirs and other consumables",
   "lead": "For each character: the best food, drink, potions, elixirs, flasks, scrolls, weapon oils and stones, healthstones (warlocks) and bandages for the current level and the brackets up to 60, with where to get each one (Horde vendor and location, profession recipe and its source, drop or quest). Values are Forever client data read on ForeverDB (build 71309, Dec 5). Nothing here is invented: where a source is not listed it says unverified. The page draws this section per character. Rows follow the level on the page (game sync), not the level stored here. In this key, until_level is inclusive.",
   "_source": "https://foreverdb.net/consumables ; https://foreverdb.net/vendors ; https://foreverdb.net/professions ; https://foreverdb.net/spell/6201 ; https://foreverdb.net/spell/693 ; https://foreverdb.net/spell/2362 ; https://foreverdb.net/spell/6366 ; https://foreverdb.net/npc/12794 ; https://www.wowhead.com/forever/news/how-consumables-stack-in-wow-forever-384115 ; https://www.wowhead.com/forever/guide/consumables-elixirs-stacking-overview-guide ; https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank ; https://www.wowhead.com/forever/guide/classes/warlock/destruction/enchants-consumables-pve-dps ; https://www.wowhead.com/forever/guide/classes/shaman/enhancement/enchants-consumables-pve-dps ; https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-consumables-consumables ; https://www.icy-veins.com/wow-forever/protection-paladin-tank-pve-consumables-consumables ; https://www.method.gg/wow-forever/class-guides/protection-paladin/enchants-and-consumables ; https://conquestcapped.com/guides/wow-forever/raid-consumables/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-enhancement-shaman-enchants/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-affliction-warlock-enchants/ ; https://theforeverguides.com/classes/warlock/affliction-enchants-consumables/ ; https://www.zockify.com/forever/professions/first-aid/",
-  "_date": "2026-12-07",
+  "_date": "2026-12-14",
   "_tag": "Forever-confirmed (item effects, recipe skill and vendors read from ForeverDB client data, build 71309, Dec 5; Classic vendor data until seen in Forever); Unofficial (class picks and stacking rules from Wowhead, Icy Veins, Method, ConquestCapped, theforeverguides, read via search excerpts or page text Dec 7; Wowhead pages were not read in full because the reader site returned 401); Official tags stay with the individual facts",
   "rules": [
    {
@@ -28465,6 +28557,11 @@
     "name": "Alchemy on the roster",
     "text": "None of the five characters has Alchemy (feed CHARS). Elixirs, flasks and most potions are auction house buys; the recipe sources are listed so you can decide if one of you should take Alchemy.",
     "tag": "Compiled from the feed"
+   },
+   {
+    "name": "Dec 8 and Dec 11 hotfixes",
+    "text": "Official Dec 8: every Healthstone rank heals 25% more. Official Dec 11: stat-increase elixirs that lasted 30 minutes now last 1 hour (1-hour elixirs and short utility potions unchanged); Winterfall Firewater and Distilled Firewater last 30 minutes (was 20); the four flasks need 20 of their main herb (was 30) and 6 of the second (was 10); many elixirs and Major/Superior Mana Potion need fewer herbs. Row tooltips are from client build 71309 (Dec 5) and do not show these changes yet.",
+    "tag": "Official (Blizzard hotfix list, Dec 8 and Dec 11 sections, read Dec 14)"
    }
   ],
   "C": {
@@ -28804,7 +28901,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 5 for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 1: known automatically",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Peacebloom, 1 Empty Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Peacebloom, 1 Empty Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 1,
      "until_level": 24,
      "show": "list"
@@ -28815,7 +28912,7 @@
      "action": "Drink before a dungeon or raid: Drink to increase spell damage by up to 15. Lasts for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 120: Recipe: Lesser Arcane Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 4 Kingsblood, 1 Leaded Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 4 Kingsblood, 1 Leaded Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 25,
      "until_level": 36,
      "show": "list"
@@ -28826,7 +28923,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 20 for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 235: trainer (Rogvar (Swamp of Sorrows 48,56)), 1g",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Blindweed, 1 Goldthorn, 1 Crystal Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Blindweed, 1 Goldthorn, 1 Crystal Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 37,
      "until_level": 46,
      "show": "list"
@@ -28837,7 +28934,7 @@
      "action": "Drink before a dungeon or raid: Increases spell shadow damage by up to 40 for 30 min.",
      "why": "School elixir for a Shadow warlock. Stacks with Greater Arcane Elixir; use both from 47.",
      "how": "Alchemy 250: Recipe: Elixir of Shadow Power: sold by Algernon (Undercity 52,75), 1g",
-     "note": "Alchemy only. Reagents: 3 Ghost Mushroom, 1 Crystal Vial.",
+     "note": "Alchemy only. Reagents: 2 Ghost Mushroom (was 3 before the Official Dec 11 hotfix), 1 Crystal Vial. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 40,
      "show": "list"
     },
@@ -28847,7 +28944,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 35 for 1 hour.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 285: Recipe: Greater Arcane Elixir: rare world drop, chest or lockbox loot (no fixed source)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 3 Dreamfoil, 1 Mountain Silversage, 1 Crystal Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 2 Dreamfoil (was 3 before the Official Dec 11 hotfix), 1 Mountain Silversage, 1 Crystal Vial",
      "from_level": 47,
      "show": "list"
     },
@@ -28857,7 +28954,7 @@
      "action": "Drink: Drink to increase your Intellect by 25 and chance to critically hit by 2%. Lasts for 30 min.",
      "why": "Intellect plus 2% crit; one of the new Forever crit elixirs. The 2% crit does not stack with other crit elixirs.",
      "how": "Alchemy 280: Recipe: Elixir of the Owl: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Alchemy 280 (recipe: Apothecary Durelle). Reagents: 4 Dreamfoil, 2 Mountain Silversage, 1 Imbued Vial",
+     "note": "Alchemy 280 (recipe: Apothecary Durelle). Reagents: 3 Dreamfoil, 2 Mountain Silversage, 1 Crystal Vial (Official Dec 11: was 4 Dreamfoil and an Imbued Vial) Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -28867,7 +28964,7 @@
      "action": "Drink one before a raid night: Increases damage done by magical spells and effects by up to 150 for 2 hours. You can only have the effect of one flask at a time. This effect persists through death.",
      "why": "The caster flask: 150 spell damage for 2 hours and it stays through death. Stacks with every other category (Wowhead).",
      "how": "Alchemy 300: Recipe: Flask of Supreme Power: drops from Ras Frostwhisper (seen 12x in Forever)",
-     "note": "Flask of Distilled Wisdom (13511, +2000 maximum mana) is the mana option. Reagents Supreme Power: 30 Dreamfoil, 10 Mountain Silversage, 1 Black Lotus, 1 Crystal Vial. Recipe drops, so buy the flask at the auction house. The four new Flask of Natural * flasks (55) are Stamina plus a Hyjal-only bonus; recipes expected from the new raids (Wowhead).",
+     "note": "Flask of Distilled Wisdom (13511, +2000 maximum mana) is the mana option. Reagents Supreme Power: 20 Dreamfoil, 6 Mountain Silversage (Official Dec 11: was 30 and 10), 1 Black Lotus, 1 Crystal Vial. Recipe drops, so buy the flask at the auction house. The four new Flask of Natural * flasks (55) are Stamina plus a Hyjal-only bonus; recipes expected from the new raids (Wowhead).",
      "from_level": 50,
      "show": "list"
     },
@@ -28930,7 +29027,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 120 health.",
      "why": "Corvin makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 1 learned at level 10 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 10,
      "until_level": 21,
      "show": "list"
@@ -28941,7 +29038,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 300 health.",
      "why": "Corvin makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 2 learned at level 22 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 22,
      "until_level": 33,
      "show": "list"
@@ -28952,7 +29049,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 600 health.",
      "why": "Corvin makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 3 learned at level 34 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 34,
      "until_level": 45,
      "show": "list"
@@ -28963,7 +29060,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 960 health.",
      "why": "Corvin makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 4 learned at level 46 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 46,
      "until_level": 57,
      "show": "list"
@@ -28974,7 +29071,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 1440 health.",
      "why": "Corvin makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 5 learned at level 58 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 58,
      "show": "list"
     },
@@ -29559,7 +29656,7 @@
      "action": "Drink before a dungeon or boss: Drink to regenerate 6 mana every 5 sec. Lasts for 30 min.",
      "why": "Mana regeneration elixir. Icy Veins says keep Mageblood Elixirs handy because mana is the Enhancement problem.",
      "how": "Alchemy 75: Recipe: Lesser Mageblood Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 25,
      "until_level": 39,
      "show": "list"
@@ -29570,7 +29667,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase spell damage by up to 15. Lasts for 30 min.",
      "why": "Spell damage elixir. Wowhead and Icy Veins list Greater Arcane Elixir for Enhancement because shocks and Fire Nova scale with spell damage.",
      "how": "Alchemy 120: Recipe: Lesser Arcane Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 25,
      "until_level": 36,
      "show": "list"
@@ -29592,7 +29689,7 @@
      "action": "Drink before a dungeon or boss: Increases spell damage by up to 20 for 30 min.",
      "why": "Spell damage elixir. Wowhead and Icy Veins list Greater Arcane Elixir for Enhancement because shocks and Fire Nova scale with spell damage.",
      "how": "Alchemy 235: trainer (Rogvar (Swamp of Sorrows 48,56)), 1g",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 37,
      "until_level": 46,
      "show": "list"
@@ -29625,7 +29722,7 @@
      "action": "Drink before a dungeon or boss: Increases Agility by 25 and chance to get a critical hit by 2%. Lasts for 30 min.",
      "why": "Agility elixir ladder. Mongoose adds 2% crit at 46. Wowhead lists Greater Agility with Grizzly because Strength and Agility are different stats.",
      "how": "Alchemy 280: Recipe: Elixir of the Mongoose: drops from Jadefire Rogue (seen 5x in Forever), Legashi Rogue (seen 2x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 46,
      "show": "list"
     },
@@ -29656,7 +29753,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your Strength by 25 and chance to critically hit by 2%. Lasts for 30 min.",
      "why": "Strength elixir ladder. Grizzly also adds 2% crit at 55; the 2% crit does not stack with Mongoose.",
      "how": "Alchemy 300: Recipe: Elixir of the Grizzly: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -29666,7 +29763,7 @@
      "action": "Drink before a dungeon or boss: Drink to regenerate 20 mana every 5 sec. Lasts for 30 min.",
      "why": "Mana regeneration elixir. Icy Veins says keep Mageblood Elixirs handy because mana is the Enhancement problem.",
      "how": "Alchemy 175: Recipe: Greater Mageblood Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -29676,7 +29773,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase nature spell damage by up to 40. Lasts for 30 min.",
      "why": "School elixir for Nature damage (Icy Veins).",
      "how": "Alchemy 285: Recipe: Elixir of Nature Power: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -29686,7 +29783,7 @@
      "action": "Drink one before a raid night: Increases damage done by magical spells and effects by up to 150 for 2 hours. You can only have the effect of one flask at a time. This effect persists through death.",
      "why": "Wowhead and Icy Veins pick Flask of Supreme Power for Enhancement: 150 spell damage for 2 hours, stays through death, stacks with every other category. Flask of the Titans (13510, +1200 maximum health) is the safe option.",
      "how": "Alchemy 300: Recipe: Flask of Supreme Power: drops from Ras Frostwhisper (seen 12x in Forever)",
-     "note": "Flask recipes drop (Supreme Power: Ras Frostwhisper; Titans: General Drakkisath), so buy at the auction house. Reagents: 30 Dreamfoil, 10 Mountain Silversage, 1 Black Lotus, 1 Crystal Vial.",
+     "note": "Flask recipes drop (Supreme Power: Ras Frostwhisper; Titans: General Drakkisath), so buy at the auction house. Reagents: 20 Dreamfoil, 6 Mountain Silversage (Official Dec 11: was 30 and 10), 1 Black Lotus, 1 Crystal Vial.",
      "from_level": 50,
      "show": "list"
     },
@@ -30250,7 +30347,7 @@
      "action": "Drink before a dungeon or boss: Increases resistance to shadow by 10. If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by 8 for 3 min. Lasts for 30 min.",
      "why": "Gift of Arthas: shadow resistance and a disease on the attacker that makes it take more damage (client text).",
      "how": "Alchemy 240: Recipe: Gift of Arthas: drops from Skeletal Flayer (seen 5x in Forever), Slavering Ghoul (seen 3x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. ConquestCapped says drink it on bosses that hit in melee.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. ConquestCapped says drink it on bosses that hit in melee. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 38,
      "show": "list"
     },
@@ -30270,7 +30367,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your maximum health by 200. Lasts for 30 min.",
      "why": "Bear health ladder. Greater Fortitude at 55 is +400 maximum health.",
      "how": "Alchemy 150: Recipe: Elixir of Fortitude: drops from Kolkar Centaur (seen 9x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 45,
      "until_level": 54,
      "show": "list"
@@ -30281,7 +30378,7 @@
      "action": "Drink before a dungeon or boss: Increases Agility by 25 and chance to get a critical hit by 2%. Lasts for 30 min.",
      "why": "Cat Agility ladder. Mongoose adds 2% crit at 46.",
      "how": "Alchemy 280: Recipe: Elixir of the Mongoose: drops from Jadefire Rogue (seen 5x in Forever), Legashi Rogue (seen 2x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 46,
      "show": "list"
     },
@@ -30302,7 +30399,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your Strength by 25 and chance to critically hit by 2%. Lasts for 30 min.",
      "why": "Cat Strength ladder (Strength is Attack Power in cat form). Grizzly adds 2% crit at 55.",
      "how": "Alchemy 300: Recipe: Elixir of the Grizzly: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -30312,7 +30409,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your maximum health by 400. Lasts for 30 min.",
      "why": "Bear health ladder. Greater Fortitude at 55 is +400 maximum health.",
      "how": "Alchemy 200: Recipe: Elixir of Greater Fortitude: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -30322,7 +30419,7 @@
      "action": "Drink before a dungeon or boss: Drink to gain 400 Maximum Health and 500 Armor. Lasts for 30 min.",
      "why": "Elixir of the Phalanx: +400 maximum health and +500 armor in one slot. Icy Veins and ConquestCapped put it first in the tank kit.",
      "how": "Alchemy 250: Recipe: Elixir of the Phalanx: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -30332,7 +30429,7 @@
      "action": "Drink one before a raid night: Increases the player's maximum health by 1200 for 2 hours. You can only have the effect of one flask at a time. This effect persists through death.",
      "why": "Flask of the Titans for a bear tank: +1200 maximum health for 2 hours, stays through death. Flask of Supreme Power does not help a bear.",
      "how": "Alchemy 300: Recipe: Flask of the Titans: drops from General Drakkisath (no Forever sighting yet)",
-     "note": "Flask of Titans recipe drops from General Drakkisath, so buy at the auction house (US Horde about 35 gold on Dec 7 per timesaver.gg; unofficial). Reagents: 30 Gromsblood, 10 Stonescale Oil, 1 Black Lotus, 1 Crystal Vial.",
+     "note": "Flask of Titans recipe drops from General Drakkisath, so buy at the auction house (US Horde about 35 gold on Dec 7 per timesaver.gg; unofficial). Reagents: 20 Gromsblood, 6 Stonescale Oil (Official Dec 11: was 30 and 10), 1 Black Lotus, 1 Crystal Vial.",
      "from_level": 50,
      "show": "list"
     },
@@ -30802,7 +30899,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 5 for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 1: known automatically",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Peacebloom, 1 Empty Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Peacebloom, 1 Empty Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 1,
      "until_level": 24,
      "show": "list"
@@ -30813,7 +30910,7 @@
      "action": "Drink before a dungeon or raid: Drink to increase spell damage by up to 15. Lasts for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 120: Recipe: Lesser Arcane Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 4 Kingsblood, 1 Leaded Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 4 Kingsblood, 1 Leaded Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 25,
      "until_level": 36,
      "show": "list"
@@ -30824,7 +30921,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 20 for 30 min.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 235: trainer (Rogvar (Swamp of Sorrows 48,56)), 1g",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Blindweed, 1 Goldthorn, 1 Crystal Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 1 Blindweed, 1 Goldthorn, 1 Crystal Vial Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 37,
      "until_level": 46,
      "show": "list"
@@ -30835,7 +30932,7 @@
      "action": "Drink before a dungeon or raid: Increases spell shadow damage by up to 40 for 30 min.",
      "why": "School elixir for a Shadow warlock. Stacks with Greater Arcane Elixir; use both from 47.",
      "how": "Alchemy 250: Recipe: Elixir of Shadow Power: sold by Algernon (Undercity 52,75), 1g",
-     "note": "Alchemy only. Reagents: 3 Ghost Mushroom, 1 Crystal Vial.",
+     "note": "Alchemy only. Reagents: 2 Ghost Mushroom (was 3 before the Official Dec 11 hotfix), 1 Crystal Vial. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 40,
      "show": "list"
     },
@@ -30845,7 +30942,7 @@
      "action": "Drink before a dungeon or raid: Increases spell damage by up to 35 for 1 hour.",
      "why": "Spell damage elixir. Stacks with a school elixir like Shadow Power because they give different stats (Wowhead elixir stacking guide).",
      "how": "Alchemy 285: Recipe: Greater Arcane Elixir: rare world drop, chest or lockbox loot (no fixed source)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 3 Dreamfoil, 1 Mountain Silversage, 1 Crystal Vial",
+     "note": "Elixirs are not split into Battle and Guardian in Forever (Unofficial: Wowhead news 'How Consumables Stack'). One per stat; Alchemy only, buy at the auction house. Reagents: 2 Dreamfoil (was 3 before the Official Dec 11 hotfix), 1 Mountain Silversage, 1 Crystal Vial",
      "from_level": 47,
      "show": "list"
     },
@@ -30855,7 +30952,7 @@
      "action": "Drink: Drink to increase your Intellect by 25 and chance to critically hit by 2%. Lasts for 30 min.",
      "why": "Intellect plus 2% crit; one of the new Forever crit elixirs. The 2% crit does not stack with other crit elixirs.",
      "how": "Alchemy 280: Recipe: Elixir of the Owl: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Alchemy 280 (recipe: Apothecary Durelle). Reagents: 4 Dreamfoil, 2 Mountain Silversage, 1 Imbued Vial",
+     "note": "Alchemy 280 (recipe: Apothecary Durelle). Reagents: 3 Dreamfoil, 2 Mountain Silversage, 1 Crystal Vial (Official Dec 11: was 4 Dreamfoil and an Imbued Vial) Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -30865,7 +30962,7 @@
      "action": "Drink one before a raid night: Increases damage done by magical spells and effects by up to 150 for 2 hours. You can only have the effect of one flask at a time. This effect persists through death.",
      "why": "The caster flask: 150 spell damage for 2 hours and it stays through death. Stacks with every other category (Wowhead).",
      "how": "Alchemy 300: Recipe: Flask of Supreme Power: drops from Ras Frostwhisper (seen 12x in Forever)",
-     "note": "Flask of Distilled Wisdom (13511, +2000 maximum mana) is the mana option. Reagents Supreme Power: 30 Dreamfoil, 10 Mountain Silversage, 1 Black Lotus, 1 Crystal Vial. Recipe drops, so buy the flask at the auction house. The four new Flask of Natural * flasks (55) are Stamina plus a Hyjal-only bonus; recipes expected from the new raids (Wowhead).",
+     "note": "Flask of Distilled Wisdom (13511, +2000 maximum mana) is the mana option. Reagents Supreme Power: 20 Dreamfoil, 6 Mountain Silversage (Official Dec 11: was 30 and 10), 1 Black Lotus, 1 Crystal Vial. Recipe drops, so buy the flask at the auction house. The four new Flask of Natural * flasks (55) are Stamina plus a Hyjal-only bonus; recipes expected from the new raids (Wowhead).",
      "from_level": 50,
      "show": "list"
     },
@@ -30928,7 +31025,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 120 health.",
      "why": "Drazhul makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 1 learned at level 10 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 10,
      "until_level": 21,
      "show": "list"
@@ -30939,7 +31036,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 300 health.",
      "why": "Drazhul makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 2 learned at level 22 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 22,
      "until_level": 33,
      "show": "list"
@@ -30950,7 +31047,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 600 health.",
      "why": "Drazhul makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 3 learned at level 34 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 34,
      "until_level": 45,
      "show": "list"
@@ -30961,7 +31058,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 960 health.",
      "why": "Drazhul makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 4 learned at level 46 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 46,
      "until_level": 57,
      "show": "list"
@@ -30972,7 +31069,7 @@
      "action": "Cast Create Healthstone (needs a Soul Shard), then use the stone: restores 1440 health.",
      "why": "Drazhul makes these for free. Healthstones sit in the Runes/Gems cooldown group, separate from potions, so use both in a hard fight (Wowhead stacking table; feed note on Healthstones and First Aid potions).",
      "how": "Warlock spell Create Healthstone, rank 5 learned at level 58 (ForeverDB spell 6201: ranks at 10, 22, 34, 46, 58). Trainer or teaching item for the ranks is not itemized in ForeverDB (unverified; check your warlock trainer). The item is unique, so only one Healthstone per rank in bags; it vanishes if you are logged out for more than 15 minutes.",
-     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed).",
+     "note": "Give them to the group before a dungeon. Soul Shards come reliably only from the kill (Official Nov 2/3, per the feed). Official Dec 8: every Healthstone rank heals 25% more; the number above is the client 71309 tooltip from before that.",
      "from_level": 58,
      "show": "list"
     },
@@ -31622,7 +31719,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase spell damage by up to 15. Lasts for 30 min.",
      "why": "Spell damage for threat (Wowhead, Icy Veins, timesaver list Greater Arcane Elixir for Prot Paladin).",
      "how": "Alchemy 120: Recipe: Lesser Arcane Elixir: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 25,
      "until_level": 36,
      "show": "list"
@@ -31644,7 +31741,7 @@
      "action": "Drink before a dungeon or boss: Increases spell damage by up to 20 for 30 min.",
      "why": "Spell damage for threat (Wowhead, Icy Veins, timesaver list Greater Arcane Elixir for Prot Paladin).",
      "how": "Alchemy 235: trainer (Rogvar (Swamp of Sorrows 48,56)), 1g",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 37,
      "until_level": 46,
      "show": "list"
@@ -31655,7 +31752,7 @@
      "action": "Drink before a dungeon or boss: Increases resistance to shadow by 10. If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by 8 for 3 min. Lasts for 30 min.",
      "why": "Gift of Arthas: disease on a melee attacker that makes it take more damage (ConquestCapped drinks it on bosses that hit in melee).",
      "how": "Alchemy 240: Recipe: Gift of Arthas: drops from Skeletal Flayer (seen 5x in Forever), Slavering Ghoul (seen 3x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 38,
      "show": "list"
     },
@@ -31665,7 +31762,7 @@
      "action": "Drink before a dungeon or boss: Increases spell Holy damage by up to 40 for 30 min.",
      "why": "Elixir of Holy Power: +40 Holy damage, which adds to Holy Shield, Consecration and Judgement threat (Wowhead, Method).",
      "how": "Alchemy 250: Recipe: Elixir of Holy Power: drops from Dark Iron Slaver (seen 17x in Forever), Dark Iron Taskmaster (seen 9x in Forever), Dark Iron Watchman (seen 1x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Reagents: 3 Fire Oil, 3 Firebloom, 1 Crystal Vial.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Reagents: 3 Fire Oil, 3 Firebloom, 1 Crystal Vial. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 40,
      "show": "list"
     },
@@ -31685,7 +31782,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your maximum health by 200. Lasts for 30 min.",
      "why": "Maximum health ladder. Stamina scales with Blessing of Kings and plain health does not (Method), so use Fortitude for the cheap budget slot.",
      "how": "Alchemy 150: Recipe: Elixir of Fortitude: drops from Kolkar Centaur (seen 9x in Forever)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 45,
      "until_level": 54,
      "show": "list"
@@ -31706,7 +31803,7 @@
      "action": "Drink before a dungeon or boss: Drink to increase your maximum health by 400. Lasts for 30 min.",
      "why": "Maximum health ladder. Stamina scales with Blessing of Kings and plain health does not (Method), so use Fortitude for the cheap budget slot.",
      "how": "Alchemy 200: Recipe: Elixir of Greater Fortitude: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -31716,7 +31813,7 @@
      "action": "Drink before a dungeon or boss: Drink to gain 400 Maximum Health and 500 Armor. Lasts for 30 min.",
      "why": "Elixir of the Phalanx: +400 maximum health and +500 armor in one slot. First on Icy Veins and timesaver for tanks.",
      "how": "Alchemy 250: Recipe: Elixir of the Phalanx: sold by Apothecary Durelle (The Barrens, near The Crossroads 50,30)",
-     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house.",
+     "note": "Elixirs are not split into Battle and Guardian in Forever; you can run several that give different stats, but only the highest of the same stat counts, and the 2% crit elixirs share one crit slot (Unofficial: Wowhead 'How Consumables Stack', Icy Veins Dec 3). Alchemy only; none of your five characters has it, so buy at the auction house. Official Dec 11: stat-increase elixirs that lasted 30 min now last 1 hour (Blizzard listed no items); the 30 min above is the client 71309 tooltip, so check yours in game.",
      "from_level": 55,
      "show": "list"
     },
@@ -31726,7 +31823,7 @@
      "action": "Drink one before a raid night: Increases the player's maximum health by 1200 for 2 hours. You can only have the effect of one flask at a time. This effect persists through death.",
      "why": "Flask of the Titans: +1200 maximum health for 2 hours (Wowhead, Icy Veins, Method). Flask of Supreme Power (13512) is the threat flask when survival is not the problem.",
      "how": "Alchemy 300: Recipe: Flask of the Titans: drops from General Drakkisath (no Forever sighting yet)",
-     "note": "Both flasks drop (Titans: General Drakkisath; Supreme Power: Ras Frostwhisper), so buy at the auction house. Natural * flasks (55) give Stamina 30 plus a Hyjal bonus; Method says Natural Precision (less dodge and parry) will beat Titans when it is available. Reagents Titans: 30 Gromsblood, 10 Stonescale Oil, 1 Black Lotus, 1 Crystal Vial.",
+     "note": "Both flasks drop (Titans: General Drakkisath; Supreme Power: Ras Frostwhisper), so buy at the auction house. Natural * flasks (55) give Stamina 30 plus a Hyjal bonus; Method says Natural Precision (less dodge and parry) will beat Titans when it is available. Reagents Titans: 20 Gromsblood, 6 Stonescale Oil (Official Dec 11: was 30 and 10), 1 Black Lotus, 1 Crystal Vial.",
      "from_level": 50,
      "show": "list"
     },
