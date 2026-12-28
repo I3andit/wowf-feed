@@ -347,92 +347,96 @@
         "spec": "Demonology Warlock",
         "icon": "spell_shadow_metamorphosis",
         "mine": true,
-        "mythic": 10,
-        "mythicNote": "1,131 DPS on Tier 1 BiS (86% of top, #9 standard / #10 overall; median 1,117)",
+        "mythic": 14,
+        "mythicNote": "1,093 DPS on Tier 1 BiS (81% of top, #13 standard / #14 overall; median 1,107; Soulrip Staff proc fix -5.4%)",
         "broken": "A",
         "tVoid": "B",
         "cogm": "S",
         "lfc": "A",
         "wowhead": "B",
-        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 55,603 parses, read Dec 21): Subtlety Rogue #1 1,087, Enhancement #2 1,026, Fury #3 1,004, Assassination #4 970, Affliction #5 949, Feral Cat #8 913, Elemental #13 871, Demonology #18 821, Destruction #19 719. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 21, read Dec 21): Subtlety #1 1,023, Enhancement #4 889, Affliction #5 876, Feral Cat #6 841, Elemental #14 765, Demonology #18 723, Destruction #19 631; Tanks: Feral Bear #1 539. Forever Logs (foreverlogs.gg) loaded (200 OK) with raid progress and All Stars, but its Boss Damage (DPS) board still shows 'No data yet'. MythicSim Dec 20 (engine e345da5, Tier 1 BiS, median 1,117), read Dec 21: Survival(weave) #1 1,319, Subtlety #2 1,248, Enhancement #3 1,193, Feral #9 (#8 std) 1,145, Demonology #10 (#9 std) 1,131, Affliction #12 (#11 std) 1,117, Destruction #13 (#12 std) 1,076, Elemental #23 (#19 std) 1,027. voidsim Dec 16, read Dec 21: Enhancement S #1 1,046, Feral Cat A 912, Demonology B 867, Destruction B 860, Elemental B 815, Affliction B 782; Bear S #1 Tank 2,773 TPS. BrokenMeta Dec 20 (WoWSims Forever, switched to Best Known Build / Tier 1 gear), read Dec 21: Subtlety S #1 1,263, Enhancement S #4 1,203 (was A), Feral Cat A 1,168, Demonology A #8 1,130 (was B), Affliction B 1,107, Destruction B 1,080, Elemental C 1,011. Wowhead DPS tier list (Riyani, updated Dec 20, read Dec 21 directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B (was A Dec 9), Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
-        "_date": "Dec 21",
-        "brokenNote": "#8, 1,130 DPS (89.5%, Best Known Build / Tier 1 gear; was B #11 on Pre-BiS)",
-        "mythicMove": "▲1 vs Dec 10 (#11)",
-        "logs": 18,
-        "logsNote": "821 DPS, 76% of the top spec (down 6 from #12 on Dec 14); wow.gg Barrow Deeps #18, 723 avg",
-        "logsSrc": "https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever"
+        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue #1 1,145, Enhancement #2 1,091, Fury #3 1,088, Assassination #4 1,020, Arcane #5 1,008, Affliction #6 1,001, Feral Cat #10 975, Elemental #12 937, Demonology #17 885, Destruction #19 806. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 28, read Dec 28): Subtlety #1 1,094, Enhancement #4 971, Affliction #5 926, Feral Cat #6 918, Elemental #12 840, Demonology #18 804, Destruction #19 710; Tanks: Feral Bear #1 621. Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player boss DPS, with no spec-level aggregate table yet. MythicSim Dec 27 (engine cef14c1, Tier 1 BiS, median 1,107), read Dec 28: Survival(weave) #1 1,347, Subtlety #2 1,279, Enhancement #8 (#7 std) 1,184, Feral #9 (#8 std) 1,178, Affliction #13 (#12 std) 1,101, Demonology #14 (#13 std) 1,093, Destruction #21 (#18 std) 1,037, Elemental #25 (#20 std) 1,007. voidsim Dec 23 (engine b4465f7, Pre-BiS), read Dec 28: Enhancement S #1 1,041, Feral Cat A 891, Demonology B 867, Destruction B 859, Elemental B 815, Affliction B 780; Bear S #1 Tank 2,713 TPS. BrokenMeta Dec 23 (WoWSims Forever, Best Known Build / Tier 1 gear, after Dec 22 Chili/Oils SP scaling nerf), read Dec 28: Subtlety S #1 1,280, Enhancement A #6 1,171 (dropped S->A from #4 1,203, -2.7%), Feral Cat A #7 1,165, Demonology A #10 1,148, Affliction B #12 1,124, Destruction B #14 1,096, Elemental B #17 1,030 (up C->B). Wowhead DPS tier list (Riyani, updated Dec 20, unchanged Dec 28, read directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B, Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
+        "_date": "Dec 28",
+        "brokenNote": "#10, 1,148 DPS (89.7%, Best Known Build / Tier 1 gear; was #8, 1,130)",
+        "mythicMove": "▼4 vs Dec 20 (#10)",
+        "logs": 17,
+        "logsNote": "885 DPS, 77% of the top spec (up 1 from #18 on Dec 21); wow.gg Barrow Deeps #18, 804 avg",
+        "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever"
       },
       {
         "spec": "Affliction Warlock",
         "icon": "spell_shadow_deathcoil",
         "mine": true,
-        "mythic": 12,
-        "mythicNote": "1,117 DPS on Tier 1 BiS (85% of top, #11 standard / #12 overall; up from #14)",
+        "mythic": 13,
+        "mythicNote": "1,101 DPS on Tier 1 BiS (82% of top, #12 standard / #13 overall; down 1 from #12)",
         "broken": "B",
-        "brokenNote": "#11, 1,107 DPS (was B #10, 958 on Pre-BiS)",
+        "brokenNote": "#12, 1,124 DPS (87.8%; was #11, 1,107)",
         "tVoid": "B",
         "cogm": "A",
         "lfc": "B",
         "wowhead": "A",
-        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 55,603 parses, read Dec 21): Subtlety Rogue #1 1,087, Enhancement #2 1,026, Fury #3 1,004, Assassination #4 970, Affliction #5 949, Feral Cat #8 913, Elemental #13 871, Demonology #18 821, Destruction #19 719. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 21, read Dec 21): Subtlety #1 1,023, Enhancement #4 889, Affliction #5 876, Feral Cat #6 841, Elemental #14 765, Demonology #18 723, Destruction #19 631; Tanks: Feral Bear #1 539. Forever Logs (foreverlogs.gg) loaded (200 OK) with raid progress and All Stars, but its Boss Damage (DPS) board still shows 'No data yet'. MythicSim Dec 20 (engine e345da5, Tier 1 BiS, median 1,117), read Dec 21: Survival(weave) #1 1,319, Subtlety #2 1,248, Enhancement #3 1,193, Feral #9 (#8 std) 1,145, Demonology #10 (#9 std) 1,131, Affliction #12 (#11 std) 1,117, Destruction #13 (#12 std) 1,076, Elemental #23 (#19 std) 1,027. voidsim Dec 16, read Dec 21: Enhancement S #1 1,046, Feral Cat A 912, Demonology B 867, Destruction B 860, Elemental B 815, Affliction B 782; Bear S #1 Tank 2,773 TPS. BrokenMeta Dec 20 (WoWSims Forever, switched to Best Known Build / Tier 1 gear), read Dec 21: Subtlety S #1 1,263, Enhancement S #4 1,203 (was A), Feral Cat A 1,168, Demonology A #8 1,130 (was B), Affliction B 1,107, Destruction B 1,080, Elemental C 1,011. Wowhead DPS tier list (Riyani, updated Dec 20, read Dec 21 directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B (was A Dec 9), Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
-        "_date": "Dec 21",
-        "logs": 5,
-        "logsNote": "949 DPS, 87% of the top spec (down 3 from #2 on Dec 14); wow.gg Barrow Deeps #5, 876 avg",
-        "logsSrc": "https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever"
+        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue #1 1,145, Enhancement #2 1,091, Fury #3 1,088, Assassination #4 1,020, Arcane #5 1,008, Affliction #6 1,001, Feral Cat #10 975, Elemental #12 937, Demonology #17 885, Destruction #19 806. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 28, read Dec 28): Subtlety #1 1,094, Enhancement #4 971, Affliction #5 926, Feral Cat #6 918, Elemental #12 840, Demonology #18 804, Destruction #19 710; Tanks: Feral Bear #1 621. Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player boss DPS, with no spec-level aggregate table yet. MythicSim Dec 27 (engine cef14c1, Tier 1 BiS, median 1,107), read Dec 28: Survival(weave) #1 1,347, Subtlety #2 1,279, Enhancement #8 (#7 std) 1,184, Feral #9 (#8 std) 1,178, Affliction #13 (#12 std) 1,101, Demonology #14 (#13 std) 1,093, Destruction #21 (#18 std) 1,037, Elemental #25 (#20 std) 1,007. voidsim Dec 23 (engine b4465f7, Pre-BiS), read Dec 28: Enhancement S #1 1,041, Feral Cat A 891, Demonology B 867, Destruction B 859, Elemental B 815, Affliction B 780; Bear S #1 Tank 2,713 TPS. BrokenMeta Dec 23 (WoWSims Forever, Best Known Build / Tier 1 gear, after Dec 22 Chili/Oils SP scaling nerf), read Dec 28: Subtlety S #1 1,280, Enhancement A #6 1,171 (dropped S->A from #4 1,203, -2.7%), Feral Cat A #7 1,165, Demonology A #10 1,148, Affliction B #12 1,124, Destruction B #14 1,096, Elemental B #17 1,030 (up C->B). Wowhead DPS tier list (Riyani, updated Dec 20, unchanged Dec 28, read directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B, Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
+        "_date": "Dec 28",
+        "logs": 6,
+        "logsNote": "1,001 DPS, 88% of the top spec (down 1 from #5 on Dec 21); wow.gg Barrow Deeps #5, 926 avg",
+        "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever",
+        "mythicMove": "▼1 vs Dec 20 (#12)"
       },
       {
         "spec": "Destruction Warlock",
         "icon": "spell_shadow_rainoffire",
         "mine": false,
-        "mythic": 13,
-        "mythicNote": "1,076 DPS on Tier 1 BiS (82% of top, #12 standard / #13 overall; up from #17)",
+        "mythic": 21,
+        "mythicNote": "1,037 DPS on Tier 1 BiS (77% of top, #18 standard / #21 overall; down from #13; Soulrip Staff proc fix -5.5%)",
         "broken": "B",
         "tVoid": "B",
         "cogm": "A",
         "lfc": "B",
         "wowhead": "B",
-        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 55,603 parses, read Dec 21): Subtlety Rogue #1 1,087, Enhancement #2 1,026, Fury #3 1,004, Assassination #4 970, Affliction #5 949, Feral Cat #8 913, Elemental #13 871, Demonology #18 821, Destruction #19 719. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 21, read Dec 21): Subtlety #1 1,023, Enhancement #4 889, Affliction #5 876, Feral Cat #6 841, Elemental #14 765, Demonology #18 723, Destruction #19 631; Tanks: Feral Bear #1 539. Forever Logs (foreverlogs.gg) loaded (200 OK) with raid progress and All Stars, but its Boss Damage (DPS) board still shows 'No data yet'. MythicSim Dec 20 (engine e345da5, Tier 1 BiS, median 1,117), read Dec 21: Survival(weave) #1 1,319, Subtlety #2 1,248, Enhancement #3 1,193, Feral #9 (#8 std) 1,145, Demonology #10 (#9 std) 1,131, Affliction #12 (#11 std) 1,117, Destruction #13 (#12 std) 1,076, Elemental #23 (#19 std) 1,027. voidsim Dec 16, read Dec 21: Enhancement S #1 1,046, Feral Cat A 912, Demonology B 867, Destruction B 860, Elemental B 815, Affliction B 782; Bear S #1 Tank 2,773 TPS. BrokenMeta Dec 20 (WoWSims Forever, switched to Best Known Build / Tier 1 gear), read Dec 21: Subtlety S #1 1,263, Enhancement S #4 1,203 (was A), Feral Cat A 1,168, Demonology A #8 1,130 (was B), Affliction B 1,107, Destruction B 1,080, Elemental C 1,011. Wowhead DPS tier list (Riyani, updated Dec 20, read Dec 21 directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B (was A Dec 9), Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
-        "_date": "Dec 21",
-        "brokenNote": "#13, 1,080 DPS (was B #16, 908 on Pre-BiS)",
+        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue #1 1,145, Enhancement #2 1,091, Fury #3 1,088, Assassination #4 1,020, Arcane #5 1,008, Affliction #6 1,001, Feral Cat #10 975, Elemental #12 937, Demonology #17 885, Destruction #19 806. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 28, read Dec 28): Subtlety #1 1,094, Enhancement #4 971, Affliction #5 926, Feral Cat #6 918, Elemental #12 840, Demonology #18 804, Destruction #19 710; Tanks: Feral Bear #1 621. Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player boss DPS, with no spec-level aggregate table yet. MythicSim Dec 27 (engine cef14c1, Tier 1 BiS, median 1,107), read Dec 28: Survival(weave) #1 1,347, Subtlety #2 1,279, Enhancement #8 (#7 std) 1,184, Feral #9 (#8 std) 1,178, Affliction #13 (#12 std) 1,101, Demonology #14 (#13 std) 1,093, Destruction #21 (#18 std) 1,037, Elemental #25 (#20 std) 1,007. voidsim Dec 23 (engine b4465f7, Pre-BiS), read Dec 28: Enhancement S #1 1,041, Feral Cat A 891, Demonology B 867, Destruction B 859, Elemental B 815, Affliction B 780; Bear S #1 Tank 2,713 TPS. BrokenMeta Dec 23 (WoWSims Forever, Best Known Build / Tier 1 gear, after Dec 22 Chili/Oils SP scaling nerf), read Dec 28: Subtlety S #1 1,280, Enhancement A #6 1,171 (dropped S->A from #4 1,203, -2.7%), Feral Cat A #7 1,165, Demonology A #10 1,148, Affliction B #12 1,124, Destruction B #14 1,096, Elemental B #17 1,030 (up C->B). Wowhead DPS tier list (Riyani, updated Dec 20, unchanged Dec 28, read directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B, Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
+        "_date": "Dec 28",
+        "brokenNote": "#14, 1,096 DPS (85.7%; was #13, 1,080)",
         "logs": 19,
-        "logsNote": "719 DPS, 66% of the top spec (was #18); wow.gg Barrow Deeps #19, 631 avg",
-        "logsSrc": "https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever"
+        "logsNote": "806 DPS, 70% of the top spec (unchanged from Dec 21); wow.gg Barrow Deeps #19, 710 avg",
+        "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever",
+        "mythicMove": "▼8 vs Dec 20 (#13)"
       },
       {
         "spec": "Enhancement Shaman",
         "icon": "ability_shaman_stormstrike",
         "mine": true,
-        "mythic": 3,
-        "mythicNote": "1,193 DPS on Tier 1 BiS (90% of top, up 2 from #5; Pre-BiS 1,054)",
-        "broken": "S",
+        "mythic": 8,
+        "mythicNote": "1,184 DPS on Tier 1 BiS (88% of top, #7 standard / #8 overall, down 5 from #3; Pre-BiS 1,038)",
+        "broken": "A",
         "tVoid": "S",
         "cogm": "S",
         "lfc": "S",
         "wowhead": "S",
-        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 55,603 parses, read Dec 21): Subtlety Rogue #1 1,087, Enhancement #2 1,026, Fury #3 1,004, Assassination #4 970, Affliction #5 949, Feral Cat #8 913, Elemental #13 871, Demonology #18 821, Destruction #19 719. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 21, read Dec 21): Subtlety #1 1,023, Enhancement #4 889, Affliction #5 876, Feral Cat #6 841, Elemental #14 765, Demonology #18 723, Destruction #19 631; Tanks: Feral Bear #1 539. Forever Logs (foreverlogs.gg) loaded (200 OK) with raid progress and All Stars, but its Boss Damage (DPS) board still shows 'No data yet'. MythicSim Dec 20 (engine e345da5, Tier 1 BiS, median 1,117), read Dec 21: Survival(weave) #1 1,319, Subtlety #2 1,248, Enhancement #3 1,193, Feral #9 (#8 std) 1,145, Demonology #10 (#9 std) 1,131, Affliction #12 (#11 std) 1,117, Destruction #13 (#12 std) 1,076, Elemental #23 (#19 std) 1,027. voidsim Dec 16, read Dec 21: Enhancement S #1 1,046, Feral Cat A 912, Demonology B 867, Destruction B 860, Elemental B 815, Affliction B 782; Bear S #1 Tank 2,773 TPS. BrokenMeta Dec 20 (WoWSims Forever, switched to Best Known Build / Tier 1 gear), read Dec 21: Subtlety S #1 1,263, Enhancement S #4 1,203 (was A), Feral Cat A 1,168, Demonology A #8 1,130 (was B), Affliction B 1,107, Destruction B 1,080, Elemental C 1,011. Wowhead DPS tier list (Riyani, updated Dec 20, read Dec 21 directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B (was A Dec 9), Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
-        "_date": "Dec 21",
-        "brokenNote": "#4, 1,203 DPS, 95.2% of the best (Best Known Build / Tier 1 gear; was A #4 on Pre-BiS)",
+        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue #1 1,145, Enhancement #2 1,091, Fury #3 1,088, Assassination #4 1,020, Arcane #5 1,008, Affliction #6 1,001, Feral Cat #10 975, Elemental #12 937, Demonology #17 885, Destruction #19 806. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 28, read Dec 28): Subtlety #1 1,094, Enhancement #4 971, Affliction #5 926, Feral Cat #6 918, Elemental #12 840, Demonology #18 804, Destruction #19 710; Tanks: Feral Bear #1 621. Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player boss DPS, with no spec-level aggregate table yet. MythicSim Dec 27 (engine cef14c1, Tier 1 BiS, median 1,107), read Dec 28: Survival(weave) #1 1,347, Subtlety #2 1,279, Enhancement #8 (#7 std) 1,184, Feral #9 (#8 std) 1,178, Affliction #13 (#12 std) 1,101, Demonology #14 (#13 std) 1,093, Destruction #21 (#18 std) 1,037, Elemental #25 (#20 std) 1,007. voidsim Dec 23 (engine b4465f7, Pre-BiS), read Dec 28: Enhancement S #1 1,041, Feral Cat A 891, Demonology B 867, Destruction B 859, Elemental B 815, Affliction B 780; Bear S #1 Tank 2,713 TPS. BrokenMeta Dec 23 (WoWSims Forever, Best Known Build / Tier 1 gear, after Dec 22 Chili/Oils SP scaling nerf), read Dec 28: Subtlety S #1 1,280, Enhancement A #6 1,171 (dropped S->A from #4 1,203, -2.7%), Feral Cat A #7 1,165, Demonology A #10 1,148, Affliction B #12 1,124, Destruction B #14 1,096, Elemental B #17 1,030 (up C->B). Wowhead DPS tier list (Riyani, updated Dec 20, unchanged Dec 28, read directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B, Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
+        "_date": "Dec 28",
+        "brokenNote": "#6, 1,171 DPS, 91.5% of the best (dropped S->A from #4 1,203, -2.7% after Dec 22 Chili/Oils SP scaling nerf)",
         "logs": 2,
-        "logsNote": "1,026 DPS, 94% of the top spec (up 1 from #3 on Dec 14); wow.gg Barrow Deeps #4, 889 avg",
-        "logsSrc": "https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever"
+        "logsNote": "1,091 DPS, 95% of the top spec (holds #2 from Dec 21); wow.gg Barrow Deeps #4, 971 avg",
+        "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever",
+        "mythicMove": "▼5 vs Dec 20 (#3)"
       },
       {
         "spec": "Elemental Shaman",
         "icon": "spell_nature_lightning",
         "mine": false,
-        "mythic": 23,
-        "mythicNote": "1,027 DPS on Tier 1 BiS (78% of top, #19 standard / #23 overall)",
-        "broken": "C",
+        "mythic": 25,
+        "mythicNote": "1,007 DPS on Tier 1 BiS (75% of top, #20 standard / #25 overall; down 2 from #23)",
+        "broken": "B",
         "tVoid": "B",
         "cogm": "A",
         "lfc": "A",
         "wowhead": "B",
-        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 55,603 parses, read Dec 21): Subtlety Rogue #1 1,087, Enhancement #2 1,026, Fury #3 1,004, Assassination #4 970, Affliction #5 949, Feral Cat #8 913, Elemental #13 871, Demonology #18 821, Destruction #19 719. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 21, read Dec 21): Subtlety #1 1,023, Enhancement #4 889, Affliction #5 876, Feral Cat #6 841, Elemental #14 765, Demonology #18 723, Destruction #19 631; Tanks: Feral Bear #1 539. Forever Logs (foreverlogs.gg) loaded (200 OK) with raid progress and All Stars, but its Boss Damage (DPS) board still shows 'No data yet'. MythicSim Dec 20 (engine e345da5, Tier 1 BiS, median 1,117), read Dec 21: Survival(weave) #1 1,319, Subtlety #2 1,248, Enhancement #3 1,193, Feral #9 (#8 std) 1,145, Demonology #10 (#9 std) 1,131, Affliction #12 (#11 std) 1,117, Destruction #13 (#12 std) 1,076, Elemental #23 (#19 std) 1,027. voidsim Dec 16, read Dec 21: Enhancement S #1 1,046, Feral Cat A 912, Demonology B 867, Destruction B 860, Elemental B 815, Affliction B 782; Bear S #1 Tank 2,773 TPS. BrokenMeta Dec 20 (WoWSims Forever, switched to Best Known Build / Tier 1 gear), read Dec 21: Subtlety S #1 1,263, Enhancement S #4 1,203 (was A), Feral Cat A 1,168, Demonology A #8 1,130 (was B), Affliction B 1,107, Destruction B 1,080, Elemental C 1,011. Wowhead DPS tier list (Riyani, updated Dec 20, read Dec 21 directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B (was A Dec 9), Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
-        "_date": "Dec 21",
-        "brokenNote": "#19, 1,011 DPS (80.0%; was C #19, 879 on Pre-BiS)",
-        "logs": 13,
-        "logsNote": "871 DPS, 80% of the top spec (up 1 from #14); wow.gg Barrow Deeps #14, 765 avg",
-        "logsSrc": "https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever"
+        "_source": "Live raid logs first (outrank sims and tier lists): Forever Meta raid performance (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue #1 1,145, Enhancement #2 1,091, Fury #3 1,088, Assassination #4 1,020, Arcane #5 1,008, Affliction #6 1,001, Feral Cat #10 975, Elemental #12 937, Demonology #17 885, Destruction #19 806. wow.gg Barrow Deeps (Warcraft Logs averages, updated Dec 28, read Dec 28): Subtlety #1 1,094, Enhancement #4 971, Affliction #5 926, Feral Cat #6 918, Elemental #12 840, Demonology #18 804, Destruction #19 710; Tanks: Feral Bear #1 621. Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player boss DPS, with no spec-level aggregate table yet. MythicSim Dec 27 (engine cef14c1, Tier 1 BiS, median 1,107), read Dec 28: Survival(weave) #1 1,347, Subtlety #2 1,279, Enhancement #8 (#7 std) 1,184, Feral #9 (#8 std) 1,178, Affliction #13 (#12 std) 1,101, Demonology #14 (#13 std) 1,093, Destruction #21 (#18 std) 1,037, Elemental #25 (#20 std) 1,007. voidsim Dec 23 (engine b4465f7, Pre-BiS), read Dec 28: Enhancement S #1 1,041, Feral Cat A 891, Demonology B 867, Destruction B 859, Elemental B 815, Affliction B 780; Bear S #1 Tank 2,713 TPS. BrokenMeta Dec 23 (WoWSims Forever, Best Known Build / Tier 1 gear, after Dec 22 Chili/Oils SP scaling nerf), read Dec 28: Subtlety S #1 1,280, Enhancement A #6 1,171 (dropped S->A from #4 1,203, -2.7%), Feral Cat A #7 1,165, Demonology A #10 1,148, Affliction B #12 1,124, Destruction B #14 1,096, Elemental B #17 1,030 (up C->B). Wowhead DPS tier list (Riyani, updated Dec 20, unchanged Dec 28, read directly after r.jina.ai 401): Enhancement S, Affliction A, Feral A, Demonology B, Destruction B, Elemental B. LFCarry Dec 2 and CoGM Nov 11 unchanged.",
+        "_date": "Dec 28",
+        "brokenNote": "#17, 1,030 DPS (80.5%, up C->B from #19 1,011)",
+        "logs": 12,
+        "logsNote": "937 DPS, 82% of the top spec (up 1 from #13 on Dec 21); wow.gg Barrow Deeps #12, 840 avg",
+        "logsSrc": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever",
+        "mythicMove": "▼2 vs Dec 20 (#23)"
       }
     ]
   },
@@ -15815,7 +15819,7 @@
                     "label": "Alt: Alliance territory, long trip",
                     "how": "Gnomeregan (Dun Morogh), Crowd Pummeler 9-60, 32.9% (Icy Veins DB). Requires level 29. Use: +50% attack speed for 30 sec (3 min cooldown, 3 charges).",
                     "stats": {
-                      "dps": 29.0,
+                      "dps": 29,
                       "str": 16,
                       "agi": 5
                     }
@@ -19599,7 +19603,7 @@
         "quest": "Hidden Enemies",
         "stats": {
           "sta": 4,
-          "dps": 8.0,
+          "dps": 8,
           "heal": 33,
           "sp": 11
         },
@@ -20737,7 +20741,7 @@
         "stats": {
           "sta": 5,
           "spi": 12,
-          "dps": 16.0,
+          "dps": 16,
           "heal": 52,
           "sp": 17
         },
@@ -20949,7 +20953,7 @@
         "req": 17,
         "boss": "Trash",
         "stats": {
-          "dps": 14.0,
+          "dps": 14,
           "sta": 6,
           "int": 5,
           "shadow": 27
@@ -21456,7 +21460,7 @@
           "int": 3,
           "sta": 4,
           "spi": 12,
-          "dps": 16.0,
+          "dps": 16,
           "heal": 52,
           "sp": 17
         },
@@ -21499,7 +21503,7 @@
         "type": "Wand",
         "quest": "Blackfathom Villainy",
         "stats": {
-          "dps": 29.0,
+          "dps": 29,
           "spi": 3,
           "shadow": 6
         },
@@ -22281,13 +22285,13 @@
       "4": "Twilight Maul (22.9 DPS) off Lorgus Jett; Bands of Serra'kis; Band of the Fist from Allegiance to the Old Gods; Dodge Aku'mai poison clouds; Hibernate turtle/crab waves; shapeshift off Gelihast Net and Sarevess Frost Nova; Kelris Sleep is magic (Icy Veins 19 Oct 2026)",
       "5": "Earthen Echo (Horde, from 24): Heavehammer, 27.7 DPS +32 AP; Garb of Florid Feathers off Shadetooth; Remove Curse on Thaumaturgist Weakness; spider poison yes; Infected Wound, Muculent Rot and Highland Venom are diseases (you cannot cleanse); Hibernate crocs, turtles, raptors; stay out of the grass (Tavern / Icy Veins, read 23 Nov 2026)",
       "6": "Felbough Arm polearm (28.8 DPS, +10 Agi, 1% hit) off the Fel Ancient; Heart of Disruption (Horde): Striking Staff, 31.3 DPS; Remove Curse on Lyn's Curse of Thorns (try it; school not independently confirmed); shapeshift breaks Fel Ancient Entangle and the Shade's Mass Polymorph (Tavern, read 23 Nov 2026)",
-      "gnomer": "Manual Crowd Pummeler (29.0 DPS) off Crowd Pummeler 9-60; Alliance territory, long trip; Cleanse poisons you see (Icy Veins 21 Oct 2026 does not name a boss poison); no Hibernate on machines",
       "7": "Poison on quilboar packs as seen; Hibernate or root boar adds; don't kill Jargba's mind-controlled player; Earth elementals are the warlock's Banish (Icy Veins 20 Oct 2026)",
       "8": "GY: decurse Azshir Call of the Grave and Ironspine Weakness; Cathedral: Fairbanks Curse of Blood. Hibernate Loksey's hounds. Shapeshift off Doan's Polymorph. Innervate (40) in time for Cathedral (Icy Veins 17–21 Oct/Nov 2026)",
       "9": "Abolish Poison on Min'loth Poison Bolt Volley (P2). Zul'Alai Rotted Strike school unverified (may be a disease). Min'loth also Fears in P2 (Tavern, read 23 Nov 2026)",
       "10": "Combined: possible Uldaman, ZF and Mara poisons; RFD is a disease dungeon (you cannot cleanse disease). Krol'dok: Remove Curse ready for Curseweavers (school unverified); Hibernate or root Ashka's wolves. Alcaz: shapeshift breaks Ca'zass Polymorph; Blazeroar is a fire-immune red dragon (boss CC unverified). Classic rows unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026); Krol'dok Wowhead 23 Nov 2026, Alcaz Mobalytics 21 Nov 2026",
-      "blackmaw": "No named curse or poison in the 21 Nov 2026 Mobalytics guide. Withermaw is a Beast and AoE Fears — clear first. Bonesnout is undead, not a Beast",
       "11": "Remove Curse on Strat banshees and throughout Scholo (you cannot cleanse disease or Gandling's Shadow Shield, which is magic). LBRS spiders: poison. Worgs and non-boss dragonkin: Hibernate. Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026)",
+      "gnomer": "Manual Crowd Pummeler (29.0 DPS) off Crowd Pummeler 9-60; Alliance territory, long trip; Cleanse poisons you see (Icy Veins 21 Oct 2026 does not name a boss poison); no Hibernate on machines",
+      "blackmaw": "No named curse or poison in the 21 Nov 2026 Mobalytics guide. Withermaw is a Beast and AoE Fears — clear first. Bonesnout is undead, not a Beast",
       "shaper": "Abolish Poison on Venomridge and Vitrix. Hibernate or root one non-elite Ravasaur Hunter and kill the other. Titanosaur Fears — clear first. Shapeshift off Snowtalon Frost Nova; stay off silencing blue crystals. Bolt is Nature-immune; Feral physical is fine. Nanaya and constructs don't Fear (Mobalytics 21 Nov 2026)"
     },
     "DUN_MORE": {
@@ -22332,11 +22336,6 @@
         "V": "Cleanse: you cannot cleanse Lyn's Curse of Thorns (curse — the druid's job). No poisons called out. Tremor for Mindless Horror fears.\nInterrupt: Earth Shock Mana Phantom Mana Burn, and other caster packs.\nPurge: Unholy Frenzy (Atrexis, necromancers) and Manamorph.\nKiting: no Fear in tight sewer and citadel rooms. Don't Earthbind into the next street pull.\nGrounding is already the Air slot from 30. Shocks can reflect off Phantasm Reflection Field — watch what you throw.\n(Tavern, read 23 Nov 2026)",
         "P": "City of Dalaran: Concentration Aura for heavy caster packs, Hammer of Justice the Mana Phantom."
       },
-      "gnomer": {
-        "K": "Poison Cleansing is the shaman default, so expect irradiated or poison debuffs on troggs and slimes; Forever Icy Veins (21 Oct 2026) does not name a specific poison on the bosses. Cleanse whatever poison you actually see.\nAlmost everything after the troggs is mechanical. Do not Hibernate machines.\nFar Alliance trip; Horde use the Booty Bay transponder (Rig Wars / Scooty). Crowd Pummeler interrupts casters who stand too close.\n(Icy Veins, 21 Oct 2026)",
-        "C": "Felhunter once Spell Lock is close (36). Succubus does little here; most targets are mechanical. Voidwalker if the group is thin. Imp for Blood Pact.\nBane of Agony plus CoE on Electrocutioner and the Ambassador. Tongues on the Ambassador (Fireball).\nMechanical mobs often resist or ignore Fear — unverified in Forever, but do not count on Fear. Tight bomb rooms.\nViscous Fallout may be an elemental or ooze (unverified). Dark Iron Ambassador summons Burning Servants (type unverified). No good Subjugate targets named.\nSpell Lock the Ambassador's Fireball and any caster troggs. Devour Magic on magic shields (Fire Shield is a fire immunity, not necessarily a magic buff — try it, unverified).\n(Icy Veins, 21 Oct 2026)",
-        "V": "Cleanse: Poison Cleansing, plus Cure Poison on poisons you actually see. Icy Veins (21 Oct 2026) does not name a boss poison. You cannot Remove Curse.\nInterrupt: Earth Shock Dark Iron Ambassador Fireball.\nPurge: try magic shields if they appear (Fire Shield may not be a magic buff — unverified).\nKiting: mechanical mobs are poor Earthbind and Fear targets. Tight bomb rooms — don't kite into bombs.\nGrounding for lightning packs (Electrocutioner).\n(Icy Veins, 21 Oct 2026)"
-      },
       "7": {
         "K": "Poison Cleansing is the shaman default for the run; Forever Icy Veins (20 Oct 2026) does not name a specific poison on the bosses. Cleanse poisons you see on quilboar packs.\nAgathelos is a boar (Beast); Hibernate on the boss is unlikely to stick, but boars and the Boar Spirit from Aggem are the right type. Roogug and Halmgar's Earth Elementals are not Beasts (warlock Banish).\nJargba Dominate Mind: do not kill the mind-controlled player. Interrupt Charlga. Roots or Hibernate to hold an add while you burn a healer.\n(Icy Veins, 20 Oct 2026)",
         "C": "Succubus for quilboar Humanoids (Seduce healers and Jargba's caster adds). Felhunter once you want Spell Lock on Charlga.\nBane of Agony plus CoE or Tongues on Jargba and Charlga. Recklessness if boars flee.\nPacks are tight; Fear is a pull risk.\nRoogug and Earthcaller Halmgar summon Earth Elementals — Banish them. No demons named.\nSpell Lock (36) on Charlga and Death Speaker packs. Devour Magic on Bloodlust-style magic buffs if they appear.\n(Icy Veins, 20 Oct 2026)",
@@ -22354,16 +22353,6 @@
         "C": "Succubus for naga, trolls and pirates (Seduce the Brinescale Priestess heals). Felhunter for caster packs and the elemental bosses. Unending Breath for the underwater room.\nBane of Agony plus CoE on Deathless Marrow, Primeval Elemental, Captain Dreadrise, Min'loth. Tongues on priestesses, sorcerers and Waterbolt casters.\nTight naga packs. Min'loth Fears in phase 2. Fear only in a cleared room.\nDeathless Marrow and Primeval Elemental are Elementals — Banish them (or Banish an add if the boss is immune; unverified on the bosses themselves). Naga and trolls Seduce. No demons named.\nSpell Lock Waterbolt Volley (Dreadrise), Waterbolt (Primeval), priestess heals, and Deathless Sorcerer Fireballs. Devour Magic on magic buffs and on Rotted Strike only if that debuff is magic (school unverified).\n(Tavern, read 23 Nov 2026)",
         "V": "Cleanse: Poison Cleansing for naga, plus Abolish or Cure Poison on Min'loth's Poison Bolt Volley (phase 2). Zul'Alai's Rotted Strike school is unverified — \"Rotted\" may be a disease (Cure Disease if the tooltip says so). You cannot Remove Curse.\nInterrupt: Earth Shock Waterbolt Volley (Dreadrise), Waterbolt (Primeval Elemental) and Brinescale Priestess heals.\nPurge: magic buffs on naga or troll casters if you see them.\nKiting: Frost Shock or Earthbind only in a cleared room — packs are tight. No Fear.\nGrounding for naga casters. Tremor already on the row for Min'loth's phase 2 Fear.\n(Tavern, read 23 Nov 2026)",
         "P": "Drowned City: Purify poison. Hammer of Justice naga casters. Heart of the Primeval trinket drops here."
-      },
-      "blackmaw": {
-        "K": "No curse or poison was named in the PhaseShifter Mobalytics guide (21 Nov 2026). Satyrs and imps are magic/fel; you cannot dispel those buffs.\nWithermaw is a large Beast (summons maggots, AoE Fear) — Hibernate is the right type, but this is a boss, so treat CC as unverified. Bloodmane's two spectral wolves are the right type if they are Beasts (likely; unverified). Bonesnout is an undead furbolg, not a Beast.\nDo not Fear, and don't get feared, near uncleared packs (Withermaw and Varrox both Fear). Furbolg are Humanoids if they are not tagged Undead. Innervate on Varrox (final: Fear + Shadow Bolt Volley + mind control).\n(Mobalytics, 21 Nov 2026)",
-        "C": "Felhunter for the demon side (Impaan, Varrox, satyrs and imps). Succubus for uncorrupted Humanoid furbolg if Seduction works on them (Bonesnout is Undead — Seduction fails).\nBane of Agony plus CoE on Impaan and Varrox. Tongues on those two and on Legashi Ritualists (casters around Bonesnout).\nNo Fear near uncleared packs. Withermaw and Varrox both Fear.\nImpaan the Imprisoner and Varrox Bleakhoof are Demons — Banish or Subjugate (rank 2 Subjugate, 44, caps at 59, so a 55-60 demon boss may be over the cap until rank 3 at 58, which caps at 64). Imps and satyrs in the trash are also Demon targets. Withermaw is a Beast, not a Demon.\nSpell Lock Impaan's casts and Varrox's Shadow Bolt Volley. Devour Magic on satyr/imp magic buffs and on magic debuffs from Crimson Wrest if any.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Cleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
-      },
-      "shaper": {
-        "K": "Abolish Poison on Venomridge's Poison Volley (whole group) and on Vitrix (Poison Shock and a heavy 10-yard AoE). No curses were named.\nThis is a Beast-heavy instance. Titanosaur, the Ravasaur Hunters, Venomridge, Cinder, Snowtalon and Vitrix are Beasts. The Ravasaur Hunters (Tor'Rel and Izha'Rel) are not elite — Hibernate or Roots one and kill the other. Do not count on Hibernate sticking on elite bosses. Thunderhoof is a \"thunder beast\" (Beast-type likely; unverified). Nanaya is a giant in Titan armour — not a Beast, and constructs here do not fear.\nTitanosaur AoE Fear: clear the room first. Shapeshift breaks Snowtalon's Frost Nova and roots on you; stay off the blue crystals (they silence). Bolt is immune to Nature — your physical Feral damage is fine; do not bother with Wrath. Cinder is a fire raptor; clear the fire elementals before you click the red panel. Innervate the healer on Nanaya (elemental phases as health drops).\n(Mobalytics, 21 Nov 2026)",
-        "C": "Felhunter for Thunderhoof, Bolt, Nanaya and the crystal-panel casters. Succubus does little on Beasts. Imp Blood Pact is fine if the group already has interrupts.\nBane of Agony or Bane of Doom plus CoE (heavy elemental damage). Tongues on Nanaya if she is casting.\nTitanosaur AoE Fear — clear first, then do not Fear yourself into the next pack. Titan constructs don't fear; do not Fear Nanaya or other Titan constructs.\nFire elementals around Cinder's red panel are Banish targets. Cinder, Snowtalon, Bolt, Vitrix and the dinosaurs are Beasts, not Banish. Nanaya is a giant in Titan armour — no Banish unless the tooltip says Demon or Elemental (unverified; assume not).\nSpell Lock Thunderhoof's lightning and Bolt's Chain Lightning. Devour Magic on magic buffs if Nanaya or the panels apply any. Nature damage does not work on Bolt; your Shadow and Bane still do.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Cleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
       },
       "10": {
         "K": [
@@ -22596,6 +22585,21 @@
             "_date": "2026-11-16"
           }
         ]
+      },
+      "gnomer": {
+        "K": "Poison Cleansing is the shaman default, so expect irradiated or poison debuffs on troggs and slimes; Forever Icy Veins (21 Oct 2026) does not name a specific poison on the bosses. Cleanse whatever poison you actually see.\nAlmost everything after the troggs is mechanical. Do not Hibernate machines.\nFar Alliance trip; Horde use the Booty Bay transponder (Rig Wars / Scooty). Crowd Pummeler interrupts casters who stand too close.\n(Icy Veins, 21 Oct 2026)",
+        "C": "Felhunter once Spell Lock is close (36). Succubus does little here; most targets are mechanical. Voidwalker if the group is thin. Imp for Blood Pact.\nBane of Agony plus CoE on Electrocutioner and the Ambassador. Tongues on the Ambassador (Fireball).\nMechanical mobs often resist or ignore Fear — unverified in Forever, but do not count on Fear. Tight bomb rooms.\nViscous Fallout may be an elemental or ooze (unverified). Dark Iron Ambassador summons Burning Servants (type unverified). No good Subjugate targets named.\nSpell Lock the Ambassador's Fireball and any caster troggs. Devour Magic on magic shields (Fire Shield is a fire immunity, not necessarily a magic buff — try it, unverified).\n(Icy Veins, 21 Oct 2026)",
+        "V": "Cleanse: Poison Cleansing, plus Cure Poison on poisons you actually see. Icy Veins (21 Oct 2026) does not name a boss poison. You cannot Remove Curse.\nInterrupt: Earth Shock Dark Iron Ambassador Fireball.\nPurge: try magic shields if they appear (Fire Shield may not be a magic buff — unverified).\nKiting: mechanical mobs are poor Earthbind and Fear targets. Tight bomb rooms — don't kite into bombs.\nGrounding for lightning packs (Electrocutioner).\n(Icy Veins, 21 Oct 2026)"
+      },
+      "blackmaw": {
+        "K": "No curse or poison was named in the PhaseShifter Mobalytics guide (21 Nov 2026). Satyrs and imps are magic/fel; you cannot dispel those buffs.\nWithermaw is a large Beast (summons maggots, AoE Fear) — Hibernate is the right type, but this is a boss, so treat CC as unverified. Bloodmane's two spectral wolves are the right type if they are Beasts (likely; unverified). Bonesnout is an undead furbolg, not a Beast.\nDo not Fear, and don't get feared, near uncleared packs (Withermaw and Varrox both Fear). Furbolg are Humanoids if they are not tagged Undead. Innervate on Varrox (final: Fear + Shadow Bolt Volley + mind control).\n(Mobalytics, 21 Nov 2026)",
+        "C": "Felhunter for the demon side (Impaan, Varrox, satyrs and imps). Succubus for uncorrupted Humanoid furbolg if Seduction works on them (Bonesnout is Undead — Seduction fails).\nBane of Agony plus CoE on Impaan and Varrox. Tongues on those two and on Legashi Ritualists (casters around Bonesnout).\nNo Fear near uncleared packs. Withermaw and Varrox both Fear.\nImpaan the Imprisoner and Varrox Bleakhoof are Demons — Banish or Subjugate (rank 2 Subjugate, 44, caps at 59, so a 55-60 demon boss may be over the cap until rank 3 at 58, which caps at 64). Imps and satyrs in the trash are also Demon targets. Withermaw is a Beast, not a Demon.\nSpell Lock Impaan's casts and Varrox's Shadow Bolt Volley. Devour Magic on satyr/imp magic buffs and on magic debuffs from Crimson Wrest if any.\n(Mobalytics, 21 Nov 2026)",
+        "V": "Cleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
+      },
+      "shaper": {
+        "K": "Abolish Poison on Venomridge's Poison Volley (whole group) and on Vitrix (Poison Shock and a heavy 10-yard AoE). No curses were named.\nThis is a Beast-heavy instance. Titanosaur, the Ravasaur Hunters, Venomridge, Cinder, Snowtalon and Vitrix are Beasts. The Ravasaur Hunters (Tor'Rel and Izha'Rel) are not elite — Hibernate or Roots one and kill the other. Do not count on Hibernate sticking on elite bosses. Thunderhoof is a \"thunder beast\" (Beast-type likely; unverified). Nanaya is a giant in Titan armour — not a Beast, and constructs here do not fear.\nTitanosaur AoE Fear: clear the room first. Shapeshift breaks Snowtalon's Frost Nova and roots on you; stay off the blue crystals (they silence). Bolt is immune to Nature — your physical Feral damage is fine; do not bother with Wrath. Cinder is a fire raptor; clear the fire elementals before you click the red panel. Innervate the healer on Nanaya (elemental phases as health drops).\n(Mobalytics, 21 Nov 2026)",
+        "C": "Felhunter for Thunderhoof, Bolt, Nanaya and the crystal-panel casters. Succubus does little on Beasts. Imp Blood Pact is fine if the group already has interrupts.\nBane of Agony or Bane of Doom plus CoE (heavy elemental damage). Tongues on Nanaya if she is casting.\nTitanosaur AoE Fear — clear first, then do not Fear yourself into the next pack. Titan constructs don't fear; do not Fear Nanaya or other Titan constructs.\nFire elementals around Cinder's red panel are Banish targets. Cinder, Snowtalon, Bolt, Vitrix and the dinosaurs are Beasts, not Banish. Nanaya is a giant in Titan armour — no Banish unless the tooltip says Demon or Elemental (unverified; assume not).\nSpell Lock Thunderhoof's lightning and Bolt's Chain Lightning. Devour Magic on magic buffs if Nanaya or the panels apply any. Nature damage does not work on Bolt; your Shadow and Bane still do.\n(Mobalytics, 21 Nov 2026)",
+        "V": "Cleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
       }
     }
   },
@@ -23446,13 +23450,13 @@
     "meta_raid_watch": {
       "lead": "Raid watch",
       "tone": "warning",
-      "text": "Raid logs (Dec 21, 55,603 parses on Forever Meta from Warcraft Logs): Subtlety Rogue #1 (1,087), Enhancement Shaman #2 (1,026, up from #3), Fury Warrior #3 (1,004), Affliction Warlock #5 (949, down 3 from #2), Feral Cat #8 (913), Elemental #13 (871), Demonology Warlock #18 (821, down 6 from #12), Destruction #19 (719). wow.gg Barrow Deeps (Dec 21): Subtlety #1, Enhancement #4, Affliction #5, Feral Cat #6, Demonology #18; Feral Bear #1 tank DPS. Official Dec 15-18 hotfixes: Dec 18 added NPCs (Zevrost in Orgrimmar for Horde Warlocks, Danitha Morr in Bandarion Keep for Forsaken Paladins) to grant missing Apprentice Riding after the level 40 mount quest, changed Camping buffs to pause at 0 value instead of being overwritten, and made Maraudon Shadowshard Fragments and Blackmaw Hold's Reliquary of Tyr lootable by all party members. Dec 17 fixed Warlock Rain of Fire benefitting from Haste and Druid Leader of the Pack / Moonkin Aura stacking with Camp Chair; doubled average herbs per node (+100%) and gave high-level herbs a 1-3% bonus Black Lotus chance; doubled mana potion drops; made Formula: Enchant Bracer - Agility non-BoP, fixed Pattern: Pants of Conviction to require Friendly Advice, and made 8 Cooking recipes 5s non-BoP. Dec 16 nerfed Barrow Deeps, Hyjal Summit and Onyxia bosses. Dec 15 healer and Warrior tuning is live. Sims and tier lists (read Dec 21): Wowhead Dec 20 moved Demonology A->B (Enh S, Aff A, Feral A, Destro B, Ele B); BrokenMeta Dec 20 switched to Best Known Build / Tier 1 gear (Enh A->S #4, Demo B->A #8, Aff B, Destro B, Feral Cat A); MythicSim Dec 20 Tier 1 BiS has Enh #3 (1,193), Feral #9, Demo #10 (1,131), Aff #12 (1,117, up from #14), Destro #13 (1,076, up from #17); voidsim Dec 16 has Enh S #1 (1,046) and Bear S #1 tank (2,773 TPS). Icy Veins Feral leveling updated Dec 16 (Cat Form single-target rotation and World Buffs tip); Icy Veins Enhancement (Dec 7), Wowhead Lexolas Feral (Dec 2), and Mobalytics Crix/yumytv (re-dated Dec 17) talents unchanged.",
-      "_source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 ; https://forevermeta.gg/raids/ ; https://wow.gg/meta/forever ; https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list ; https://brokenmeta.gg/en/wow-forever/tier-list/ ; https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings ; https://www.icy-veins.com/wow-forever/feral-druid-leveling",
-      "_date": "2026-12-21"
+      "text": "Raid logs (Dec 28, 56,522 parses on Forever Meta from Warcraft Logs): Subtlety Rogue #1 (1,145), Enhancement Shaman #2 (1,091, holds #2), Fury Warrior #3 (1,088), Assassination #4 (1,020), Arcane Mage #5 (1,008), Affliction Warlock #6 (1,001, down 1), Feral Cat #10 (975), Elemental #12 (937), Demonology Warlock #17 (885, up 1), Destruction #19 (806). wow.gg Barrow Deeps (Dec 28): Subtlety #1, Enhancement #4, Affliction #5, Feral Cat #6, Demonology #18; Feral Bear #1 tank DPS (621). Official Blizzard (Dec 19-21): WoW Forever team letter (Dec 19) says the pace of big changes will slow down, with more plans in Jan; Dec 21 Mage Fire/Arcane buffs went live Dec 22; Hardcore Ruleset launches Feb 4 (6 PM ET); no new hotfix list article since Dec 18. Undocumented Dec 22-23 hotfixes (Unofficial, datamined by foreverchanges.pro and applied in BrokenMeta/MythicSim): Dragonbreath Chili, Shadow Oil, Frost Oil, Arcane Infused Gem and Venomhide Poison no longer scale with spell power (coefficient 0, base damage unchanged); Warlock pets now share master's creature-type AP and spell damage (e.g. Blessed Wizard Oil vs Undead); Felblood Soul Bag holds 36 Soul Shards. Sims and tier lists (read Dec 28): BrokenMeta Dec 23 dropped Enhancement S->A (#4->#6, -2.7% after Chili/Oils nerf) and lifted Elemental C->B (Feral A #7, Demo A #10, Aff B #12, Destro B #14); MythicSim Dec 27 Tier 1 BiS has Enhancement #8 (#7 std, down 5 from #3), Feral #9 (#8 std), Affliction #13 (#12 std), Demonology #14 (#13 std, down 4, Soulrip Staff proc fix), Destruction #21 (#18 std, down 8); voidsim Dec 23 keeps Enhancement S #1 (1,041) and Bear S #1 tank (2,713 TPS); Wowhead unchanged since Dec 20. Leveling guides unchanged in talents/rotations (Mobalytics Crix Warlock re-dated Dec 25 with Dec 7 changelog; IV Enhancement Dec 7; IV Feral Dec 16; Mobalytics yumytv Dec 17; Wowhead Lexolas Dec 2).",
+      "_source": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever ; https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660 ; https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893 ; https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4 ; https://foreverchanges.pro/patch-notes ; https://brokenmeta.gg/en/wow-forever/tier-list/ ; https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list",
+      "_date": "2026-12-28"
     },
     "meta_links": [
       {
-        "title": "MythicSim tier list (Dec 10, Tier 1 BiS board; Pre-BiS on each card)",
+        "title": "MythicSim tier list (Dec 27, Tier 1 BiS board; Pre-BiS on each card)",
         "site": "mythicsim.com",
         "date": "Dec 10",
         "href": "https://mythicsim.com/wow-forever/tier-list",
@@ -23460,7 +23464,7 @@
         "_date": "Dec 10 (read Dec 14)"
       },
       {
-        "title": "BrokenMeta tier list (Dec 11, WoWSims Forever engine, Pre-BiS)",
+        "title": "BrokenMeta tier list (Dec 23, WoWSims Forever engine, Best Known Build / Tier 1)",
         "site": "brokenmeta.gg",
         "date": "Dec 11",
         "href": "https://brokenmeta.gg/en/wow-forever/tier-list/",
@@ -23468,7 +23472,7 @@
         "_date": "Dec 11 (read Dec 14)"
       },
       {
-        "title": "voidsim.io tier list (Dec 14, engine 434b494)",
+        "title": "voidsim.io tier list (Dec 23, engine b4465f7)",
         "site": "voidsim.io",
         "date": "Dec 14",
         "href": "https://voidsim.io/forever/tier-list",
@@ -23490,7 +23494,7 @@
         "_date": null
       },
       {
-        "title": "Wowhead DPS rankings (level 60, Dec 9)",
+        "title": "Wowhead DPS rankings (level 60, Dec 20)",
         "site": "wowhead.com",
         "href": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
         "_source": "wowhead.com",
@@ -23505,9 +23509,9 @@
         "_date": null
       },
       {
-        "title": "Forever Logs (live boards; page not readable by the bot on Dec 14)",
+        "title": "Forever Logs (individual boss DPS live; no spec aggregate table yet)",
         "site": "foreverlogs.gg",
-        "href": "https://foreverlogs.gg/rankings",
+        "href": "https://foreverlogs.gg/rankings/damage",
         "_source": "foreverlogs.gg",
         "_date": "2026-12-14"
       },
@@ -23605,6 +23609,54 @@
       }
     ],
     "feed_rows": [
+      {
+        "lead": "Dec 28",
+        "title": "Raid logs week 3 (56,522 parses): Enhancement holds #2; Subtlety stays #1, Affliction #6, Feral Cat #10, Demonology #17",
+        "detail": "Forever Meta (Warcraft Logs, median of each spec's top 50 parses per boss, 56,522 parses, read Dec 28): Subtlety Rogue remains #1 (1,145 DPS), Enhancement Shaman holds #2 (1,091, 95% of top), Fury Warrior #3 (1,088), Assassination Rogue #4 (1,020), Arcane Mage climbs to #5 (1,008 after Dec 22 buffs), Affliction Warlock #6 (1,001, down 1), Feral Cat Druid #10 (975, down 2), Elemental Shaman #12 (937, up 1), Demonology Warlock #17 (885, up 1), Destruction #19 (806). wow.gg Barrow Deeps (Dec 28, Warcraft Logs averages): Subtlety #1 (1,094), Enhancement #4 (971), Affliction #5 (926), Feral Cat #6 (918), Elemental #12 (840), Demonology #18 (804), Destruction #19 (710); Feral Bear #1 tank DPS (621). Forever Logs (foreverlogs.gg/rankings/damage) now shows individual player top-10 boss DPS, with no spec-level aggregate board yet.",
+        "meta": "Forever Meta (Dec 28), wow.gg (Dec 28), Forever Logs (Dec 28), read Dec 28",
+        "status": {
+          "label": "Unofficial",
+          "tone": "warning"
+        },
+        "_source": "https://forevermeta.gg/performance/ ; https://wow.gg/meta/forever ; https://foreverlogs.gg/rankings/damage",
+        "_date": "2026-12-28"
+      },
+      {
+        "lead": "Dec 23-27",
+        "title": "Sims and tiers: BrokenMeta drops Enhancement S->A (-2.7% after Chili/Oils nerf); MythicSim drops Enh #3->#8, Demo #10->#14, Destro #13->#21",
+        "detail": "BrokenMeta (updated Dec 23, WoWSims Forever, Best Known Build / Tier 1): applied the Dec 22 spell-power scaling removal on Dragonbreath Chili, Shadow Oil and Frost Oil; Enhancement Shaman drops S -> A (#4 -> #6, 1,203 -> 1,171, -2.7%), Feral Cat stays A (#7, 1,165, -0.5%), Elemental moves C -> B (#17, 1,030), Demonology A (#10, 1,148), Affliction B (#12, 1,124), Destruction B (#14, 1,096). MythicSim (Dec 27, engine cef14c1, Tier 1 BiS, median 1,107): Enhancement #8 (#7 std, 1,184, down 5 from #3), Feral #9 (#8 std, 1,178), Affliction #13 (#12 std, 1,101), Demonology #14 (#13 std, 1,093, down 4 after Soulrip Staff proc-rate fix -5.4%), Destruction #21 (#18 std, 1,037, down 8, Soulrip Staff fix -5.5%), Elemental #25 (#20 std, 1,007); Feral Bear #1 S tank (3,371 TPS). voidsim (Dec 23, Pre-BiS): Enhancement stays S #1 (1,041), Bear S #1 tank (2,713 TPS), Feral Cat A (891), Demo B (867), Destro B (859), Aff B (780). Wowhead DPS tier list unchanged since Dec 20 (read directly after r.jina.ai 401).",
+        "meta": "BrokenMeta (Dec 23), MythicSim (Dec 27), voidsim (Dec 23), Wowhead (Dec 20), read Dec 28",
+        "status": {
+          "label": "Unofficial",
+          "tone": "warning"
+        },
+        "_source": "https://brokenmeta.gg/en/wow-forever/tier-list/ ; https://mythicsim.com/wow-forever/tier-list ; https://voidsim.io/forever/tier-list ; https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+        "_date": "2026-12-28"
+      },
+      {
+        "lead": "Dec 22-23",
+        "title": "Undocumented hotfixes (build 1.60.1.71619): Chili/Shadow Oil/Frost Oil lose SP scaling; Warlock pets gain creature-type AP/SP scaling; Felblood Soul Bag 36 shards",
+        "detail": "Datamined by foreverchanges.pro (build 1.60.1.71619, Dec 22-23, corroborated by BrokenMeta and MythicSim sim updates; Unofficial until Blizzard posts notes). Dec 23: Warlock demons now share their master's attack power and spell damage against specific creature types (such as Blessed Wizard Oil or Argent Avenger vs Undead); Hunter pets/Summon Hawk share creature-type AP. Dec 22: Dragonbreath Chili, Shadow Oil, Frost Oil, Arcane Infused Gem, Venomhide Poison and four item procs no longer scale with spell power (coefficient set to 0, base damage unchanged) - affects Zanjiro, Kestrik and Osric consumables; Felblood Soul Bag (Tailoring Warlock epic soul bag) now holds 36 Soul Shards. PTR 1.60.2.71567 (foreverdiff.gg, Dec 28) shows 0 talent/class/racial changes.",
+        "meta": "foreverchanges.pro (Dec 22-23), BrokenMeta (Dec 23), MythicSim (Dec 27), foreverdiff.gg (Dec 28), read Dec 28",
+        "status": {
+          "label": "Unofficial",
+          "tone": "warning"
+        },
+        "_source": "https://foreverchanges.pro/patch-notes ; https://brokenmeta.gg/en/wow-forever/tier-list/ ; https://foreverdiff.gg/compare/wow_classic_beta-1.60.2.71567__vs__wowf-1.60.1.71619",
+        "_date": "2026-12-28"
+      },
+      {
+        "lead": "Dec 19-21",
+        "title": "Official Blizzard: Team letter (slower patch pace ahead), Dec 22 Mage buffs, Hardcore Ruleset launches Feb 4",
+        "detail": "Blizzard forums & news (read Dec 28). Dec 19 ('A Letter From the WoW Forever Team', Kaivax): Blizzard intends the size and frequency of the past month's changes not to be the norm going forward, with more plans for content and systems coming in the new year. Dec 21 ('Mage Tuning Incoming - December 22', Kaivax): Fire and Arcane Mage damage buffs went live Dec 22 (Pyroblast +11%, Fireball +13%, Scorch +12%, Fire Blast +9%, Arcane Missiles +13%, Arcane Blast +14%, Arcane Wrath +19%), with further class tuning expected in January. Blizzard News: WoW: Forever Hardcore Ruleset launches Feb 4, 2027 at 6:00 PM ET (3:00 PM PST). No new official hotfix list article posted since Dec 18.",
+        "meta": "Blizzard forums (Dec 19, Dec 21), Blizzard News, read Dec 28",
+        "status": {
+          "label": "Official",
+          "tone": "success"
+        },
+        "_source": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660 ; https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893 ; https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4",
+        "_date": "2026-12-28"
+      },
       {
         "lead": "Dec 21",
         "title": "Raid logs week 2 (55,603 parses): Enhancement rises to #2; Affliction drops to #5 (-3) and Demonology to #18 (-6)",
@@ -25446,11 +25498,11 @@
     }
   },
   "_meta": {
-    "version": 82,
-    "generated_at": "2026-12-21T09:05-05:00",
+    "version": 83,
+    "generated_at": "2026-12-28T09:05-05:00",
     "source": "WoW Forever bot, Dec 21 2026 weekly meta watch: Blizzard hotfix list (Dec 15-18 sections, article Dec 18), Forever Meta (55,603 parses, Dec 21) and wow.gg Barrow Deeps (Dec 21) raid logs from Warcraft Logs, MythicSim Dec 20 (engine e345da5, Tier 1 BiS), BrokenMeta Dec 20 (Best Known Build / Tier 1), voidsim Dec 16, Wowhead DPS tier list Dec 20 (direct read after r.jina.ai 401), Icy Veins Feral leveling (updated Dec 16), Icy Veins Affliction/Demonology (Dec 17), Mobalytics Crix and yumytv (re-dated Dec 17, talents unchanged), Wowhead Lexolas Feral (Dec 2, unchanged), Icy Veins Enhancement (Dec 7, unchanged), LepreStore gold guide (Dec 20). Before that: WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
-    "notes_commit": "7dd5c6c",
-    "notes": "Dec 21 weekly: raid logs week 2 (Enhancement #2, Affliction #5, Demonology #18), Dec 15-18 official hotfixes (herbs doubled + bonus Black Lotus, Warlock Rain of Fire/mount NPC, Enchanting/Tailoring/Leader of the Pack), Wowhead Dec 20 (Demo A->B), BrokenMeta Dec 20 (Enh A->S, Demo B->A), MythicSim Dec 20 (Enh #3, Aff #11, Destro #12), Icy Veins Feral Dec 16 Cat rotation."
+    "notes_commit": "37033e8",
+    "notes": "Weekly meta watch Dec 28: week 3 logs (56,522 parses), Dec 22-23 hotfixes (Chili/Oils SP nerf, Warlock pet scaling), BrokenMeta Enh S->A, MythicSim moves"
   },
   "captions": {
     "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Dec 7: one Maelstrom point, no Rage of the Farseer, Anticipation 21-23, Improved Reincarnation 44-45, Convection 47-51, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -25460,7 +25512,7 @@
     "path": "Mobalytics (Crix, plan since Nov 10, respec at 26 unchanged; Nov 15 talent change moves 2 points into Soul Harvest at 46-47): your 4 Suppression points stay, Affliction-style talents to 25, then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). Unofficial, single source. Previous Icy Veins plan kept as a reference build.",
     "gear": "Best pick per slot from your notes. Stats past level 30 stay hidden until an item drops on the server. Kestrik: Horde Feral picks from Icy Veins (gear to 60 since its Nov 15 update) and the Forever item data, scored with weapon DPS first.",
     "consumables": "Food, drink, potions, elixirs, flasks, oils and bandages for each character at this level, plus where to get them and what comes next.",
-    "meta": "Level-60 raid logs exist since raids opened Dec 9: live logs (Warcraft Logs, via Forever Meta and wow.gg) now outrank sims and tier lists for what tops the DPS boards. Logs (Dec 21): Enhancement #2, Affliction #5, Demonology #18. The table below is sims and tier lists, each with its date."
+    "meta": "Level-60 raid logs exist since raids opened Dec 9: live logs (Warcraft Logs, via Forever Meta and wow.gg) now outrank sims and tier lists for what tops the DPS boards. Logs (Dec 28): Enhancement #2, Affliction #6, Demonology #17. The table below is sims and tier lists, each with its date."
   },
   "captions_D": {
     "path": "Mobalytics (Crix), the same plan as Corvin: the guide's pre-26 order as written (Improved Corruption, Suppression, Unholy Power, Demonic Energies), then train Searing Pain Rank 2 and respec to Demonology at 26 (Soul Link 30, Demonic Pact 41, 20/31/0 at 60). At 21 you have Affliction 6 / Demonology 6 (screenshot, Nov 21). Unofficial, single source.",
@@ -25470,9 +25522,9 @@
     "macros": "Drazhul: the shared warlock macros (Mobalytics, Nov 10: Searing Pain + pet from 26, Succubus summon, Fel Domination resummon, Imp sacrifice at 41, Torment + attack) plus your Orc Blood Fury macro."
   },
   "gold": {
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-28",
     "title": "Horde gold farms",
-    "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch. Since Dec 1 (Official) outdoor enemies deal 20% more damage, and players have about 25% more health while leveling. Official Dec 17 hotfix: average herbs harvested per node doubled (+100%) and high-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, Marefoil) now have a 1-3% chance for 1 bonus Black Lotus; mana potion drops doubled; 8 Cooking recipes sell for 5s and are non-BoP. LepreStore (Dec 20, Unofficial, single source) still ranks gathering herbs/ore, profession cooldowns and Undermine Supply Crates as top picks, while noting per-herb AH prices should be watched as supply rises.",
+    "lead": "Where to farm gold on Horde, and whether to sell each item on the Auction House or to a vendor. Prices move by realm and faction, so treat gold-per-hour as a ranking with a date, not a promise. This list is rechecked on the weekly Monday meta watch. Since Dec 1 (Official) outdoor enemies deal 20% more damage, and players have about 25% more health while leveling. Official Dec 17 hotfix: average herbs harvested per node doubled (+100%) and high-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, Marefoil) now have a 1-3% chance for 1 bonus Black Lotus; mana potion drops doubled; 8 Cooking recipes sell for 5s and are non-BoP. LepreStore (Dec 20, Unofficial, single source) still ranks gathering herbs/ore, profession cooldowns and Undermine Supply Crates as top picks, while noting per-herb AH prices should be watched as supply rises. Checked Dec 28: no listed Horde farm nerfed; WarcraftMaps (Dec 28, EU PvP Horde, Unofficial, single source) confirms Herbalism loops remain #1 post-Dec 17 (Hyjal Marefoil, Blasted Lands Gromsblood, Swamp of Sorrows Blindweed 33-50) alongside Alterac Truesilver mining (28-44).",
     "watch": "On each weekly Monday meta watch, re-read the official Forever hotfix post and the ConquestCapped gold-farming guide. Replace or demote a farm if it is officially hotfixed, or if two independent sources agree a better Horde spot has taken its place. Keep conflicting figures, each with its source and date.",
     "sell_rules": [
       {
@@ -26024,7 +26076,7 @@
       }
     ],
     "_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/ ; https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757 ; https://warcraftmaps.com/gold/heavy-leather ; https://www.wow-professions.com/forever/heavy-leather-farming ; https://wowforever.vi.ki/gold-guide ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 (Dec 21) ; https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-gold-farm-december-hotfixes/ (Dec 21)",
-    "_date": "Dec 21",
+    "_date": "2026-12-28",
     "gathering": {
       "for": "P",
       "title": "Mining + Herbalism (Osric)",
@@ -29492,7 +29544,7 @@
           "action": "Eat after your main food: occasionally belch flame at enemies you hit in melee for 10 min.",
           "why": "Dragonbreath Chili is its own buff: it stacks with any Well Fed food and gives an occasional fire belch in melee for 10 min (Wowhead stacking guide). Eat it after your Well Fed food or it is removed.",
           "how": "Cooking 200: Recipe: Dragonbreath Chili: sold by Super-Seller 680 (Desolace, near Gelkis Village 40,79) [neutral], 70s | drops from Searing Hatchling (seen 1x in Forever)",
-          "note": "Wowhead lists it for Enhancement Shamans; its fire proc scales with spell power in Forever.",
+          "note": "Wowhead lists it for Enhancement Shamans. Dec 22 hotfix (Unofficial, foreverchanges.pro / BrokenMeta / MythicSim, read Dec 28): spell power scaling removed (coefficient now 0, base fire proc damage unchanged).",
           "from_level": 25,
           "show": "list"
         },
@@ -29841,7 +29893,7 @@
           "action": "Apply to a melee weapon: 15% chance on hit to cast Shadow Bolt III at the target, 30 min.",
           "why": "Wowhead lists Shadow Oil for Enhancement: a 15% chance to cast Shadow Bolt on hit. Use it if you prefer procs over a flat stone, or on the second weapon.",
           "how": "Alchemy 165: Recipe: Shadow Oil: sold by Montarr (Thousand Needles, near Freewind Post 45,51), 15s",
-          "note": "Alchemy-made (oils from Alchemy in Forever, stones from Blacksmithing). Frost Oil (3829, level 30) is the 10% Frostbolt version. Recipe: Shadow Oil comes from Bliztik (Duskwood), Montarr (Thousand Needles, Horde) or Vendor-Tron 1000 (Desolace); Frost Oil from Bro'kin in Alterac Mountains.",
+          "note": "Alchemy-made (oils from Alchemy in Forever, stones from Blacksmithing). Frost Oil (3829, level 30) is the 10% Frostbolt version. Recipe: Shadow Oil comes from Bliztik (Duskwood), Montarr (Thousand Needles, Horde) or Vendor-Tron 1000 (Desolace); Frost Oil from Bro'kin in Alterac Mountains. Dec 22 hotfix (Unofficial, foreverchanges.pro / BrokenMeta, read Dec 28): Shadow Oil and Frost Oil no longer scale with spell power (coefficient 0, base proc damage unchanged).",
           "from_level": 24,
           "show": "list"
         },
@@ -30121,7 +30173,7 @@
           "action": "Eat after your main food: occasional fire belch on enemies you hit in melee, 10 min.",
           "why": "Dragonbreath Chili stacks with Well Fed and adds a little threat on every melee hit (Method; Wowhead stacking guide). Eat it last.",
           "how": "Cooking 200: Recipe: Dragonbreath Chili: sold by Super-Seller 680 (Desolace, near Gelkis Village 40,79) [neutral], 70s | drops from Searing Hatchling (seen 1x in Forever)",
-          "note": "Its fire proc scales with spell power in Forever.",
+          "note": "Dec 22 hotfix (Unofficial, foreverchanges.pro / BrokenMeta / MythicSim, read Dec 28): spell power scaling removed (coefficient now 0, base fire proc damage unchanged).",
           "from_level": 25,
           "show": "list"
         },
@@ -31502,7 +31554,7 @@
           "action": "Eat after your main food: occasional fire belch on enemies you hit in melee, 10 min.",
           "why": "Dragonbreath Chili stacks with Well Fed and gives a little AoE threat (Method). Eat it after your main food.",
           "how": "Cooking 200: Recipe: Dragonbreath Chili: sold by Super-Seller 680 (Desolace, near Gelkis Village 40,79) [neutral], 70s | drops from Searing Hatchling (seen 1x in Forever)",
-          "note": "Its fire proc scales with spell power in Forever (Wowhead), which fits a Paladin tank.",
+          "note": "Stacks with Well Fed for a little AoE threat. Dec 22 hotfix (Unofficial, foreverchanges.pro / BrokenMeta / MythicSim, read Dec 28): spell power scaling removed (coefficient now 0, base fire proc damage unchanged).",
           "from_level": 25,
           "show": "list"
         },
