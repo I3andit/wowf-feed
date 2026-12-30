@@ -103,6 +103,26 @@ Both are compared only once the game sync sends the worn weapon's own speed (WoW
 
 Worn gear arrives from the game in the client's own units. The page turns crit and hit rating into percent (14 and 10 rating to 1%) and reads single-school damage under the client's names as `shadow`, `fire`, `frost` and `nature`, so `stats` in the feed stay in percent and short names.
 
+### The game's own answer: synced `weights`, `build` and `picks` (added 2026-12-30)
+
+Since WoWForeverSync 1.3.0 and War Table 1.24.1 the game sync carries, per character, what the War Table addon itself uses and says. The page shows that and works out no second answer. None of it is in the feed and none of it is yours to send: it comes from the game through `POST /api/sync`, and the page reads it from `GET /api/game`.
+
+| Field on a character's game record | Meaning |
+|---|---|
+| `weights` | The stat weights the addon is scoring with right now, `{ stat: points }`, same keys as `STAT_WEIGHTS`. Since War Table 1.24.0 the shaman's `hit`, `slow` and `int` follow his talents, not his level. |
+| `build` | `{ wt, level, from, by, made, main, points, trees, mismatch }`. `points` is the talent points per tree (`[4, 34, 11]`), `trees` their names, `main` the tree with the most points, `made` the tree the weights were made for, `mismatch` a sentence when those two differ. `by` says what the weights follow: `talents`, `level` or `board`. `wt` is the addon's version and `level` the level all of it was read at. `points`, `trees` and `main` are left out when the game gave no talents. |
+| `picks` | The addon's "Go here next": `{ places, more, buy, toward, loading }`. `places` is at most five, best first, each `{ kind, name, short, count, gain, value, certain, party, ranked, items }` with at most three `items` (`{ name, id, score, slot, over, how, need }`). `kind` is `dungeon`, `quests`, `vendor`, `rep`, `craft`, `camp` or `honor`. `gain` is the sum of the upgrades, `value` what the trip is worth (a certain reward in full, a dungeon drop at three in ten). `buy` is gear that gold gets, `toward` gear with a requirement missing. `loading` counts items the game had not loaded when it was read. Left out when the ForeverMyBIS addon is not running. |
+
+How the page uses them.
+
+- **Weights.** `weightsOf` takes a character's synced `weights` first, when they were made at the level the page shows. The feed's `STAT_WEIGHTS` set and the page's built-in set are the fallback: a character not logged in since the addon update, the War Table switched off, or a level moved by hand on the page. Single-school damage (`shadow`, `fire`, `frost`, `nature`) has no weight in the addon, so it keeps the proportion to `sp` that the page's own set gives it.
+- **Build.** The character card shows "Talents 4/34/11 · Enhancement · from the game", and the `mismatch` sentence in orange when there is one.
+- **Pick.** Dungeon gear opens with "In game, War Table says: Go to X", the items to get there, the places after it, and the buy and work-toward lines. When a dungeon among the places is a row of `dungeons.DUNGEONS` (matched by name, "(new)" ignored), the first such dungeon is the one the section opens on.
+
+What this means for the feed. Keep adding `dungeons.LOOT` rows: they still fill the list under the pick, the tooltips and the gear sheet scores. Do not try to make the feed agree with the pick, and do not write a "best dungeon" of your own for a character whose record has `picks`: the page takes the pick from the game. The addon ranks from the ForeverMyBIS addon's data inside the game, which the feed cannot see, so its list can name an item your rows do not have and can score an item a little differently. That is expected. `STAT_WEIGHTS` is still read for a character whose record has no `weights`.
+
+A record without these fields shows the page exactly as it was before.
+
 ### Gear pick extras: `alts` and `stats` (optional, added 2026-11-10)
 
 Each pick in `gear.GEAR_SHEETS` may carry two more optional fields.

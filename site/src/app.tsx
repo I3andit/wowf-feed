@@ -584,7 +584,9 @@ function Bar({ value, max, color }: { value: number; max: number; color: string 
   );
 }
 
-function CharCard({ c, who, level, setLevel, skills, setSkill }: { c: CharData; who: Who; level: number; setLevel: (n: number) => void; skills: Record<string, number>; setSkill: (k: string, n: number) => void }) {
+function CharCard({ c, who, level, setLevel, skills, setSkill, game }: { c: CharData; who: Who; level: number; setLevel: (n: number) => void; skills: Record<string, number>; setSkill: (k: string, n: number) => void; game?: Record<string, GameChar> | null }) {
+  // Dec 30 2026: the talent build as the game has it (sync addon 1.3.0), and a warning when the gear weights were made for another one.
+  const build = buildOf(game ? game[who] : null);
   return (
     <div style={{ background: "linear-gradient(180deg, #1c1813 0%, #120f0c 100%)", border: `1px solid ${GOLD}`, borderLeft: `4px solid ${c.color}`, borderRadius: 10, padding: 16, color: INK }}>
       <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
@@ -592,6 +594,8 @@ function CharCard({ c, who, level, setLevel, skills, setSkill }: { c: CharData; 
         <div style={{ flex: "1 1 160px" }}>
           <div style={{ fontFamily: SERIF, fontSize: 22, color: c.color, lineHeight: 1.1 }}>{c.name} <RoleBadge who={who} /></div>
           <div style={{ fontSize: 13, color: MUTED }}>{c.line}</div>
+          {build ? <div style={{ fontSize: 12, color: INK, marginTop: 2 }} title={build.tip}>{build.text} <span style={{ color: MUTED, fontSize: 11 }}>· from the game</span></div> : null}
+          {build && build.mismatch ? <div style={{ fontSize: 12, color: ORANGE, marginTop: 2 }}>{build.mismatch}</div> : null}
         </div>
         <span style={{ fontSize: 11, color: GOLD_HI, border: `1px solid ${GOLD}`, borderRadius: 9999, padding: "2px 10px" }}>{c.role}</span>
       </div>
@@ -2078,7 +2082,15 @@ const DKEYS: string[] = WF_DATA.dungeons.DKEYS;
 // The upgrade score is stat priorities times stat changes: an estimate, not a simulation.
 type DLoot = { dkey: string; item: string; id?: number; icon?: string; q?: number; slot: string; type?: string; req?: number; boss?: string; quest?: string; rate?: string; stats?: Record<string, number>; for?: string[]; note?: string; _source?: string; _date?: string };
 type EqItem = { id: number; name: string; q?: number; ilvl?: number; sub?: string; loc?: string; stats?: Record<string, number> };
-type GameChar = { name?: string; level?: number; equipped?: Record<string, EqItem>; professions?: { name?: string; rank?: number; max?: number }[]; received_at?: number };
+// Dec 30 2026 (Jason: "now do release 3, the site shows the addon's pick"): since sync addon 1.3.0 a character's record
+// also carries the War Table addon's own answer: the stat weights it scores with, the talent build behind them and its
+// "Go here next" list. The page shows those and works out no second answer. All three are optional: a character not
+// logged in since, or one without the War Table, has none and the page uses its own weights as before.
+type GameBuild = { wt?: string; level?: number; from?: string; by?: string; made?: string; main?: string; points?: number[]; trees?: string[]; mismatch?: string };
+type GamePickItem = { name?: string; id?: number; score?: number; slot?: string; over?: string; how?: string; need?: string };
+type GamePlace = { kind?: string; name: string; short?: string; count?: number; gain?: number; value?: number; certain?: boolean; party?: boolean; ranked?: boolean; items?: GamePickItem[] };
+type GamePicks = { places?: GamePlace[]; more?: number; buy?: GamePickItem[]; toward?: GamePickItem[]; loading?: number };
+type GameChar = { name?: string; level?: number; equipped?: Record<string, EqItem>; professions?: { name?: string; rank?: number; max?: number }[]; received_at?: number; updated_at?: number; weights?: Record<string, number>; build?: GameBuild; picks?: GamePicks };
 type DCmp = { kind: "nosync" | "have" | "nostats" | "eqnostats" | "cmp"; replaces: string[]; deltas: [string, number][]; score: number; empty: boolean };
 const DLOOT: DLoot[] = (Array.isArray(WF_DATA.dungeons.LOOT) ? WF_DATA.dungeons.LOOT : []).filter((l: any) => !!l && typeof l.item === "string" && typeof l.slot === "string");
 // Who a loot row is for. A row with no `for` is from before Kestrik and means Corvin and the shaman; he needs "K" listed.
@@ -2210,8 +2222,32 @@ const FED_WEIGHTS: Record<string, boolean> = {};
 }
 // Drazhul scores with his own set when the feed sends one (STAT_WEIGHTS.D), else with Corvin's.
 // lv: the character's level, for the built-in steps. Left out, the set is the level 40 to 60 one.
+// g: the character's game record. When it carries the War Table's weights (sync addon 1.3.0) and they were made at the
+// level asked for, they are the set: change a weight in the addon, or respec, and the page follows on the next sync.
+// The built-in set and the feed's are the fallback.
 const WEIGHT_CACHE: Record<string, Record<string, number>> = {};
-function weightsOf(who: Who, lv?: number): Record<string, number> {
+const SCHOOL_KEYS: string[] = ["shadow", "fire", "frost", "nature", "arcane", "holy"];
+const SYNCED_WEIGHTS: WeakMap<object, Record<string, number>> = new WeakMap();
+function syncedWeights(who: Who, lv: number | undefined, g: GameChar | null | undefined): Record<string, number> | null {
+  const raw: unknown = g ? g.weights : null;
+  if (!g || !raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const at = g.build && typeof g.build.level === "number" ? g.build.level : g.level;
+  if (typeof lv === "number" && isFinite(lv) && typeof at === "number" && lv !== at) return null;
+  const hit = SYNCED_WEIGHTS.get(raw as object);
+  if (hit) return hit;
+  const w: Record<string, number> = {};
+  Object.keys(raw as Record<string, unknown>).forEach((k: string) => { const v = (raw as Record<string, unknown>)[k]; if (typeof v === "number" && isFinite(v)) w[k] = v; });
+  if (!Object.keys(w).length) return null;
+  // The addon has no weight for one school's damage; loot rows on the page have such stats. They keep the proportion
+  // to spell power that the page's own set gives them.
+  const own: Record<string, number> = STAT_WEIGHTS[who] || (who === "D" ? STAT_WEIGHTS.C : undefined) || {};
+  SCHOOL_KEYS.forEach((k: string) => { if (w[k] === undefined && typeof own[k] === "number") w[k] = own.sp && typeof w.sp === "number" ? Math.round(w.sp * own[k] / own.sp * 100) / 100 : own[k]; });
+  SYNCED_WEIGHTS.set(raw as object, w);
+  return w;
+}
+function weightsOf(who: Who, lv?: number, g?: GameChar | null): Record<string, number> {
+  const synced = syncedWeights(who, lv, g);
+  if (synced) return synced;
   const base: Record<string, number> = STAT_WEIGHTS[who] || (who === "D" ? STAT_WEIGHTS.C : undefined) || {};
   const steps = FED_WEIGHTS[who] ? undefined : LEVEL_WEIGHTS[who];
   if (!steps || typeof lv !== "number" || !isFinite(lv)) return base;
@@ -2338,6 +2374,90 @@ function dunPicks(dname: string, who: Who): { slot: string; p: GPick }[] {
   }));
   return out;
 }
+// The talent build the game reported, for the character card: "Talents 4/34/11 · Enhancement".
+function buildOf(g: GameChar | null | undefined): { text: string; tip: string; mismatch: string } | null {
+  const b = g ? g.build : null;
+  if (!b || typeof b !== "object" || !Array.isArray(b.points) || b.points.length !== 3 || !b.points.every((n: unknown) => typeof n === "number" && isFinite(n))) return null;
+  const trees = Array.isArray(b.trees) && b.trees.length === 3 && b.trees.every((t: unknown) => typeof t === "string") ? b.trees : null;
+  const tip = (trees ? b.points.map((n: number, i: number) => `${trees[i]} ${n}`).join(", ") + ". " : "") + "Read in game by the War Table addon" + (typeof b.wt === "string" ? ` ${b.wt}` : "") + (typeof b.level === "number" ? ` at level ${b.level}` : "") + "." + (b.by === "talents" ? " Gear weights follow these talents." : b.by === "board" ? " Gear weights are the board's set." : "");
+  return { text: `Talents ${b.points.join("/")}${typeof b.main === "string" && b.main ? ` · ${b.main}` : ""}`, tip, mismatch: typeof b.mismatch === "string" ? b.mismatch : "" };
+}
+// "Go here next" as the War Table has it in game, cut to what is well formed. null when the record has none.
+function picksOf(g: GameChar | null | undefined): { places: GamePlace[]; more: number; buy: GamePickItem[]; toward: GamePickItem[]; loading: number } | null {
+  const p = g ? g.picks : null;
+  if (!p || typeof p !== "object" || Array.isArray(p)) return null;
+  const items = (v: unknown): GamePickItem[] => (Array.isArray(v) ? v.filter((x: any) => !!x && typeof x === "object" && typeof x.name === "string" && !!x.name) : []);
+  const places: GamePlace[] = (Array.isArray(p.places) ? p.places : []).filter((x: any) => !!x && typeof x === "object" && typeof x.name === "string" && !!x.name).map((x: GamePlace) => ({ ...x, items: items(x.items) }));
+  const n = (v: unknown): number => (typeof v === "number" && isFinite(v) ? v : 0);
+  return { places, more: n(p.more), buy: items(p.buy), toward: items(p.toward), loading: n(p.loading) };
+}
+const plus = (v: number): string => `+${Math.round(v)}`;
+const many = (n: number, one: string, more: string): string => `${n} ${n === 1 ? one : more}`;
+// One place in the addon's own words (Guide.lua, G.nextLines), so the page and /war next read alike.
+function placeSum(p: GamePlace): string {
+  const c = typeof p.count === "number" ? p.count : (p.items || []).length;
+  if (p.kind === "dungeon" && p.ranked) return `${many(c, "drop", "drops")} ForeverMyBIS ranks above what you wear`;
+  if (p.kind === "dungeon") return `${many(c, "drop", "drops")} for you, ${plus(p.gain || 0)} if they all fall, about ${plus(p.value || 0)} a run`;
+  return `${many(c, "upgrade", "upgrades")}, ${plus(p.gain || 0)} for certain${p.party ? ", needs a group" : ""}`;
+}
+function pickNote(w: GamePickItem): string {
+  const how = w.need || w.how || "";
+  return `${w.over ? `over ${w.over}` : typeof w.score === "number" ? "empty slot" : "ForeverMyBIS's pick"}${how ? `. ${how.charAt(0).toUpperCase()}${how.slice(1)}` : ""}`;
+}
+const dunNameKey = (t: string): string => t.replace(/\s*\(new\)\s*$/i, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+// The War Table's answer at the top of Dungeon gear: where it says to go, what to get there, and the places after it.
+function WarPick({ g, name, synced, rows, onOpen }: { g: GameChar; name: string; synced: boolean; rows: { key: string; name: string }[]; onOpen: (key: string) => void }) {
+  const p = picksOf(g);
+  if (!p) return null;
+  const top = p.places[0];
+  const rowOf = (pl: GamePlace) => (pl.kind === "dungeon" ? rows.find((r: { key: string; name: string }) => dunNameKey(r.name) === dunNameKey(pl.name)) : undefined);
+  const item = (w: GamePickItem, i: number) => (
+    <div key={i} style={{ fontSize: 12, lineHeight: 1.4 }}>
+      {typeof w.score === "number" ? <span style={{ color: FEL, fontWeight: 700 }}>+{w.score} </span> : null}<span style={{ color: INK }}>{w.name}</span> <span style={{ color: MUTED }}>({pickNote(w)})</span>
+    </div>
+  );
+  const topRow = top ? rowOf(top) : undefined;
+  const lvNote = g.build && typeof g.build.level === "number" ? ` at level ${g.build.level}` : "";
+  return (
+    <div className="wf-pop" style={{ marginBottom: 12, padding: 12, borderRadius: 10, border: `1px solid ${GOLD}`, borderLeft: `4px solid ${GOLD_HI}`, background: "linear-gradient(180deg, #2a2012, #14100b)" }}>
+      <div style={{ fontSize: 11, letterSpacing: ".1em", textTransform: "uppercase", color: GOLD }}>In game, War Table says</div>
+      {top ? (
+        <>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: 8, marginTop: 2 }}>
+            <span style={{ fontFamily: SERIF, fontSize: 20, color: GOLD_HI, lineHeight: 1.2 }}>Go to {top.name}</span>
+            {top.kind === "dungeon" ? <span className="wf-dun-tag" style={{ color: MUTED }}>Dungeon</span> : <span className="wf-dun-tag" style={{ color: FEL }}>Certain</span>}
+            {topRow ? <button type="button" className="wf-btn" onClick={() => onOpen(topRow.key)} style={{ padding: "2px 10px", borderRadius: 6, border: `1px solid ${GOLD}`, background: "transparent", color: GOLD_HI, fontSize: 12 }}>Show its drops</button> : null}
+          </div>
+          <div style={{ fontSize: 13, color: INK, margin: "2px 0 6px" }}>{placeSum(top)}.</div>
+          <div style={{ display: "grid", gap: 2 }}>{(top.items || []).map(item)}</div>
+          {typeof top.count === "number" && top.count > (top.items || []).length ? <div style={{ fontSize: 11, color: MUTED }}>and {top.count - (top.items || []).length} more there.</div> : null}
+          {p.places.length > 1 ? (
+            <div style={{ display: "grid", gap: 3, marginTop: 8, paddingTop: 8, borderTop: "1px solid #3a3020" }}>
+              {p.places.slice(1).map((pl: GamePlace, i: number) => {
+                const r = rowOf(pl);
+                return (
+                  <div key={pl.name} style={{ fontSize: 12, lineHeight: 1.4 }}>
+                    <span style={{ color: MUTED }}>{i + 2}. </span>
+                    {r ? <button type="button" className="wf-btn" onClick={() => onOpen(r.key)} style={{ padding: 0, border: "none", background: "transparent", color: GOLD_HI, fontSize: 12, textDecoration: "underline" }}>{pl.name}</button> : <span style={{ color: GOLD_HI }}>{pl.name}</span>}
+                    <span style={{ color: MUTED }}>{pl.kind === "dungeon" ? " (dungeon)" : ""}: {placeSum(pl)}.{(pl.items || [])[0] ? ` Best: ${(pl.items || [])[0].name}.` : ""}</span>
+                  </div>
+                );
+              })}
+              {p.more > 0 ? <div style={{ fontSize: 11, color: MUTED }}>and {many(p.more, "more place", "more places")} with less to give.</div> : null}
+            </div>
+          ) : null}
+        </>
+      ) : <div style={{ fontSize: 14, color: INK, marginTop: 2 }}>Nothing a trip can get {name} right now beats what is worn.</div>}
+      {p.buy.length ? <div style={{ fontSize: 12, lineHeight: 1.4, marginTop: 8 }}><span style={{ color: GOLD }}>Buy or have made: </span>{p.buy.map((w: GamePickItem, i: number) => <span key={i} style={{ color: INK }}>{i ? ", " : ""}{w.name}{typeof w.score === "number" ? <span style={{ color: FEL }}> +{w.score}</span> : null}{w.how ? <span style={{ color: MUTED }}> ({w.how})</span> : null}</span>)}</div> : null}
+      {p.toward.length ? <div style={{ fontSize: 12, lineHeight: 1.4, marginTop: 4 }}><span style={{ color: GOLD }}>Work toward: </span>{p.toward.map((w: GamePickItem, i: number) => <span key={i} style={{ color: INK }}>{i ? ", " : ""}{w.name}{typeof w.score === "number" ? <span style={{ color: FEL }}> +{w.score}</span> : null}{w.need ? <span style={{ color: MUTED }}> ({w.need})</span> : null}</span>)}</div> : null}
+      {p.loading > 0 ? <div style={{ fontSize: 11, color: ORANGE, marginTop: 6 }}>{many(p.loading, "item was", "items were")} still loading in game when this was read, so the list may be short. Type /reload in game once more.</div> : null}
+      <div style={{ fontSize: 11, color: MUTED, lineHeight: 1.4, marginTop: 6 }}>
+        Read from the game {agoText(g.updated_at || g.received_at)}{lvNote}. Quest rewards, vendors and crafts are certain and count in full, a dungeon drop at three in ten. /war next in game has the full list.
+        {synced ? " The scores below use the weights the War Table sent with it." : ""}
+      </div>
+    </div>
+  );
+}
 function agoText(sec?: number): string {
   if (!sec) return "";
   const d = Math.max(0, Date.now() / 1000 - sec);
@@ -2349,7 +2469,7 @@ function DungeonGear({ who, lv, game, ck, toggle }: { who: Who; lv: number; game
   const name = whoName(who);
   const g = game && game[who] ? game[who] : null;
   const eq = g && g.equipped && Object.keys(g.equipped).length ? g.equipped : null;
-  const w = weightsOf(who, lv);
+  const w = weightsOf(who, lv, g);
   const eqStats = !!eq && Object.keys(eq).some((k: string) => !!eq[k] && !!eq[k].stats);
   const rows: DRow[] = useMemo(() => DUNGEONS.map((r: string[], i: number) => {
     const key = DKEYS[i];
@@ -2362,7 +2482,9 @@ function DungeonGear({ who, lv, game, ck, toggle }: { who: Who; lv: number; game
   }), [who, lv, game, ck]);
   const [pick, setPick] = useState<Record<string, string>>({});
   // Opens on the dungeon most worth running now: in range, not cleared, most upgrades, then closest to this level.
-  const auto = rows.filter((r: DRow) => r.inRange && !r.done).sort((a: DRow, b: DRow) => b.ups - a.ups || Math.abs((a.lo + a.hi) / 2 - lv) - Math.abs((b.lo + b.hi) / 2 - lv))[0] ?? rows.find((r: DRow) => r.lo > lv) ?? rows[rows.length - 1];
+  // Dec 30 2026: when the game sync carries the War Table's "Go here next", its first dungeon that this list has opens.
+  const warTop = (picksOf(g) || { places: [] as GamePlace[] }).places.filter((pl: GamePlace) => pl.kind === "dungeon").map((pl: GamePlace) => rows.find((r: DRow) => dunNameKey(r.name) === dunNameKey(pl.name))).filter((r: DRow | undefined) => !!r)[0];
+  const auto = warTop ?? rows.filter((r: DRow) => r.inRange && !r.done).sort((a: DRow, b: DRow) => b.ups - a.ups || Math.abs((a.lo + a.hi) / 2 - lv) - Math.abs((b.lo + b.hi) / 2 - lv))[0] ?? rows.find((r: DRow) => r.lo > lv) ?? rows[rows.length - 1];
   const cur = rows.find((r: DRow) => r.key === pick[who]) ?? auto;
   if (!cur) return null;
   const usable = (l: DLoot) => !l.req || l.req <= lv;
@@ -2385,6 +2507,7 @@ function DungeonGear({ who, lv, game, ck, toggle }: { who: Who; lv: number; game
   };
   return (
     <Frame accent={color} title={`Dungeon gear · ${name}`} icon={whoIcon(who)} right={<span style={{ fontSize: 12, color: g ? INK : MUTED }}>{g ? `Gear read from the game ${agoText(g.received_at)}` : `No game sync for ${name} yet`}</span>}>
+      {g ? <WarPick g={g} name={name} synced={!!syncedWeights(who, lv, g)} rows={rows} onOpen={(key: string) => setPick((p: Record<string, string>) => ({ ...p, [who]: key }))} /> : null}
       <div className="wf-dun-chips">
         {rows.map((r: DRow) => (
           <button key={r.key} type="button" className={`wf-btn wf-dun-chip${r.inRange ? " wf-dun-chip-in" : ""}${r.key === cur.key ? " wf-dun-chip-on" : ""}`} aria-pressed={r.key === cur.key} onClick={() => setPick((p: Record<string, string>) => ({ ...p, [who]: r.key }))} title={`${r.name} · levels ${r.lv}${r.done ? " · cleared" : ""}`}>
@@ -2458,7 +2581,7 @@ function gearScore(item: string, stats: Record<string, number> | undefined, shee
   if (!st) return null;
   const slot = row ? row.slot : SHEET_SLOT[sheetSlot.toLowerCase()] || sheetSlot;
   const g = game && game[who] ? game[who] : null;
-  const w0 = weightsOf(who, g && typeof g.level === "number" ? g.level : undefined);
+  const w0 = weightsOf(who, g && typeof g.level === "number" ? g.level : undefined, g);
   const w = dSlot(slot) === "ranged" && w0.wand !== undefined ? { ...w0, dps: w0.wand } : w0;
   const eq = g && g.equipped && Object.keys(g.equipped).length ? g.equipped : null;
   return { score: Math.round((dScore(st, w) + (w.slow || 0) * slowOf(st, SPEED_REF[dSlot(slot)])) * 10) / 10, c: dunCompare({ dkey: "", item, id: row ? row.id : undefined, slot, stats: st }, eq, w0) };
@@ -4586,7 +4709,7 @@ export default function App() {
           {showK ? <NextDing who="K" level={lvK} setLevel={setLvK} skills={st.sk} guide={guide.druid ?? ""} setGuide={(v: string) => setGuide("druid", v)} caps={caps} /> : null}
           {showD ? <NextDing who="D" level={lvD} setLevel={setLvD} skills={st.sk} guide={guide.warlockD ?? GUIDE_DEFAULT.warlock} setGuide={(v: string) => setGuide("warlockD", v)} caps={caps} /> : null}
           {showP ? <OsricDing lv={lvP} setLv={setLvP} goPage={view === "both" ? () => setView("P") : undefined} /> : null}
-          {pOnly ? <OsricCard lv={lvP} setLv={setLvP} skills={st.sk} /> : view !== "both" ? <CharCard c={charOf(view)} who={view} level={lvOf(view)} setLevel={setLvOf(view)} skills={st.sk} setSkill={setSkill} /> : null}
+          {pOnly ? <OsricCard lv={lvP} setLv={setLvP} skills={st.sk} /> : view !== "both" ? <CharCard c={charOf(view)} who={view} level={lvOf(view)} setLevel={setLvOf(view)} skills={st.sk} setSkill={setSkill} game={game} /> : null}
         </Grid>
       </Section>
 
@@ -4762,10 +4885,10 @@ export default function App() {
       {view === "both" ? (
       <Section heading="Characters" id="chars" caption="Set levels with the gold badge (− / type / +) and skills with − / +. Progress saves on the EliteDesk; backup codes are under Saves at the bottom.">
         <Grid columns={view === "both" ? 2 : 1} plain>
-          {showC ? <CharCard c={CHARS[1]} who="C" level={lvC} setLevel={setLvC} skills={st.sk} setSkill={setSkill} /> : null}
-          {showV ? <CharCard c={CHARS[0]} who="V" level={lvV} setLevel={setLvV} skills={st.sk} setSkill={setSkill} /> : null}
-          {showK ? <CharCard c={CHARS[2]} who="K" level={lvK} setLevel={setLvK} skills={st.sk} setSkill={setSkill} /> : null}
-          {showD ? <CharCard c={charOf("D")} who="D" level={lvD} setLevel={setLvD} skills={st.sk} setSkill={setSkill} /> : null}
+          {showC ? <CharCard c={CHARS[1]} who="C" level={lvC} setLevel={setLvC} skills={st.sk} setSkill={setSkill} game={game} /> : null}
+          {showV ? <CharCard c={CHARS[0]} who="V" level={lvV} setLevel={setLvV} skills={st.sk} setSkill={setSkill} game={game} /> : null}
+          {showK ? <CharCard c={CHARS[2]} who="K" level={lvK} setLevel={setLvK} skills={st.sk} setSkill={setSkill} game={game} /> : null}
+          {showD ? <CharCard c={charOf("D")} who="D" level={lvD} setLevel={setLvD} skills={st.sk} setSkill={setSkill} game={game} /> : null}
           {showP ? <OsricCard lv={lvP} setLv={setLvP} skills={st.sk} /> : null}
         </Grid>
       </Section>
