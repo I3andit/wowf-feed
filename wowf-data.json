@@ -18237,25 +18237,25 @@
       [
         "Uldaman → BRD",
         "36–60",
-        "Disease Cleansing for RFD; Grounding for BRD; also Poison Cleansing for ZF, Mara, Antu'sul and Noxxion; Cure Disease or Poison as seen; Earth Shock casters; you cannot Remove Curse. Sub-dungeons: click the preset. Classic rows unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026); Krol'dok and Alcaz from Wowhead/Mobalytics 21–23 Nov 2026",
+        "Disease Cleansing for RFD; Grounding for BRD; also Poison Cleansing for ZF, Mara, Antu'sul and Noxxion; Cure Disease or Poison as seen; Earth Shock casters; you cannot Remove Curse. Sub-dungeons: click the preset. Loot for Zanjiro scored in Dungeon gear for Sunken Temple and Blackrock Depths (Forever item data, Dec 30 2026); utility notes below are Classic and unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026); Krol'dok and Alcaz from Wowhead/Mobalytics 21–23 Nov 2026",
         "Stats hidden until items drop; Felhunter for casters; Banish Uldaman earth elementals, Mara Noxxion and BRD fire elementals; Succubus for Krol'dok ogres and Alcaz naga/Defias; Spell Lock Nar'gurk, Ca'zass Polymorph and Dark Iron casters. Classic rows unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026); Krol'dok Wowhead 23 Nov 2026, Alcaz Mobalytics 21 Nov 2026"
       ],
       [
         "Blackmaw Hold (new)",
         "55–60",
-        "Corrupted furbolg; loot: scored for Zanjiro in Dungeon gear, best picks Flameslash Crescent (Impaan the Imprisoner), Horns of Varrox (Varrox Bleakhoof) and Engraved Band (Blackmaw Reclamation quest) (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Tremor for Withermaw and Varrox fears; Earth Shock Impaan and Varrox Shadow Bolt Volley; Grounding for demon casters (Mobalytics 21 Nov 2026)",
+        "Corrupted furbolg; loot: scored for Zanjiro in Dungeon gear with his addon weights, best picks Flameslash Crescent (Impaan the Imprisoner), Horns of Varrox (Varrox Bleakhoof) and Nature Guardian's Legguards (trash); best per slot in More notes (Unofficial, Icy Veins DB, wowsims Forever database, read Dec 30 2026); Tremor for Withermaw and Varrox fears; Earth Shock Impaan and Varrox Shadow Bolt Volley; Grounding for demon casters (Mobalytics 21 Nov 2026)",
         "Azshara, new, 55-60; loot: Warlock loot not scored yet; Horde quests and prep in More notes (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Felhunter; Impaan and Varrox are Demons — Banish or Subjugate (rank 3 at 58 for the level cap); Spell Lock Impaan and Varrox Shadow Bolt Volley; no Fear near uncleared packs (Mobalytics 21 Nov 2026)"
       ],
       [
         "Strat · Scholo · LBRS/UBRS · DM",
         "55–60",
-        "Purge Gandling's Shadow Shield; Disease Cleansing and Poison Cleansing (Strat); Tremor for Strat fears; Earth Shock casters; you cannot Remove Curse (banshee curses). Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026)",
+        "Purge Gandling's Shadow Shield; Disease Cleansing and Poison Cleansing (Strat); Tremor for Strat fears; Earth Shock casters; you cannot Remove Curse (banshee curses). Loot for Zanjiro scored in Dungeon gear for Stratholme, Scholomance, LBRS, UBRS and Dire Maul (Forever item data, Dec 30 2026); utility notes are Classic and unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026)",
         "Dreadmist set; Felcloth Bag pattern; Felhunter default; Devour Gandling's Shadow Shield; Succubus only on Strat Live; Balnazzar and Immol'thar are Subjugate/Banish if still Demons. Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026)"
       ],
       [
         "Shaper's Terrace (new)",
         "58–60",
-        "Titan facility, constructs don't fear; loot: scored for Zanjiro in Dungeon gear, best picks Hammer of Thundering Hooves (Thunderhoof), Pylon Poker (trash) and Dinofrill Casque (Thunderhoof) (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); bring Power Crystals for the console bosses and Nanaya; Poison Cleansing for Venomridge and Vitrix; Earth Shock Thunderhoof lightning and Bolt Chain Lightning; Grounding for Nanaya; Fire Resistance for Cinder (Mobalytics 21 Nov 2026)",
+        "Titan facility, constructs don't fear; loot: scored for Zanjiro in Dungeon gear with his addon weights, best picks Hammer of Thundering Hooves (Thunderhoof), Pylon Poker (trash) and Spiderchitin Wrap (Venomridge); best per slot in More notes (Unofficial, Icy Veins DB, wowsims Forever database, read Dec 30 2026); bring Power Crystals for the console bosses and Nanaya; Poison Cleansing for Venomridge and Vitrix; Earth Shock Thunderhoof lightning and Bolt Chain Lightning; Grounding for Nanaya; Fire Resistance for Cinder (Mobalytics 21 Nov 2026)",
         "Un'Goro, new, 58-60; loot: Warlock loot not scored yet; Power Crystal prep and Horde quests in More notes (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Felhunter; CoE; Banish fire elementals at Cinder's red panel; Spell Lock Thunderhoof and Bolt Chain Lightning; don't Fear Titan constructs; Bolt is Nature-immune, Shadow still works (Mobalytics 21 Nov 2026)"
       ]
     ],
@@ -22287,233 +22287,6 @@
       },
       {
         "dkey": "blackmaw",
-        "item": "Flameslash Crescent",
-        "id": 280056,
-        "icon": "inv_weapon_halberd_10",
-        "q": 3,
-        "slot": "Two-Hand",
-        "type": "Axe",
-        "req": 54,
-        "boss": "Impaan the Imprisoner",
-        "rate": "32.7% (Forever, Icy Veins DB)",
-        "stats": {
-          "dps": 50.6,
-          "str": 19,
-          "int": 8,
-          "hit": 1.5,
-          "crit": 1.0
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Speed 3.60. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280056 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Impish Chain Hood",
-        "id": 280058,
-        "icon": "inv_helmet_17",
-        "q": 3,
-        "slot": "Head",
-        "type": "Mail",
-        "req": 54,
-        "boss": "Impaan the Imprisoner",
-        "rate": "29.1% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 284,
-          "sta": 19,
-          "spi": 16,
-          "ap": 34
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280058 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Cloak of the Fleshborer",
-        "id": 280062,
-        "icon": "inv_misc_cape_11",
-        "q": 3,
-        "slot": "Back",
-        "req": 55,
-        "boss": "Withermaw",
-        "rate": "30.1% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 43,
-          "str": 6,
-          "agi": 6,
-          "sta": 6,
-          "int": 6,
-          "spi": 6
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280062 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Withering Grips",
-        "id": 280064,
-        "icon": "inv_gauntlets_04",
-        "q": 3,
-        "slot": "Hands",
-        "type": "Leather",
-        "req": 55,
-        "boss": "Withermaw",
-        "rate": "29.8% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 106,
-          "sta": 14,
-          "int": 12,
-          "sp": 16
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280064 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Lucky Shovelnose Tuft",
-        "id": 280060,
-        "icon": "ability_hunter_pet_boar",
-        "q": 3,
-        "slot": "Trinket",
-        "req": 55,
-        "boss": "Bonesnout the Unbroken",
-        "rate": "32.3% (Forever, Icy Veins DB)",
-        "stats": {
-          "str": 11,
-          "spi": 11
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Use: +5% dodge for 15 s, 5 min cooldown (dodge is not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280060 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Veilpiercer Girdle",
-        "id": 280070,
-        "icon": "inv_belt_26",
-        "q": 3,
-        "slot": "Waist",
-        "type": "Leather",
-        "req": 56,
-        "boss": "Elder Shaman Bloodmane",
-        "rate": "24.6% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 97,
-          "agi": 8,
-          "sta": 13,
-          "spi": 8
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+9 Defense (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280070 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Shamanic Wristguards",
-        "id": 280069,
-        "icon": "inv_bracer_08",
-        "q": 3,
-        "slot": "Wrist",
-        "type": "Mail",
-        "req": 56,
-        "boss": "Elder Shaman Bloodmane",
-        "rate": "25.1% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 157,
-          "sta": 13,
-          "int": 10,
-          "mp5": 3
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280069 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Flamebreak Talisman",
-        "id": 280071,
-        "icon": "inv_misc_qirajicrystal_02",
-        "q": 3,
-        "slot": "Trinket",
-        "req": 56,
-        "boss": "Unbound Spirit",
-        "rate": "32.4% (Forever, Icy Veins DB)",
-        "for": [
-          "V"
-        ],
-        "note": "+17 Fire Resistance. Use: +33 Agility for 30 s, +33 more near an elemental, 5 min cooldown (not scored). No stats the weights can score. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280071 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Behemoth Bones",
-        "id": 280065,
-        "icon": "inv_misc_bone_01",
-        "q": 3,
-        "slot": "Trinket",
-        "req": 56,
-        "boss": "Blackmaw Behemoth",
-        "rate": "32% (ConquestCapped)",
-        "stats": {
-          "ap": 34
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Use: heals you and your nearest ally for 480 to 530, 5 min cooldown (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280065 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Blackmaw Chain Belt",
-        "id": 280067,
-        "icon": "inv_belt_12",
-        "q": 3,
-        "slot": "Waist",
-        "type": "Mail",
-        "req": 56,
-        "boss": "Blackmaw Behemoth",
-        "rate": "31% (ConquestCapped)",
-        "stats": {
-          "armor": 202,
-          "agi": 17,
-          "sta": 12
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+1% dodge (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280067 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
         "item": "Horns of Varrox",
         "id": 280076,
         "icon": "inv_helmet_55",
@@ -22524,157 +22297,15 @@
         "boss": "Varrox Bleakhoof",
         "rate": "30.3% (Forever, Icy Veins DB)",
         "stats": {
-          "armor": 141,
           "sta": 18,
-          "ap": 48
+          "ap": 48,
+          "armor": 141
         },
         "for": [
           "V"
         ],
-        "note": "+12 Shadow Resistance. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280076 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Scalding Flamehoof",
-        "id": 280074,
-        "icon": "inv_misc_foot_centaur",
-        "q": 3,
-        "slot": "Trinket",
-        "req": 57,
-        "boss": "Varrox Bleakhoof",
-        "rate": "33% (Forever, Icy Veins DB)",
-        "stats": {
-          "str": 4,
-          "agi": 4,
-          "sta": 4,
-          "int": 4,
-          "spi": 4
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Use: +14% movement speed but +14% Fire damage taken for 20 s, 5 min cooldown (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280074 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Lunarlight Robe",
-        "id": 280079,
-        "icon": "inv_chest_leather_03",
-        "q": 3,
-        "slot": "Chest",
-        "type": "Leather",
-        "req": 52,
-        "boss": "Moontouched Wanderer (rare)",
-        "rate": "47.8% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 163,
-          "sta": 17,
-          "spi": 14
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Spells ignore 6 magic resistance (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280079 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Apprentice's Protective Treads",
-        "id": 280078,
-        "icon": "inv_boots_08",
-        "q": 3,
-        "slot": "Feet",
-        "type": "Leather",
-        "req": 52,
-        "boss": "Gortek the Apprentice (rare)",
-        "rate": "46.8% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 112,
-          "agi": 11,
-          "sta": 12,
-          "crit": 1.0
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280078 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Nature Guardian's Legguards",
-        "id": 287029,
-        "icon": "inv_pants_06",
-        "q": 3,
-        "slot": "Legs",
-        "type": "Leather",
-        "req": 52,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 142,
-          "int": 22,
-          "mp5": 7,
-          "nature": 24
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287029 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Blackmaw Bindings",
-        "id": 287030,
-        "icon": "inv_bracer_10",
-        "q": 3,
-        "slot": "Wrist",
-        "type": "Mail",
-        "req": 54,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 153,
-          "agi": 14,
-          "spi": 6,
-          "sp": 10
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287030 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Spearfisher's Waders",
-        "id": 287031,
-        "icon": "inv_pants_06",
-        "q": 3,
-        "slot": "Legs",
-        "type": "Mail",
-        "req": 53,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 301,
-          "agi": 17,
-          "int": 19
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+0.8% dodge and +8 Fishing (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287031 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280076 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -22694,8 +22325,262 @@
         "for": [
           "V"
         ],
-        "note": "Up to +11 spell damage against Demons (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287035 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287035 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Cloak of the Fleshborer",
+        "id": 280062,
+        "icon": "inv_misc_cape_11",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 55,
+        "boss": "Withermaw",
+        "rate": "30.1% (Forever, Icy Veins DB)",
+        "stats": {
+          "str": 6,
+          "agi": 6,
+          "sta": 6,
+          "int": 6,
+          "spi": 6,
+          "armor": 43
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280062 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Furbolg Rib Protector",
+        "id": 280084,
+        "q": 3,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 52,
+        "boss": "Sabella No-Eyes",
+        "stats": {
+          "agi": 20,
+          "sta": 15,
+          "hit": 1.5,
+          "armor": 338
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Shamanic Wristguards",
+        "id": 280069,
+        "icon": "inv_bracer_08",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Elder Shaman Bloodmane",
+        "rate": "25.1% (Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 13,
+          "int": 10,
+          "mp5": 3,
+          "armor": 157
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280069 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Withering Grips",
+        "id": 280064,
+        "icon": "inv_gauntlets_04",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Withermaw",
+        "rate": "29.8% (Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 14,
+          "int": 12,
+          "sp": 16,
+          "armor": 106
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280064 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Blackmaw Chain Belt",
+        "id": 280067,
+        "icon": "inv_belt_12",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Blackmaw Behemoth",
+        "rate": "31% (ConquestCapped)",
+        "stats": {
+          "agi": 17,
+          "sta": 12,
+          "armor": 202
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280067 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Nature Guardian's Legguards",
+        "id": 287029,
+        "icon": "inv_pants_06",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "int": 22,
+          "nature": 24,
+          "mp5": 7,
+          "armor": 142
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287029 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Apprentice's Protective Treads",
+        "id": 280078,
+        "icon": "inv_boots_08",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Gortek the Apprentice (rare)",
+        "rate": "46.8% (Forever, Icy Veins DB)",
+        "stats": {
+          "agi": 11,
+          "sta": 12,
+          "crit": 1.0,
+          "armor": 112
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280078 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Engraved Band",
+        "id": 260219,
+        "icon": "inv_jewelcrafting_70_lvlupring_purple",
+        "q": 3,
+        "slot": "Finger",
+        "quest": "Blackmaw Reclamation",
+        "stats": {
+          "str": 14,
+          "spi": 10,
+          "crit": 0.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260219 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Behemoth Bones",
+        "id": 280065,
+        "icon": "inv_misc_bone_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 56,
+        "boss": "Blackmaw Behemoth",
+        "rate": "32% (ConquestCapped)",
+        "stats": {
+          "ap": 34
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: heals you and your nearest ally for 480 to 530, 5 min cooldown (Use effects are not scored). Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280065 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Lucky Shovelnose Tuft",
+        "id": 280060,
+        "icon": "ability_hunter_pet_boar",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 55,
+        "boss": "Bonesnout the Unbroken",
+        "rate": "32.3% (Forever, Icy Veins DB)",
+        "stats": {
+          "str": 11,
+          "spi": 11
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: +5% dodge for 15 sec, 5 min cooldown (Use effects are not scored). Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280060 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "icon": "inv_weapon_halberd_10",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 54,
+        "boss": "Impaan the Imprisoner",
+        "rate": "32.7% (Forever, Icy Veins DB)",
+        "stats": {
+          "dps": 50.6,
+          "speed": 3.6,
+          "str": 19,
+          "int": 8,
+          "crit": 1.0,
+          "hit": 1.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280056 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -22708,6 +22593,7 @@
         "quest": "Claws That Rend, Tusks that Gore",
         "stats": {
           "dps": 46.5,
+          "speed": 3.4,
           "str": 13,
           "agi": 11,
           "sta": 12,
@@ -22716,141 +22602,55 @@
         "for": [
           "V"
         ],
-        "note": "Speed 3.40. Green quest reward; choice of Great Bear Claw, Staff of Wild Beasts or Wild Malleus. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/260215 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260215 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
         "dkey": "blackmaw",
-        "item": "Guidance of Ursoc",
-        "id": 279891,
-        "q": 2,
-        "slot": "Back",
-        "quest": "The Twin Bears",
-        "stats": {
-          "armor": 37,
-          "str": 10,
-          "sta": 4
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Green cloak; +2% movement speed in Forest and Grassland areas (not scored). Needs Neutral Timbermaw Hold. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/279891 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Wisdom of Ursol",
-        "id": 279892,
-        "q": 2,
-        "slot": "Back",
-        "quest": "The Twin Bears",
-        "stats": {
-          "armor": 37,
-          "int": 10,
-          "sp": 5,
-          "heal": 14
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Green cloak; caster choice. Needs Neutral Timbermaw Hold. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/279892 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Ouroboros Ring",
-        "id": 260216,
+        "item": "Bloody Claws of Attack",
+        "id": 280068,
+        "icon": "inv_misc_monsterclaw_01",
         "q": 3,
-        "slot": "Finger",
-        "quest": "Blackmaw Reclamation",
+        "slot": "One-Hand",
+        "type": "Fist",
+        "req": 56,
+        "boss": "Elder Shaman Bloodmane",
         "stats": {
-          "str": 7,
-          "sta": 13,
-          "armor": 100
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Blue quest reward; one of four rings. Needs Neutral Timbermaw Hold and Blackmaw Counter-Offensive. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/260216 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Eagle's Head Signet",
-        "id": 260217,
-        "q": 3,
-        "slot": "Finger",
-        "quest": "Blackmaw Reclamation",
-        "stats": {
-          "agi": 14,
-          "int": 8,
-          "spi": 7
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/260217 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Malefactor's End",
-        "id": 260218,
-        "q": 3,
-        "slot": "Finger",
-        "quest": "Blackmaw Reclamation",
-        "stats": {
-          "sta": 6,
-          "int": 14,
-          "mp5": 4
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/260218 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "blackmaw",
-        "item": "Engraved Band",
-        "id": 260219,
-        "q": 3,
-        "slot": "Finger",
-        "quest": "Blackmaw Reclamation",
-        "stats": {
-          "str": 14,
-          "spi": 10,
+          "dps": 40.2,
+          "speed": 2.6,
+          "ap": 8,
           "crit": 0.5
         },
         "for": [
           "V"
         ],
-        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/260219 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
         "_date": "2026-12-30"
       },
       {
-        "dkey": "blackmaw",
-        "item": "Nama's Cherished Necklace",
-        "id": 279893,
-        "q": 2,
-        "slot": "Neck",
-        "quest": "A Lost Memento",
+        "dkey": "shaper",
+        "item": "Dinofrill Casque",
+        "id": 280019,
+        "icon": "inv_helmet_56",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Thunderhoof",
+        "rate": "30.3% (Forever, Icy Veins DB)",
         "stats": {
-          "sta": 9,
-          "ap": 12
+          "agi": 17,
+          "sta": 24,
+          "crit": 1.0,
+          "armor": 301
         },
         "for": [
           "V"
         ],
-        "note": "Green; +19 Attack Power against Humanoids (not scored). Starts from a necklace dropped by Legashi Slayers inside. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/279893 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280019 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -22870,8 +22670,195 @@
         "for": [
           "V"
         ],
-        "note": "+4 to all resistances (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280009 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280009 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Crystalline Pauldrons",
+        "id": 279904,
+        "icon": "inv_shoulder_26",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Mail",
+        "req": 1,
+        "quest": "Crystalline Elements",
+        "stats": {
+          "sta": 19,
+          "crit": 0.5,
+          "sp": 15,
+          "armor": 274
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279904 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Regal Direhorn Drape",
+        "id": 280045,
+        "icon": "inv_misc_cape_18",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Direhorn Matriarch",
+        "rate": "32% (Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 11,
+          "ap": 18,
+          "sp": 12,
+          "armor": 45
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280045 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Spiderchitin Wrap",
+        "id": 280016,
+        "icon": "inv_chest_plate07",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Leather",
+        "req": 58,
+        "boss": "Venomridge",
+        "rate": "28.9% (Forever, Icy Veins DB)",
+        "stats": {
+          "str": 18,
+          "sta": 24,
+          "armor": 176
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Increased Feral Combat +1. Not scored. Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280016 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Tattered Explorer's Cuffs",
+        "id": 287039,
+        "icon": "inv_bracer_16",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "str": 8,
+          "sta": 13,
+          "sp": 5,
+          "heal": 15,
+          "armor": 74
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287039 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Albinofur Grips",
+        "id": 280026,
+        "icon": "inv_gauntlets_26",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Snowtalon",
+        "rate": "47.5% from Snowtalon (Forever, Icy Veins DB)",
+        "stats": {
+          "agi": 12,
+          "sta": 18,
+          "armor": 231
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280026 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Deeproar Cord",
+        "id": 280011,
+        "icon": "inv_belt_24",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Titanosaur",
+        "stats": {
+          "int": 12,
+          "spi": 14,
+          "crit": 1.0,
+          "armor": 50
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Leggings of Curation",
+        "id": 280025,
+        "icon": "inv_pants_cloth_18",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Nanaya",
+        "stats": {
+          "sta": 19,
+          "sp": 22,
+          "heal": 22,
+          "mp5": 7,
+          "armor": 78
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Potent Treads",
+        "id": 279906,
+        "q": 3,
+        "slot": "Feet",
+        "type": "Leather",
+        "req": 1,
+        "quest": "Crystalline Elements",
+        "stats": {
+          "str": 9,
+          "sta": 14,
+          "int": 11,
+          "armor": 120
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279906 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -22892,126 +22879,8 @@
         "for": [
           "V"
         ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280015 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Octoclaw Chain Boots",
-        "id": 280017,
-        "icon": "inv_boots_fabric_01",
-        "q": 3,
-        "slot": "Feet",
-        "type": "Mail",
-        "req": 58,
-        "boss": "Venomridge",
-        "rate": "28.7% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 255,
-          "agi": 11,
-          "sta": 16,
-          "int": 14
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280017 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Spiderchitin Wrap",
-        "id": 280016,
-        "icon": "inv_chest_plate07",
-        "q": 3,
-        "slot": "Chest",
-        "type": "Leather",
-        "req": 58,
-        "boss": "Venomridge",
-        "rate": "28.9% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 176,
-          "str": 18,
-          "sta": 24
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+1 Feral Combat skill (druid only). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280016 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Hammer of Thundering Hooves",
-        "id": 280018,
-        "icon": "inv_mace_02",
-        "q": 3,
-        "slot": "Two-Hand",
-        "type": "Mace",
-        "req": 58,
-        "boss": "Thunderhoof",
-        "rate": "32.2% (Forever, Icy Veins DB)",
-        "stats": {
-          "dps": 53.9,
-          "str": 24,
-          "sta": 17,
-          "crit": 1.0
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Speed 3.30. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280018 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Dinofrill Casque",
-        "id": 280019,
-        "icon": "inv_helmet_56",
-        "q": 3,
-        "slot": "Head",
-        "type": "Mail",
-        "req": 58,
-        "boss": "Thunderhoof",
-        "rate": "30.3% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 301,
-          "agi": 17,
-          "sta": 24,
-          "crit": 1.0
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280019 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Regal Direhorn Drape",
-        "id": 280045,
-        "icon": "inv_misc_cape_18",
-        "q": 3,
-        "slot": "Back",
-        "req": 58,
-        "boss": "Direhorn Matriarch",
-        "rate": "32% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 45,
-          "sta": 11,
-          "ap": 18,
-          "sp": 12
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280045 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280015 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -23027,171 +22896,33 @@
         "for": [
           "V"
         ],
-        "note": "Equip: dealing damage has a 15% chance to deal 60 Nature damage to you or your target, triple to Dinosaurs, 3 s cooldown (proc not scored). Also drops from Vitrix. No stats the weights can score; it can also hit you. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280032 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Equip: chance on dealing damage to shock you or your target for 60 to 67 Nature damage, 3 times that on Dinosaurs. No published proc rate, so proc is left out. Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280032 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
         "dkey": "shaper",
-        "item": "Albinofur Grips",
-        "id": 280026,
-        "icon": "inv_gauntlets_26",
+        "item": "Hammer of Thundering Hooves",
+        "id": 280018,
+        "icon": "inv_mace_02",
         "q": 3,
-        "slot": "Hands",
-        "type": "Mail",
+        "slot": "Two-Hand",
+        "type": "Mace",
         "req": 58,
-        "boss": "Snowtalon",
-        "rate": "47.5% from Snowtalon (Forever, Icy Veins DB)",
+        "boss": "Thunderhoof",
+        "rate": "32.2% (Forever, Icy Veins DB)",
         "stats": {
-          "armor": 231,
-          "agi": 12,
-          "sta": 18
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+1 Bow skill. Also drops from Vitrix (15%). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280026 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Frostfang Mail Vest",
-        "id": 280013,
-        "icon": "inv_chest_chain_07",
-        "q": 3,
-        "slot": "Chest",
-        "type": "Mail",
-        "req": 58,
-        "boss": "Izha'Rel and Tor'Rel",
-        "rate": "29% (Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 370,
+          "dps": 53.9,
+          "speed": 3.3,
+          "str": 24,
           "sta": 17,
-          "sp": 13,
-          "heal": 40,
-          "mp5": 8
+          "crit": 1.0
         },
         "for": [
           "V"
         ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/280013 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Predator's Shroud",
-        "id": 287044,
-        "icon": "inv_misc_cape_17",
-        "q": 3,
-        "slot": "Back",
-        "req": 55,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 43,
-          "agi": 9,
-          "sta": 14,
-          "ap": 11
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287044 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Tattered Explorer's Cuffs",
-        "id": 287039,
-        "icon": "inv_bracer_16",
-        "q": 3,
-        "slot": "Wrist",
-        "type": "Leather",
-        "req": 55,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 74,
-          "str": 8,
-          "sta": 13,
-          "sp": 5,
-          "heal": 15
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287039 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Dinosaur Hide Belt",
-        "id": 287040,
-        "icon": "inv_belt_09",
-        "q": 3,
-        "slot": "Waist",
-        "type": "Leather",
-        "req": 56,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 197,
-          "agi": 12,
-          "sta": 18
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287040 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Time-Forgotten Bindings",
-        "id": 287041,
-        "icon": "inv_bracer_07",
-        "q": 3,
-        "slot": "Wrist",
-        "type": "Mail",
-        "req": 55,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "armor": 155,
-          "sta": 13,
-          "spi": 5,
-          "hit": 1.0
-        },
-        "for": [
-          "V"
-        ],
-        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287041 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
-        "_date": "2026-12-30"
-      },
-      {
-        "dkey": "shaper",
-        "item": "Predaceous Band",
-        "id": 287043,
-        "icon": "inv_jewelry_ring_14",
-        "q": 3,
-        "slot": "Finger",
-        "req": 55,
-        "boss": "Trash",
-        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
-        "stats": {
-          "sta": 14
-        },
-        "for": [
-          "V"
-        ],
-        "note": "+18 Attack Power against Beasts and +2% movement speed in Forest and Grassland areas (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287043 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280018 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
@@ -23207,6 +22938,7 @@
         "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
         "stats": {
           "dps": 52.2,
+          "speed": 3.4,
           "str": 25,
           "spi": 16,
           "hit": 1.0
@@ -23214,50 +22946,2582 @@
         "for": [
           "V"
         ],
-        "note": "Speed 3.40. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/287046 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever stats, Icy Veins DB and wowsims Forever database.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287046 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot ; https://github.com/wowsims/forever/blob/master/assets/database/db.json",
         "_date": "2026-12-30"
       },
       {
         "dkey": "shaper",
-        "item": "Crystalline Pauldrons",
-        "id": 279904,
+        "item": "Cinderedge Crescent",
+        "id": 280029,
+        "icon": "inv_axe_09",
         "q": 3,
-        "slot": "Shoulder",
-        "type": "Mail",
-        "quest": "Crystalline Elements",
+        "slot": "One-Hand",
+        "type": "Axe",
+        "req": 58,
+        "boss": "Cinder; Vitrix",
         "stats": {
-          "armor": 274,
-          "sta": 19,
-          "crit": 0.5,
-          "sp": 15
+          "dps": 41.5,
+          "speed": 2.4,
+          "sta": 10,
+          "ap": 14,
+          "crit": 0.5
         },
         "for": [
           "V"
         ],
-        "note": "Blue quest reward; the other choice is Potent Treads. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/279904 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/shapers-terrace/loot",
         "_date": "2026-12-30"
       },
       {
-        "dkey": "shaper",
-        "item": "Potent Treads",
-        "id": 279906,
+        "dkey": "10",
+        "item": "Horns of Eranikus",
+        "id": 10833,
+        "icon": "inv_helmet_25",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 51,
+        "boss": "Sunken Temple: Shade of Eranikus",
+        "stats": {
+          "int": 27,
+          "spi": 10,
+          "sp": 4,
+          "heal": 11,
+          "armor": 271
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Dragon's Eye",
+        "id": 10829,
+        "icon": "inv_jewelry_amulet_04",
+        "q": 3,
+        "slot": "Neck",
+        "req": 51,
+        "boss": "Sunken Temple: Shade of Eranikus",
+        "stats": {
+          "spi": 15,
+          "sp": 4,
+          "heal": 13
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Nightfall Drape",
+        "id": 12465,
+        "icon": "inv_misc_cape_05",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 48,
+        "boss": "Sunken Temple: Dreamscythe; Weaver; Hazzas; and others",
+        "stats": {
+          "sta": 14,
+          "sp": 9,
+          "heal": 9,
+          "armor": 38
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Embrace of the Wind Serpent",
+        "id": 12462,
+        "icon": "inv_chest_cloth_42",
+        "q": 4,
+        "slot": "Chest",
+        "type": "Cloth",
+        "req": 50,
+        "boss": "Sunken Temple: Avatar of Hakkar",
+        "stats": {
+          "int": 10,
+          "spi": 30,
+          "sp": 11,
+          "heal": 33,
+          "armor": 86
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Slimescale Bracers",
+        "id": 10632,
+        "icon": "inv_jewelry_ring_03",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 44,
+        "boss": "Sunken Temple: Trash",
+        "stats": {
+          "int": 4,
+          "spi": 13,
+          "sp": 3,
+          "heal": 9,
+          "armor": 129
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Stonerender Gauntlets",
+        "id": 17007,
+        "icon": "inv_gauntlets_15",
+        "q": 4,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 46,
+        "boss": "Sunken Temple: Atal'alarion",
+        "stats": {
+          "str": 20,
+          "sta": 11,
+          "int": 7,
+          "sp": 9,
+          "heal": 9,
+          "armor": 209
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Dawnspire Cord",
+        "id": 12466,
+        "icon": "inv_belt_11",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Cloth",
+        "req": 48,
+        "boss": "Sunken Temple: Dreamscythe; Weaver; Hazzas; and others",
+        "stats": {
+          "int": 19,
+          "sp": 6,
+          "heal": 18,
+          "armor": 43
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Kilt of the Atal'ai Prophet",
+        "id": 10807,
+        "icon": "inv_pants_11",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Cloth",
+        "req": 50,
+        "boss": "Sunken Temple: Jammal'an the Prophet",
+        "stats": {
+          "sta": 9,
+          "int": 18,
+          "spi": 18,
+          "sp": 3,
+          "heal": 9,
+          "armor": 69
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Bloodshot Greaves",
+        "id": 10846,
+        "icon": "inv_boots_01",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 49,
+        "boss": "Sunken Temple: Avatar of Hakkar",
+        "stats": {
+          "str": 5,
+          "agi": 6,
+          "sta": 14,
+          "int": 13,
+          "armor": 221
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Mindseye Circle",
+        "id": 10634,
+        "icon": "inv_jewelry_ring_10",
+        "q": 3,
+        "slot": "Finger",
+        "req": 41,
+        "boss": "Sunken Temple: Trash",
+        "stats": {
+          "sta": 4,
+          "int": 12,
+          "hit": 0.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Guardian Talisman",
+        "id": 1490,
+        "icon": "inv_jewelry_talisman_05",
+        "q": 2,
+        "slot": "Trinket",
+        "quest": "The Temple of Atal'Hakkar",
+        "boss": "Sunken Temple",
+        "stats": {
+          "sta": 9
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: Reduces the range enemies detect you by 10 yds for 15 sec. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Bludgeon of the Grinning Dog",
+        "id": 10627,
+        "icon": "inv_staff_28",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Staff",
+        "req": 42,
+        "boss": "Sunken Temple: Trash",
+        "stats": {
+          "dps": 41.2,
+          "speed": 3.4,
+          "proc": 6.2
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Bludgeon, 126 Physical damage, 2.95 procs a minute (observed). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Ragehammer",
+        "id": 10626,
+        "icon": "inv_hammer_06",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 45,
+        "boss": "Sunken Temple: Trash",
+        "stats": {
+          "dps": 43.5,
+          "speed": 3.7
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip proc: +102 Attack Power and 6% melee attack speed for 15 sec, 2 procs a minute (measured). No published uptime, so proc is left out. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Tooth of Eranikus",
+        "id": 10837,
+        "icon": "inv_axe_07",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Axe",
+        "req": 51,
+        "boss": "Sunken Temple: Shade of Eranikus",
+        "stats": {
+          "dps": 37.1,
+          "speed": 2.4,
+          "str": 6,
+          "hit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Reduces the hit chance of Sleep effects against you by 3%. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Fist of the Damned",
+        "id": 10804,
+        "icon": "inv_hammer_11",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Mace",
+        "req": 49,
+        "boss": "Sunken Temple: Ogom the Wretched",
+        "stats": {
+          "dps": 35.9,
+          "speed": 1.9,
+          "proc": 2.8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Drain Life, steals 56 life, 3.05 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/temple-of-atal-hakkar/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Ragefury Eyepatch",
+        "id": 11735,
+        "icon": "inv_helmet_46",
+        "q": 3,
+        "slot": "Head",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Blackrock Depths: Guzzler",
+        "stats": {
+          "str": 6,
+          "sta": 10,
+          "crit": 2.0,
+          "armor": 132
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Imperial Jewel",
+        "id": 11933,
+        "icon": "inv_misc_gem_sapphire_01",
+        "q": 3,
+        "slot": "Neck",
+        "req": 55,
+        "boss": "Blackrock Depths: Emperor Dagran Thaurissan",
+        "stats": {
+          "sta": 8,
+          "ap": 32
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Splinthide Shoulders",
+        "id": 11685,
+        "icon": "inv_shoulder_13",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Leather",
+        "req": 50,
+        "boss": "Blackrock Depths: Eviscerator",
+        "stats": {
+          "str": 11,
+          "sta": 10,
+          "int": 10,
+          "sp": 9,
+          "heal": 9,
+          "armor": 118
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Blackveil Cape",
+        "id": 11626,
+        "icon": "inv_misc_cape_18",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 48,
+        "boss": "Blackrock Depths: High Interrogator Gerstahn",
+        "stats": {
+          "str": 6,
+          "agi": 14,
+          "spi": 4,
+          "armor": 38
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Savage Gladiator Chain",
+        "id": 11726,
+        "icon": "inv_chest_chain_15",
+        "q": 4,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 52,
+        "boss": "Blackrock Depths: Gorosh the Dervish",
+        "stats": {
+          "str": 16,
+          "agi": 14,
+          "sta": 18,
+          "crit": 1.5,
+          "armor": 369
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Reduces the hit chance of Fear effects against you by 4%. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Wristguards of Renown",
+        "id": 22204,
+        "icon": "inv_bracer_10",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Blackrock Depths: Emperor Dagran Thaurissan",
+        "stats": {
+          "str": 9,
+          "agi": 10,
+          "sta": 10,
+          "armor": 74
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Savage Gladiator Grips",
+        "id": 11730,
+        "icon": "inv_gauntlets_04",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 52,
+        "boss": "Blackrock Depths: Eviscerator",
+        "stats": {
+          "str": 5,
+          "agi": 9,
+          "sta": 14,
+          "int": 12,
+          "armor": 211
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Girdle of Beastial Fury",
+        "id": 11686,
+        "icon": "inv_belt_12",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Leather",
+        "req": 50,
+        "boss": "Blackrock Depths: Eviscerator",
+        "stats": {
+          "str": 8,
+          "sta": 10,
+          "ap": 30,
+          "armor": 89
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Savage Gladiator Leggings",
+        "id": 11728,
+        "icon": "inv_pants_03",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Mail",
+        "req": 52,
+        "boss": "Blackrock Depths: Ok'thor the Breaker",
+        "stats": {
+          "str": 12,
+          "agi": 18,
+          "sta": 19,
+          "hp5": 6,
+          "armor": 296
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Savage Gladiator Greaves",
+        "id": 11731,
+        "icon": "inv_boots_01",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 52,
+        "boss": "Blackrock Depths: Anub'shiah",
+        "stats": {
+          "str": 9,
+          "agi": 15,
+          "sta": 13,
+          "armor": 233
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Cyclopean Band",
+        "id": 11824,
+        "icon": "inv_jewelry_ring_08",
+        "q": 3,
+        "slot": "Finger",
+        "req": 49,
+        "boss": "Blackrock Depths: Ok'thor the Breaker",
+        "stats": {
+          "str": 4,
+          "sta": 8,
+          "int": 7,
+          "spi": 4,
+          "sp": 9,
+          "heal": 9
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Hand of Justice",
+        "id": 11815,
+        "icon": "inv_jewelry_talisman_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 53,
+        "boss": "Blackrock Depths: Emperor Dagran Thaurissan",
+        "stats": {
+          "ap": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: 1% chance on melee hit for an extra attack (3% against Dwarves). A chance per hit, not a rate per minute, so proc is left out. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Burst of Knowledge",
+        "id": 11832,
+        "icon": "inv_jewelry_amulet_07",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 53,
+        "boss": "Blackrock Depths: Ambassador Flamelash",
+        "stats": {
+          "mp5": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: Reduces the Mana cost of all spells by 150 for 10 sec. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Dreadforge Retaliator",
+        "id": 11931,
+        "icon": "inv_axe_22",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 54,
+        "boss": "Blackrock Depths: Emperor Dagran Thaurissan",
+        "stats": {
+          "dps": 50.6,
+          "speed": 3.7,
+          "sta": 8,
+          "ap": 42,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Lavastone Hammer",
+        "id": 22208,
+        "icon": "inv_hammer_10",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 53,
+        "boss": "Blackrock Depths: Magmus",
+        "stats": {
+          "dps": 49.8,
+          "speed": 3.4,
+          "str": 13,
+          "sta": 14,
+          "int": 12,
+          "sp": 20,
+          "heal": 20
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Ironfoe",
+        "id": 11684,
+        "icon": "spell_frost_frostbrand",
+        "q": 4,
+        "slot": "Main Hand",
+        "type": "Mace",
+        "req": 55,
+        "boss": "Blackrock Depths: Emperor Dagran Thaurissan",
+        "stats": {
+          "dps": 43.5,
+          "speed": 2.4
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: chance to grant 2 extra attacks on your next swing, 3% (6% against Orcs). A chance per hit, not a rate per minute, so proc is left out. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "10",
+        "item": "Lefty's Brass Knuckle",
+        "id": 22317,
+        "icon": "inv_gauntlets_11",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Fist",
+        "req": 56,
+        "boss": "Blackrock Depths: Theldren",
+        "stats": {
+          "dps": 40.2,
+          "speed": 1.5,
+          "str": 8,
+          "agi": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/blackrock-depths/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Halycon's Spiked Collar",
+        "id": 13212,
+        "icon": "inv_belt_14",
+        "q": 3,
+        "slot": "Neck",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Halycon",
+        "stats": {
+          "sta": 7,
+          "ap": 20
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Demonic Runed Spaulders",
+        "id": 13257,
+        "icon": "inv_shoulder_07",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Leather",
+        "req": 54,
+        "boss": "Lower Blackrock Spire: Shadow Hunter Vosh'gajin",
+        "stats": {
+          "str": 12,
+          "sta": 12,
+          "int": 14,
+          "armor": 126
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Armswake Cloak",
+        "id": 13203,
+        "icon": "inv_misc_cape_19",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Ghok Bashguud",
+        "stats": {
+          "sta": 15,
+          "ap": 16,
+          "armor": 43
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Astoria Robes",
+        "id": 15824,
+        "icon": "inv_chest_cloth_07",
+        "q": 2,
+        "slot": "Chest",
+        "type": "Cloth",
+        "quest": "The Pack Mistress",
+        "boss": "Lower Blackrock Spire",
+        "stats": {
+          "int": 20,
+          "spi": 10,
+          "sp": 10,
+          "heal": 10,
+          "armor": 76
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Brazecore Armguards",
+        "id": 13179,
+        "icon": "inv_bracer_09",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: War Master Voone",
+        "stats": {
+          "sta": 10,
+          "int": 8,
+          "sp": 8,
+          "heal": 8,
+          "mp5": 4,
+          "armor": 155
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Shadowcraft Gloves",
+        "id": 16712,
+        "icon": "inv_gauntlets_24",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Leather",
+        "req": 54,
+        "boss": "Lower Blackrock Spire: Shadow Hunter Vosh'gajin",
+        "stats": {
+          "str": 9,
+          "agi": 14,
+          "sta": 10,
+          "spi": 11,
+          "armor": 105
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Chiselbrand Girdle",
+        "id": 12634,
+        "icon": "inv_belt_13",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Bannok Grimaxe",
+        "stats": {
+          "sta": 6,
+          "spi": 6,
+          "ap": 44,
+          "armor": 199
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Tressermane Leggings",
+        "id": 13169,
+        "icon": "inv_pants_09",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Highlord Omokk",
+        "stats": {
+          "sta": 13,
+          "int": 14,
+          "spi": 15,
+          "sp": 19,
+          "heal": 19,
+          "armor": 148
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Pads of the Dread Wolf",
+        "id": 13210,
+        "icon": "inv_boots_wolf",
         "q": 3,
         "slot": "Feet",
         "type": "Leather",
-        "quest": "Crystalline Elements",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Halycon",
         "stats": {
-          "armor": 120,
-          "str": 9,
           "sta": 14,
-          "int": 11
+          "ap": 40,
+          "armor": 116
         },
         "for": [
           "V"
         ],
-        "note": "Blue quest reward; +7 Defense (not scored). The other choice is Crystalline Pauldrons. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
-        "_source": "https://db.icy-veins.com/wow-forever/items/279906 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Magus Ring",
+        "id": 13283,
+        "icon": "spell_holy_innerfire",
+        "q": 3,
+        "slot": "Finger",
+        "req": 54,
+        "boss": "Lower Blackrock Spire: Spirestone Lord Magus",
+        "stats": {
+          "sta": 8,
+          "int": 12,
+          "spi": 7,
+          "hit": 0.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Heart of Wyrmthalak",
+        "id": 22321,
+        "icon": "inv_misc_gem_bloodstone_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 56,
+        "boss": "Lower Blackrock Spire: Overlord Wyrmthalak",
+        "stats": {
+          "proc": 4.6
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Flame Lash, 112 to 115 up to 168 to 171 Fire damage (about 142), 1.95 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Smolderweb's Eye",
+        "id": 13213,
+        "icon": "inv_misc_gem_pearl_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Mother Smolderweb",
+        "stats": {
+          "hit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: Remove 1 Disarm effect from target ally. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "The Blackrock Slicer",
+        "id": 13285,
+        "icon": "inv_weapon_halberd_11",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 53,
+        "boss": "Lower Blackrock Spire: Spirestone Battle Lord",
+        "stats": {
+          "dps": 49.8,
+          "speed": 4,
+          "proc": 7.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Wound, 50 to 150 damage plus 13 a second for 10 sec (230), 1.95 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Fist of Omokk",
+        "id": 13167,
+        "icon": "inv_hammer_04",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 55,
+        "boss": "Lower Blackrock Spire: Highlord Omokk",
+        "stats": {
+          "dps": 51.4,
+          "speed": 3.3,
+          "str": 29,
+          "sta": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Demonfork",
+        "id": 12621,
+        "icon": "inv_weapon_halberd_11",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Axe",
+        "req": 54,
+        "boss": "Lower Blackrock Spire: Bannok Grimaxe",
+        "stats": {
+          "dps": 38.9,
+          "speed": 2.8,
+          "proc": 3.2
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Demonfork, transfers 10 health a second for 5 sec (50), 3.85 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Rivenspike",
+        "id": 13286,
+        "icon": "inv_pick_05",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Axe",
+        "req": 53,
+        "boss": "Lower Blackrock Spire: Spirestone Butcher",
+        "stats": {
+          "dps": 38.3,
+          "speed": 2.9
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Punctures target's armor lowering it by 100. Can be applied up to 3 times. No damage number to price, so proc is left out. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/lower-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Eye of Rend",
+        "id": 12587,
+        "icon": "inv_helmet_46",
+        "q": 3,
+        "slot": "Head",
+        "type": "Leather",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Warchief Rend Blackhand",
+        "stats": {
+          "str": 15,
+          "sta": 17,
+          "crit": 1.5,
+          "hit": 0.5,
+          "armor": 143
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Emberfury Talisman",
+        "id": 12929,
+        "icon": "inv_jewelry_necklace_05",
+        "q": 3,
+        "slot": "Neck",
+        "req": 56,
+        "boss": "Upper Blackrock Spire: Pyroguard Emberseer",
+        "stats": {
+          "sta": 8,
+          "crit": 1.0,
+          "sp": 6,
+          "heal": 6
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Pauldrons of Elements",
+        "id": 16669,
+        "icon": "inv_shoulder_29",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Mail",
+        "req": 55,
+        "boss": "Upper Blackrock Spire: Gyth",
+        "stats": {
+          "str": 5,
+          "sta": 14,
+          "int": 15,
+          "spi": 6,
+          "armor": 266
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Shroud of Domination",
+        "id": 22337,
+        "icon": "inv_misc_cape_19",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Lord Valthalak",
+        "stats": {
+          "str": 17,
+          "sta": 8,
+          "armor": 45
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Beaststalker's Tunic",
+        "id": 16674,
+        "icon": "inv_chest_chain_03",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: General Drakkisath",
+        "stats": {
+          "str": 8,
+          "agi": 21,
+          "sta": 16,
+          "int": 13,
+          "spi": 6,
+          "armor": 370
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Dreadmist Bracers",
+        "id": 16703,
+        "icon": "inv_bracer_13",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Cloth",
+        "req": 52,
+        "boss": "Upper Blackrock Spire: Trash",
+        "stats": {
+          "sta": 10,
+          "int": 11,
+          "spi": 5,
+          "sp": 5,
+          "heal": 5,
+          "armor": 35
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Handguards of Savagery",
+        "id": 22343,
+        "icon": "inv_gauntlets_11",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Lord Valthalak",
+        "stats": {
+          "sta": 13,
+          "int": 10,
+          "ap": 36,
+          "armor": 231
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Cord of Elements",
+        "id": 16673,
+        "icon": "inv_belt_16",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 53,
+        "boss": "Upper Blackrock Spire: Trash",
+        "stats": {
+          "str": 9,
+          "sta": 6,
+          "int": 17,
+          "spi": 7,
+          "armor": 193
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Tristam Legguards",
+        "id": 12964,
+        "icon": "inv_pants_04",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: The Beast",
+        "stats": {
+          "sta": 18,
+          "ap": 38,
+          "armor": 324
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Dragonrider Boots",
+        "id": 18102,
+        "icon": "inv_boots_05",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Warchief Rend Blackhand",
+        "stats": {
+          "sta": 5,
+          "int": 16,
+          "sp": 18,
+          "heal": 18,
+          "armor": 61
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Painweaver Band",
+        "id": 13098,
+        "icon": "inv_jewelry_ring_18",
+        "q": 3,
+        "slot": "Finger",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: General Drakkisath",
+        "stats": {
+          "sta": 9,
+          "ap": 12,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Briarwood Reed",
+        "id": 12930,
+        "icon": "inv_misc_root_02",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 55,
+        "boss": "Upper Blackrock Spire: Jed Runewatcher",
+        "stats": {
+          "sp": 15,
+          "heal": 15
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Increases damage and healing done by magical spells and effects by up to 15. This effect is doubled in Marsh and Swamp areas. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Seeping Willow",
+        "id": 12969,
+        "icon": "inv_hammer_17",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: The Beast",
+        "stats": {
+          "dps": 53.9,
+          "speed": 3.6,
+          "proc": 9.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Seeping Willow, 51 to 58 Nature damage every 2 sec for 10 sec (about 272 on one target), 2.1 procs a minute (observed). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Lord Valthalak's Staff of Command",
+        "id": 22335,
+        "icon": "inv_staff_07",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Staff",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Lord Valthalak",
+        "stats": {
+          "dps": 40.1,
+          "speed": 2.1,
+          "sta": 21,
+          "int": 21,
+          "hit": 1.0,
+          "sp": 72,
+          "heal": 72
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Pip's Skinner",
+        "id": 12709,
+        "icon": "inv_sword_33",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Dagger",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: The Beast",
+        "stats": {
+          "dps": 41.5,
+          "speed": 1.3,
+          "ap": 20
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Felstriker",
+        "id": 12590,
+        "icon": "inv_weapon_shortblade_25",
+        "q": 4,
+        "slot": "One-Hand",
+        "type": "Dagger",
+        "req": 58,
+        "boss": "Upper Blackrock Spire: Warchief Rend Blackhand",
+        "stats": {
+          "dps": 45.8,
+          "speed": 1.7
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Chance on hit: all attacks hit and crit for 3 sec, 0.5 procs a minute (measured). Not a damage or stat number the contract prices, so proc is left out. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/upper-blackrock-spire/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Crown of Tyranny",
+        "id": 13359,
+        "icon": "inv_helmet_03",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Stratholme: Balnazzar",
+        "stats": {
+          "sta": 25,
+          "spi": -10,
+          "ap": 40,
+          "crit": 1.0,
+          "armor": 301
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Will of the Martyr",
+        "id": 17044,
+        "icon": "inv_jewelry_talisman_07",
+        "q": 3,
+        "slot": "Neck",
+        "quest": "Aurius' Reckoning",
+        "boss": "Stratholme",
+        "stats": {
+          "sta": 10,
+          "ap": 30
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Shroud of the Nathrezim",
+        "id": 18720,
+        "icon": "inv_shoulder_23",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Stratholme: Balnazzar",
+        "stats": {
+          "int": 16,
+          "spi": 8,
+          "crit": 1.0,
+          "sp": 7,
+          "heal": 7,
+          "armor": 67
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Cape of the Black Baron",
+        "id": 13340,
+        "icon": "inv_misc_cape_20",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 58,
+        "boss": "Stratholme: Baron Rivendare",
+        "stats": {
+          "agi": 15,
+          "ap": 20,
+          "armor": 45
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Tunic of the Crescent Moon",
+        "id": 22409,
+        "icon": "inv_chest_leather_08",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Leather",
+        "req": 58,
+        "boss": "Stratholme: Baron Rivendare",
+        "stats": {
+          "sta": 14,
+          "int": 12,
+          "spi": 11,
+          "crit": 1.0,
+          "sp": 15,
+          "heal": 15,
+          "armor": 176
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Wildheart Bracers",
+        "id": 16714,
+        "icon": "inv_bracer_09",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Stratholme and Scholomance: Trash",
+        "stats": {
+          "str": 5,
+          "int": 15,
+          "sp": 3,
+          "heal": 9,
+          "armor": 71
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Skul's Fingerbone Claws",
+        "id": 13395,
+        "icon": "inv_gauntlets_27",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Stratholme: Skul",
+        "stats": {
+          "sta": 10,
+          "int": 5,
+          "ap": 42,
+          "armor": 106
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Magister's Belt",
+        "id": 16685,
+        "icon": "inv_belt_08",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Cloth",
+        "req": 53,
+        "boss": "Stratholme: Trash",
+        "stats": {
+          "sta": 6,
+          "int": 21,
+          "sp": 7,
+          "heal": 7,
+          "armor": 46
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Wildheart Kilt",
+        "id": 16719,
+        "icon": "inv_pants_08",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Leather",
+        "req": 56,
+        "boss": "Stratholme: Baron Rivendare",
+        "stats": {
+          "str": 12,
+          "sta": 14,
+          "int": 14,
+          "spi": 14,
+          "sp": 8,
+          "heal": 24,
+          "armor": 150
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Timmy's Galoshes",
+        "id": 13402,
+        "icon": "inv_boots_01",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 55,
+        "boss": "Stratholme: Timmy the Cruel",
+        "stats": {
+          "agi": 18,
+          "sta": 11,
+          "int": 10,
+          "armor": 244
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Seal of Rivendare",
+        "id": 13345,
+        "icon": "inv_jewelry_ring_16",
+        "q": 3,
+        "slot": "Finger",
+        "req": 58,
+        "boss": "Stratholme: Baron Rivendare",
+        "stats": {
+          "int": 17,
+          "sp": 8,
+          "heal": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Cannonball Runner",
+        "id": 13382,
+        "icon": "inv_misc_bomb_04",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 56,
+        "boss": "Stratholme: Cannon Master Willey",
+        "stats": {
+          "hit": 0.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 86 to 139 to 140 Holy damage. This effect deals 2 times as much damage to Undead enemies. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Slavedriver's Cane",
+        "id": 13372,
+        "icon": "inv_staff_08",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Staff",
+        "req": 55,
+        "boss": "Stratholme: Ramstein the Gorger",
+        "stats": {
+          "dps": 51.4,
+          "speed": 3.9,
+          "str": 29,
+          "sta": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Scarlet Bonebreaker",
+        "id": 276403,
+        "icon": "inv_mace_13",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 55,
+        "boss": "Stratholme: Crimson Hammersmith",
+        "stats": {
+          "dps": 51.4,
+          "speed": 3.6,
+          "sta": 23,
+          "spi": 15,
+          "ap": 22
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Willey's Back Scratcher",
+        "id": 22404,
+        "icon": "inv_weapon_shortblade_16",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Fist",
+        "req": 56,
+        "boss": "Stratholme: Cannon Master Willey",
+        "stats": {
+          "dps": 40.2,
+          "speed": 2.6,
+          "sta": 12,
+          "ap": 16
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Lightcrest Hammer",
+        "id": 276419,
+        "icon": "inv_hammer_23",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Mace",
+        "req": 55,
+        "boss": "Stratholme: Crimson Hammersmith",
+        "stats": {
+          "dps": 39.6,
+          "speed": 2.4,
+          "proc": 6.3
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Smite, 105 to 106 Holy damage, 3.6 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/stratholme-undead/loot ; https://1mw.io/en/dungeons/stratholme-living/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Coif of Elements",
+        "id": 16667,
+        "icon": "inv_helmet_04",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 57,
+        "boss": "Scholomance: Darkmaster Gandling",
+        "stats": {
+          "str": 7,
+          "sta": 13,
+          "int": 23,
+          "spi": 12,
+          "sp": 12,
+          "heal": 12,
+          "armor": 297
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Dark Advisor's Pendant",
+        "id": 18691,
+        "icon": "inv_jewelry_necklace_06",
+        "q": 3,
+        "slot": "Neck",
+        "req": 56,
+        "boss": "Scholomance: Vectus",
+        "stats": {
+          "sta": 9,
+          "int": 8,
+          "shadow": 20
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Death's Clutch",
+        "id": 14503,
+        "icon": "inv_shoulder_25",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Leather",
+        "req": 57,
+        "boss": "Scholomance: Ras Frostwhisper",
+        "stats": {
+          "str": 10,
+          "agi": 10,
+          "sta": 10,
+          "int": 10,
+          "hit": 0.6,
+          "armor": 131
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Phantasmal Cloak",
+        "id": 18689,
+        "icon": "inv_misc_cape_20",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 57,
+        "boss": "Scholomance: Jandice Barov",
+        "stats": {
+          "str": 12,
+          "sta": 11,
+          "armor": 114
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bonebrace Hauberk",
+        "id": 14536,
+        "icon": "inv_chest_chain_14",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Scholomance: Trash",
+        "stats": {
+          "int": 15,
+          "spi": 4,
+          "ap": 56,
+          "armor": 360
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bloodmail Gauntlets",
+        "id": 14615,
+        "icon": "inv_gauntlets_26",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Scholomance: Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others",
+        "stats": {
+          "str": 11,
+          "sta": 10,
+          "int": 10,
+          "crit": 1.0,
+          "armor": 225
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bloodmail Belt",
+        "id": 14614,
+        "icon": "inv_belt_23",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Scholomance: Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others",
+        "stats": {
+          "str": 12,
+          "agi": 12,
+          "sta": 11,
+          "int": 9,
+          "armor": 202
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bloodmail Legguards",
+        "id": 14612,
+        "icon": "inv_pants_06",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Scholomance: Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others",
+        "stats": {
+          "str": 15,
+          "agi": 12,
+          "sta": 16,
+          "int": 15,
+          "armor": 315
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bloodmail Boots",
+        "id": 14616,
+        "icon": "inv_boots_01",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Scholomance: Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others",
+        "stats": {
+          "str": 9,
+          "agi": 8,
+          "sta": 10,
+          "int": 10,
+          "hit": 1.0,
+          "armor": 247
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Amalgam's Band",
+        "id": 22326,
+        "icon": "inv_jewelry_ring_19",
+        "q": 3,
+        "slot": "Finger",
+        "req": 58,
+        "boss": "Scholomance: Kormok",
+        "stats": {
+          "sta": 5,
+          "int": 6,
+          "crit": 1.0,
+          "mp5": 3
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Spectral Essence",
+        "id": 13544,
+        "icon": "inv_misc_orb_05",
+        "q": 2,
+        "slot": "Trinket",
+        "quest": "Kirtonos the Herald",
+        "boss": "Scholomance",
+        "for": [
+          "V"
+        ],
+        "note": "Use: Releases the spirit from an Undead corpse within 10 yds, laying it to rest and restoring 878 to 988 Health. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Frightskull Shaft",
+        "id": 14531,
+        "icon": "inv_hammer_13",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 54,
+        "boss": "Scholomance: Rattlegore",
+        "stats": {
+          "dps": 50.6,
+          "speed": 3.4,
+          "proc": 10.7
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Weakening Disease, 15 to 46 Shadow damage every 2 sec for 14 sec (about 214), 3 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Gravestone War Axe",
+        "id": 13983,
+        "icon": "inv_weapon_halberd_09",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 57,
+        "boss": "Scholomance: Kirtonos the Herald",
+        "stats": {
+          "dps": 53.1,
+          "speed": 3.4,
+          "proc": 5.8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Creeping Mold, 42 to 49 Nature damage every 3 sec for 12 sec (about 182), 1.9 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Iceblade Hacker",
+        "id": 13952,
+        "icon": "inv_axe_03",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Axe",
+        "req": 57,
+        "boss": "Scholomance: Ras Frostwhisper",
+        "stats": {
+          "dps": 40.8,
+          "speed": 2
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: Melee attacks with this weapon deal 41 to 56 Frost damage. Equip: Deal an additional 74 to 89 to 137 to 152 Frost damage and slow movement speed by 50% for 5 sec. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bonechill Hammer",
+        "id": 14487,
+        "icon": "inv_hammer_13",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Mace",
+        "req": 57,
+        "boss": "Scholomance: Ras Frostwhisper",
+        "stats": {
+          "dps": 40.8,
+          "speed": 2.4,
+          "proc": 3.7
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Frost Blast, 105 to 120 Frost damage, 1.95 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/scholomance/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Backwood Helm",
+        "id": 18421,
+        "icon": "inv_helmet_19",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "quest": "The Treasure of the Shen'dralar",
+        "boss": "Dire Maul",
+        "stats": {
+          "agi": 19,
+          "sta": 13,
+          "int": 10,
+          "spi": 10,
+          "crit": 1.0,
+          "armor": 301
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Beads of Ogre Might",
+        "id": 22150,
+        "icon": "inv_jewelry_amulet_05",
+        "q": 3,
+        "slot": "Neck",
+        "quest": "Falrin's Vendetta",
+        "boss": "Dire Maul",
+        "stats": {
+          "sta": 7,
+          "ap": 24,
+          "hit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Demondash Spaulders",
+        "id": 18320,
+        "icon": "inv_shoulder_23",
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Mail",
+        "req": 53,
+        "boss": "Dire Maul: Pusillin",
+        "stats": {
+          "str": 9,
+          "agi": 14,
+          "sta": 14,
+          "armor": 258
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Shadewood Cloak",
+        "id": 18328,
+        "icon": "inv_misc_cape_17",
+        "q": 3,
+        "slot": "Back",
+        "type": "Cloth",
+        "req": 54,
+        "boss": "Dire Maul: Alzzin the Wildshaper",
+        "stats": {
+          "str": 13,
+          "sta": 8,
+          "armor": 42
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Ogre Forged Hauberk",
+        "id": 18530,
+        "icon": "inv_chest_chain_12",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 57,
+        "boss": "Dire Maul: Tribute",
+        "stats": {
+          "str": 8,
+          "agi": 20,
+          "sta": 13,
+          "int": 8,
+          "crit": 1.0,
+          "armor": 365
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bracers of the Eclipse",
+        "id": 18375,
+        "icon": "inv_bracer_07",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Leather",
+        "req": 57,
+        "boss": "Dire Maul: Prince Tortheldrin",
+        "stats": {
+          "agi": 10,
+          "sta": 9,
+          "ap": 24,
+          "armor": 76
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Gordok's Gauntlets",
+        "id": 18367,
+        "icon": "inv_gauntlets_09",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "quest": "Unfinished Gordok Business",
+        "boss": "Dire Maul",
+        "stats": {
+          "sta": 10,
+          "int": 10,
+          "crit": 1.0,
+          "sp": 11,
+          "heal": 11,
+          "armor": 221
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Warpwood Binding",
+        "id": 18393,
+        "icon": "inv_belt_34",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Dire Maul: Tendris Warpwood",
+        "stats": {
+          "agi": 13,
+          "sta": 9,
+          "int": 6,
+          "crit": 1.0,
+          "armor": 202
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Leggings of Destruction",
+        "id": 18524,
+        "icon": "inv_pants_03",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Dire Maul: King Gordok",
+        "stats": {
+          "agi": 14,
+          "sta": 21,
+          "int": 13,
+          "crit": 1.0,
+          "armor": 324
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Odious Greaves",
+        "id": 18379,
+        "icon": "inv_boots_plate_06",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 57,
+        "boss": "Dire Maul: Immol'thar",
+        "stats": {
+          "sta": 18,
+          "int": 9,
+          "ap": 22,
+          "armor": 251
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Band of the Ogre King",
+        "id": 18522,
+        "icon": "inv_jewelry_ring_32",
+        "q": 3,
+        "slot": "Finger",
+        "req": 58,
+        "boss": "Dire Maul: King Gordok",
+        "stats": {
+          "str": 14,
+          "sta": 13
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Counterattack Lodestone",
+        "id": 18537,
+        "icon": "inv_stone_02",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 58,
+        "boss": "Dire Maul: Tribute",
+        "stats": {
+          "ap": 30
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Equip: +30 Attack Power, doubled against Mechanical units. Use: Energize the lodestone for 10 sec, heightening its magnetic pull and drawing in the weapon of the next melee attacker that strikes you, Disarming them for 8 sec. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Vigilance Charm",
+        "id": 18370,
+        "icon": "inv_misc_stonetablet_04",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 57,
+        "boss": "Dire Maul: Immol'thar",
+        "stats": {
+          "str": 10
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: Increases your chance to Dodge by 20% for 20 sec or until you Dodge 3 attacks. Not scored. Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Treant's Bane",
+        "id": 18538,
+        "icon": "inv_axe_10",
+        "q": 4,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 58,
+        "boss": "Dire Maul: Tribute",
+        "stats": {
+          "dps": 59.5,
+          "speed": 2.7,
+          "str": 10,
+          "sta": 9,
+          "crit": 2.0,
+          "proc": 6.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Proc: Treant Slayer, 138 to 141 up to 212 to 215 Fire damage (about 176), 2.05 procs a minute (measured). Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Bonecrusher",
+        "id": 18420,
+        "icon": "inv_mace_02",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "quest": "The Treasure of the Shen'dralar",
+        "boss": "Dire Maul",
+        "stats": {
+          "dps": 53.9,
+          "speed": 3,
+          "str": 26,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Hammer of Revitalization",
+        "id": 22315,
+        "icon": "inv_hammer_02",
+        "q": 3,
+        "slot": "Main Hand",
+        "type": "Mace",
+        "req": 56,
+        "boss": "Dire Maul: Isalien",
+        "stats": {
+          "dps": 26.8,
+          "speed": 2.7,
+          "sta": 5,
+          "sp": 43,
+          "heal": 131,
+          "mp5": 5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "11",
+        "item": "Timeworn Mace",
+        "id": 18376,
+        "icon": "inv_mace_07",
+        "q": 3,
+        "slot": "One-Hand",
+        "type": "Mace",
+        "req": 57,
+        "boss": "Dire Maul: Prince Tortheldrin",
+        "stats": {
+          "dps": 40.8,
+          "speed": 2.2,
+          "str": 7,
+          "sta": 11,
+          "armor": 50
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data, wowsims Forever database and 1mw.",
+        "_source": "https://github.com/wowsims/forever/blob/master/assets/database/db.json ; https://1mw.io/en/dungeons/dire-maul-east/loot ; https://1mw.io/en/dungeons/dire-maul-north/loot ; https://1mw.io/en/dungeons/dire-maul-west/loot",
         "_date": "2026-12-30"
       }
     ],
@@ -23497,15 +25761,15 @@
           },
           {
             "name": "Sunken Temple",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Atal'ai and Hakkari packs historically poison or curse — confirm tooltips. You cannot Remove Curse. Eranikus Deep Slumber is why Tremor is already on the preset; you cannot Purge that sleep unless it is a magic buff (unverified).\nInterrupt: Earth Shock Atal'ai prophets and Jammal'an.\nPurge: magic buffs on prophets if you see them.\nKiting: dragon rooms are messy — no Fear. Frost Shock or Earthbind only in a cleared room.\nGrounding for caster rooms.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Horns of Eranikus (Shade of Eranikus), score 45.3\nNeck: Dragon's Eye (Shade of Eranikus), score 5.8\nBack: Nightfall Drape (Dreamscythe; Weaver; Hazzas; and others), score 15.5\nChest: Embrace of the Wind Serpent (Avatar of Hakkar), score 28.4\nWrist: Slimescale Bracers (Trash), score 12.5\nHands: Stonerender Gauntlets (Atal'alarion), score 66.2\nWaist: Dawnspire Cord (Dreamscythe; Weaver; Hazzas; and others), score 29.8\nLegs: Kilt of the Atal'ai Prophet (Jammal'an the Prophet), score 35.9\nFeet: Bloodshot Greaves (Avatar of Hakkar), score 44.6\nFinger: Mindseye Circle (Trash), score 20.0\nTrinket: Guardian Talisman (quest The Temple of Atal'Hakkar), score 5.4\nTwo-Hand: Bludgeon of the Grinning Dog (Trash), score 639.6 (speed 3.4, proc 6.2)\nMain Hand: Tooth of Eranikus (Shade of Eranikus), score 535.4 (speed 2.4)\nOne-Hand: Fist of the Damned (Ogom the Wretched), score 497.4 (speed 1.9, proc 2.8)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Atal'ai and Hakkari packs historically poison or curse — confirm tooltips. You cannot Remove Curse. Eranikus Deep Slumber is why Tremor is already on the preset; you cannot Purge that sleep unless it is a magic buff (unverified).\nInterrupt: Earth Shock Atal'ai prophets and Jammal'an.\nPurge: magic buffs on prophets if you see them.\nKiting: dragon rooms are messy — no Fear. Frost Shock or Earthbind only in a cleared room.\nGrounding for caster rooms.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           },
           {
             "name": "Blackrock Depths",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: some Dark Iron and dog or beast packs historically poison — Cure Poison if you see it. You cannot Remove Curse.\nInterrupt: Earth Shock Dark Iron casters, Moira and flamekeepers.\nPurge: Fire Shields and magic buffs.\nKiting: some rooms are tight (rings, vaults). Don't Fear Fireguard Destroyers or golems; they may ignore it. Frost Shock or Earthbind only in a cleared room.\nGrounding already in Air. Fire Resistance already in Water. Fire elementals are a warlock Banish.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Ragefury Eyepatch (Guzzler), score 52.6\nNeck: Imperial Jewel (Emperor Dagran Thaurissan), score 36.8\nShoulder: Splinthide Shoulders (Eviscerator), score 49.7\nBack: Blackveil Cape (High Interrogator Gerstahn), score 24.9\nChest: Savage Gladiator Chain (Gorosh the Dervish), score 85.5\nWrist: Wristguards of Renown (Emperor Dagran Thaurissan), score 33.6\nHands: Savage Gladiator Grips (Eviscerator), score 45.5\nWaist: Girdle of Beastial Fury (Eviscerator), score 53.8\nLegs: Savage Gladiator Leggings (Ok'thor the Breaker), score 55.9\nFeet: Savage Gladiator Greaves (Anub'shiah), score 42.6\nFinger: Cyclopean Band (Ok'thor the Breaker), score 29.0\nTrinket: Hand of Justice (Emperor Dagran Thaurissan), score 12\nTwo-Hand: Dreadforge Retaliator (Emperor Dagran Thaurissan), score 805.5 (speed 3.7)\nMain Hand: Ironfoe (Emperor Dagran Thaurissan), score 609.0 (speed 2.4)\nOne-Hand: Lefty's Brass Knuckle (Theldren), score 527.0 (speed 1.5)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: some Dark Iron and dog or beast packs historically poison — Cure Poison if you see it. You cannot Remove Curse.\nInterrupt: Earth Shock Dark Iron casters, Moira and flamekeepers.\nPurge: Fire Shields and magic buffs.\nKiting: some rooms are tight (rings, vaults). Don't Fear Fireguard Destroyers or golems; they may ignore it. Frost Shock or Earthbind only in a cleared room.\nGrounding already in Air. Fire Resistance already in Water. Fire elementals are a warlock Banish.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           }
         ]
       },
@@ -23565,27 +25829,27 @@
         "V": [
           {
             "name": "Stratholme",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Disease Cleansing for plague and ghoul packs. Poison Cleansing or Cure Poison on living-side poisons. You cannot Remove Curse (banshee curses — the druid's job). Tremor for fears (Anastari, Classic).\nInterrupt: Earth Shock Crimson and undead casters (Willey, Galford, Maleki, Balnazzar).\nPurge: magic shields, charms and heals if they are magic.\nKiting: don't Fear the undead side blindly. Frost Shock or Earthbind only in a cleared hall.\nGrounding for caster rooms. Water stays Disease Cleansing.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Crown of Tyranny (Balnazzar), score 75.0\nNeck: Will of the Martyr (quest Aurius' Reckoning), score 36.0\nShoulder: Shroud of the Nathrezim (Balnazzar), score 44.6\nBack: Cape of the Black Baron (Baron Rivendare), score 33.0\nChest: Tunic of the Crescent Moon (Baron Rivendare), score 56.2\nWrist: Wildheart Bracers (Trash), score 33.0\nHands: Skul's Fingerbone Claws (Skul), score 56.6\nWaist: Magister's Belt (Trash), score 36.7\nLegs: Wildheart Kilt (Baron Rivendare), score 62.0\nFeet: Timmy's Galoshes (Timmy the Cruel), score 39.1\nFinger: Seal of Rivendare (Baron Rivendare), score 27.7\nTrinket: Cannonball Runner (Cannon Master Willey), score 2.0\nTwo-Hand: Slavedriver's Cane (Ramstein the Gorger), score 837.2 (speed 3.9)\nMain Hand: Willey's Back Scratcher (Cannon Master Willey), score 599.6 (speed 2.6)\nOne-Hand: Lightcrest Hammer (Crimson Hammersmith), score 611.1 (speed 2.4, proc 6.3)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Disease Cleansing for plague and ghoul packs. Poison Cleansing or Cure Poison on living-side poisons. You cannot Remove Curse (banshee curses — the druid's job). Tremor for fears (Anastari, Classic).\nInterrupt: Earth Shock Crimson and undead casters (Willey, Galford, Maleki, Balnazzar).\nPurge: magic shields, charms and heals if they are magic.\nKiting: don't Fear the undead side blindly. Frost Shock or Earthbind only in a cleared hall.\nGrounding for caster rooms. Water stays Disease Cleansing.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           },
           {
             "name": "Scholomance",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Disease Cleansing for necromancer and plague packs. You cannot Remove Curse (the druid's job for Darkmasters, Kirtonos, Ras and student curses).\nInterrupt: Earth Shock Darkmasters and student heals or shadow bolts.\nPurge: keep Purge for Gandling's Shadow Shield (magic).\nKiting: tight rooms and patrols — no Fear into the next classroom. Frost Shock or Earthbind only in a cleared room.\nGrounding for caster rooms. Water stays Disease Cleansing.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Coif of Elements (Darkmaster Gandling), score 68.4\nNeck: Dark Advisor's Pendant (Vectus), score 15.8\nShoulder: Death's Clutch (Ras Frostwhisper), score 52.1\nBack: Phantasmal Cloak (Jandice Barov), score 32.9\nChest: Bonebrace Hauberk (Trash), score 83.5\nWrist: Wildheart Bracers (Trash), score 33.0\nHands: Bloodmail Gauntlets (Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others), score 61.5\nWaist: Bloodmail Belt (Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others), score 56.1\nLegs: Bloodmail Legguards (Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others), score 75.1\nFeet: Bloodmail Boots (Instructor Malicia; Doctor Theolen Krastinov; Lorekeeper Polkelt; and others), score 52.4\nFinger: Amalgam's Band (Kormok), score 29.8\nTrinket: Spectral Essence (quest Kirtonos the Herald), no stats the weights can score; see its note\nTwo-Hand: Frightskull Shaft (Rattlegore), score 813.4 (speed 3.4, proc 10.7)\nMain Hand: Iceblade Hacker (Ras Frostwhisper), score 543.5 (speed 2)\nOne-Hand: Bonechill Hammer (Ras Frostwhisper), score 604.5 (speed 2.4, proc 3.7)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Disease Cleansing for necromancer and plague packs. You cannot Remove Curse (the druid's job for Darkmasters, Kirtonos, Ras and student curses).\nInterrupt: Earth Shock Darkmasters and student heals or shadow bolts.\nPurge: keep Purge for Gandling's Shadow Shield (magic).\nKiting: tight rooms and patrols — no Fear into the next classroom. Frost Shock or Earthbind only in a cleared room.\nGrounding for caster rooms. Water stays Disease Cleansing.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           },
           {
             "name": "LBRS / UBRS",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Cure Poison for Mother Smolderweb and spire spiders. You cannot Remove Curse (confirm any orc caster curses with the tooltip and call the druid).\nInterrupt: Earth Shock orc and dragonkin casters (Vosh'gajin, Jed).\nPurge: Bloodlust and magic shields if they appear.\nKiting: tight stairs and rooms full of patrols. The Beast and dragonkin may ignore Fear. Frost Shock or Earthbind only on a cleared landing.\nGrounding already in Air. Water can stay Mana Spring.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nNeck: Halycon's Spiked Collar (Halycon), score 24.2\nShoulder: Demonic Runed Spaulders (Shadow Hunter Vosh'gajin), score 51.9\nBack: Armswake Cloak (Ghok Bashguud), score 25.9\nChest: Astoria Robes (quest The Pack Mistress), score 36.5\nWrist: Brazecore Armguards (War Master Voone), score 29.1\nHands: Shadowcraft Gloves (Shadow Hunter Vosh'gajin), score 39.6\nWaist: Chiselbrand Girdle (Bannok Grimaxe), score 52.8\nLegs: Tressermane Leggings (Highlord Omokk), score 45.3\nFeet: Pads of the Dread Wolf (Halycon), score 50.7\nFinger: Magus Ring (Spirestone Lord Magus), score 23.8\nTrinket: Heart of Wyrmthalak (Overlord Wyrmthalak), score 41.4 (proc 4.6)\nTwo-Hand: The Blackrock Slicer (Spirestone Battle Lord), score 824.0 (speed 4, proc 7.5)\nMain Hand: Demonfork (Bannok Grimaxe), score 599.9 (speed 2.8, proc 3.2)\nOne-Hand: Rivenspike (Spirestone Butcher), score 568.7 (speed 2.9)\n\nBest pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Eye of Rend (Warchief Rend Blackhand), score 69.1\nNeck: Emberfury Talisman (Pyroguard Emberseer), score 25.0\nShoulder: Pauldrons of Elements (Gyth), score 44.4\nBack: Shroud of Domination (Lord Valthalak), score 39.7\nChest: Beaststalker's Tunic (General Drakkisath), score 68.1\nWrist: Dreadmist Bracers (Trash), score 25.5\nHands: Handguards of Savagery (Lord Valthalak), score 61.4\nWaist: Cord of Elements (Trash), score 49.0\nLegs: Tristam Legguards (The Beast), score 55.3\nFeet: Dragonrider Boots (Warchief Rend Blackhand), score 37.6\nFinger: Painweaver Band (General Drakkisath), score 33.4\nTrinket: Briarwood Reed (Jed Runewatcher), score 10.5\nTwo-Hand: Seeping Willow (The Beast), score 867.6 (speed 3.6, proc 9.5)\nMain Hand: Pip's Skinner (The Beast), score 523.5 (speed 1.3)\nOne-Hand: Felstriker (Warchief Rend Blackhand), score 586.6 (speed 1.7)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: Cure Poison for Mother Smolderweb and spire spiders. You cannot Remove Curse (confirm any orc caster curses with the tooltip and call the druid).\nInterrupt: Earth Shock orc and dragonkin casters (Vosh'gajin, Jed).\nPurge: Bloodlust and magic shields if they appear.\nKiting: tight stairs and rooms full of patrols. The Beast and dragonkin may ignore Fear. Frost Shock or Earthbind only on a cleared landing.\nGrounding already in Air. Water can stay Mana Spring.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           },
           {
             "name": "Dire Maul",
-            "text": "Classic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: East may have satyr or plant poisons or curses — confirm tooltips. West: Lethtendris curses are the druid's job. You cannot Remove Curse. North is mostly physical ogres.\nInterrupt: East, Earth Shock satyr casters. West, Earth Shock Lethtendris and Kalendris. North, Earth Shock Cho'Rush.\nPurge: East magic buffs. West magic shields on Immol'thar if any.\nKiting: North, Earthbind or Frost Shock on ogre runners in a cleared room only. East and West can be tight — no Fear into the next pack.\nGrounding for West caster rooms. Tremor or Grounding for a single boss if the first run shows one needs it. Immol'thar is a warlock Subjugate or Banish if still a Demon. Nothing lasts the whole run.",
-            "_source": "Classic knowledge; Icy Veins Coming Soon",
-            "_date": "2026-11-16"
+            "text": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Backwood Helm (quest The Treasure of the Shen'dralar), score 60.2\nNeck: Beads of Ogre Might (quest Falrin's Vendetta), score 32.2\nShoulder: Demondash Spaulders (Pusillin), score 42.9\nBack: Shadewood Cloak (Alzzin the Wildshaper), score 31.6\nChest: Ogre Forged Hauberk (Tribute), score 73.7\nWrist: Bracers of the Eclipse (Prince Tortheldrin), score 39.0\nHands: Gordok's Gauntlets (quest Unfinished Gordok Business), score 47.1\nWaist: Warpwood Binding (Tendris Warpwood), score 43.8\nLegs: Leggings of Destruction (King Gordok), score 63.3\nFeet: Odious Greaves (Immol'thar), score 49.5\nFinger: Band of the Ogre King (King Gordok), score 35.8\nTrinket: Counterattack Lodestone (Tribute), score 30\nTwo-Hand: Treant's Bane (Tribute), score 883.7 (speed 2.7, proc 6.0)\nMain Hand: Hammer of Revitalization (Isalien), score 426.9 (speed 2.7)\nOne-Hand: Timeworn Mace (Prince Tortheldrin), score 578.9 (speed 2.2)\n\nClassic, unverified in Forever (Icy Veins Coming Soon, 16 Nov 2026).\nCleanse: East may have satyr or plant poisons or curses — confirm tooltips. West: Lethtendris curses are the druid's job. You cannot Remove Curse. North is mostly physical ogres.\nInterrupt: East, Earth Shock satyr casters. West, Earth Shock Lethtendris and Kalendris. North, Earth Shock Cho'Rush.\nPurge: East magic buffs. West magic shields on Immol'thar if any.\nKiting: North, Earthbind or Frost Shock on ogre runners in a cleared room only. East and West can be tight — no Fear into the next pack.\nGrounding for West caster rooms. Tremor or Grounding for a single boss if the first run shows one needs it. Immol'thar is a warlock Subjugate or Banish if still a Demon. Nothing lasts the whole run.",
+            "_source": "Classic knowledge; Icy Veins Coming Soon; wowsims Forever database; 1mw loot tables",
+            "_date": "2026-12-30"
           }
         ]
       },
@@ -23597,12 +25861,12 @@
       "blackmaw": {
         "K": "No curse or poison was named in the PhaseShifter Mobalytics guide (21 Nov 2026). Satyrs and imps are magic/fel; you cannot dispel those buffs.\nWithermaw is a large Beast (summons maggots, AoE Fear) — Hibernate is the right type, but this is a boss, so treat CC as unverified. Bloodmane's two spectral wolves are the right type if they are Beasts (likely; unverified). Bonesnout is an undead furbolg, not a Beast.\nDo not Fear, and don't get feared, near uncleared packs (Withermaw and Varrox both Fear). Furbolg are Humanoids if they are not tagged Undead. Innervate on Varrox (final: Fear + Shadow Bolt Volley + mind control).\n(Mobalytics, 21 Nov 2026)",
         "C": "Before entering, pick up the Horde quests: Beneath Nordrassil from Jediga in Valormok, Azshara (22.5, 51.4), which leads to Get to the Roots of It from Nara Wildmane in Thunder Bluff (75.6, 31.0); Blackmaw Magic from Muln Earthfury in Mulgore (33.4, 22.5); Claws That Rend, Tusks that Gore from Ogtinc in Azshara (42.4, 42.7), reward Wild Malleus, Great Bear Claw or Staff of Wild Beasts; Blackmaw Pouches from Ekkal in Azshara (42.0, 38.9). With Neutral Timbermaw Hold, also take The Twin Bears from Lorekeeper Nok in Ursolan (41.4, 20.1), reward Guidance of Ursoc or Wisdom of Ursol, and, after Blackmaw Counter-Offensive, Blackmaw Reclamation from Gatekeeper Rageroar (42.3, 20.1), reward one of four blue rings including Engraved Band. A Lost Memento starts from a Feathered Charm Necklace dropped by Legashi Slayers inside. Some quest items only count while the quest is in your log (Unofficial, single source: ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Blackmaw Hold guide (updated Dec 7 2026) https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nFelhunter for the demon side (Impaan, Varrox, satyrs and imps). Succubus for uncorrupted Humanoid furbolg if Seduction works on them (Bonesnout is Undead — Seduction fails).\nBane of Agony plus CoE on Impaan and Varrox. Tongues on those two and on Legashi Ritualists (casters around Bonesnout).\nNo Fear near uncleared packs. Withermaw and Varrox both Fear.\nImpaan the Imprisoner and Varrox Bleakhoof are Demons — Banish or Subjugate (rank 2 Subjugate, 44, caps at 59, so a 55-60 demon boss may be over the cap until rank 3 at 58, which caps at 64). Imps and satyrs in the trash are also Demon targets. Withermaw is a Beast, not a Demon.\nSpell Lock Impaan's casts and Varrox's Shadow Bolt Volley. Devour Magic on satyr/imp magic buffs and on magic debuffs from Crimson Wrest if any.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Best pick per slot for Zanjiro, by the page's item score with his default stat weights (dps 14, Str 2, Agi 1.5, AP 1, Sta 1, crit 25, hit 20, Int 0.4, Spi 0.2, spell power 0.3, armor 0.02). The score is the item alone, not compared with what he wears; Dungeon gear does that comparison. Procs, on-use effects, dodge, defense and resistances are not scored (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026):\nTwo-Hand: Flameslash Crescent (Impaan the Imprisoner), score 804.6\nHead: Horns of Varrox (Varrox Bleakhoof), score 68.8\nBack: Cloak of the Fleshborer (Withermaw), score 31.5\nChest: Lunarlight Robe (Moontouched Wanderer, rare), score 23.1\nWrist: Blackmaw Bindings (Trash), score 28.3\nHands: Withering Grips (Withermaw), score 25.7\nWaist: Blackmaw Chain Belt (Blackmaw Behemoth), score 41.5\nLegs: Spearfisher's Waders (Trash), score 39.1\nFeet: Apprentice's Protective Treads (Gortek the Apprentice, rare), score 55.7\nNeck: Nama's Cherished Necklace (quest A Lost Memento), score 21\nFinger: Engraved Band (quest Blackmaw Reclamation), score 42.5\nTrinket: Behemoth Bones (Blackmaw Behemoth), score 34\nLeft out: Claymore of Two Moons (two-hand sword, rare Moontouched Wanderer), because shamans cannot use swords or polearms in Forever (wowforeverclasses.com, updated Dec 1 2026, single source).\nBefore entering, pick up the Horde quests: Beneath Nordrassil from Jediga in Valormok, Azshara (22.5, 51.4), which leads to Get to the Roots of It from Nara Wildmane in Thunder Bluff (75.6, 31.0); Blackmaw Magic from Muln Earthfury in Mulgore (33.4, 22.5); Claws That Rend, Tusks that Gore from Ogtinc in Azshara (42.4, 42.7), reward Wild Malleus, Great Bear Claw or Staff of Wild Beasts; Blackmaw Pouches from Ekkal in Azshara (42.0, 38.9). With Neutral Timbermaw Hold, also take The Twin Bears from Lorekeeper Nok in Ursolan (41.4, 20.1), reward Guidance of Ursoc or Wisdom of Ursol, and, after Blackmaw Counter-Offensive, Blackmaw Reclamation from Gatekeeper Rageroar (42.3, 20.1), reward one of four blue rings including Engraved Band. A Lost Memento starts from a Feathered Charm Necklace dropped by Legashi Slayers inside. Some quest items only count while the quest is in your log (Unofficial, single source: ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Blackmaw Hold guide (updated Dec 7 2026) https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
+        "V": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Horns of Varrox (Varrox Bleakhoof), score 61.6\nNeck: Demon Worshipper's Necklace (Trash), score 24.6\nBack: Cloak of the Fleshborer (Withermaw), score 30.3\nChest: Furbolg Rib Protector (Sabella No-Eyes), score 38.0\nWrist: Shamanic Wristguards (Elder Shaman Bloodmane), score 26.9\nHands: Withering Grips (Withermaw), score 37.3\nWaist: Blackmaw Chain Belt (Blackmaw Behemoth), score 25.0\nLegs: Nature Guardian's Legguards (Trash), score 55.2\nFeet: Apprentice's Protective Treads (Gortek the Apprentice (rare)), score 34.4\nFinger: Engraved Band (quest Blackmaw Reclamation), score 38.0\nTrinket: Behemoth Bones (Blackmaw Behemoth), score 34\nTwo-Hand: Flameslash Crescent (Impaan the Imprisoner), score 804.6 (speed 3.6)\nOne-Hand: Bloody Claws of Attack (Elder Shaman Bloodmane), score 592.4 (speed 2.6)\nOnly the best one or two items per slot are listed.\nLeft out: Claymore of Two Moons (two-hand sword, rare Moontouched Wanderer), because shamans cannot use swords or polearms in Forever (wowforeverclasses.com, updated Dec 1 2026, single source).\nBefore entering, pick up the Horde quests: Beneath Nordrassil from Jediga in Valormok, Azshara (22.5, 51.4), which leads to Get to the Roots of It from Nara Wildmane in Thunder Bluff (75.6, 31.0); Blackmaw Magic from Muln Earthfury in Mulgore (33.4, 22.5); Claws That Rend, Tusks that Gore from Ogtinc in Azshara (42.4, 42.7), reward Wild Malleus, Great Bear Claw or Staff of Wild Beasts; Blackmaw Pouches from Ekkal in Azshara (42.0, 38.9). With Neutral Timbermaw Hold, also take The Twin Bears from Lorekeeper Nok in Ursolan (41.4, 20.1), reward Guidance of Ursoc or Wisdom of Ursol, and, after Blackmaw Counter-Offensive, Blackmaw Reclamation from Gatekeeper Rageroar (42.3, 20.1), reward one of four blue rings including Engraved Band. A Lost Memento starts from a Feathered Charm Necklace dropped by Legashi Slayers inside. Some quest items only count while the quest is in your log (Unofficial, single source: ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Blackmaw Hold guide (updated Dec 7 2026) https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
       },
       "shaper": {
         "K": "Abolish Poison on Venomridge's Poison Volley (whole group) and on Vitrix (Poison Shock and a heavy 10-yard AoE). No curses were named.\nThis is a Beast-heavy instance. Titanosaur, the Ravasaur Hunters, Venomridge, Cinder, Snowtalon and Vitrix are Beasts. The Ravasaur Hunters (Tor'Rel and Izha'Rel) are not elite — Hibernate or Roots one and kill the other. Do not count on Hibernate sticking on elite bosses. Thunderhoof is a \"thunder beast\" (Beast-type likely; unverified). Nanaya is a giant in Titan armour — not a Beast, and constructs here do not fear.\nTitanosaur AoE Fear: clear the room first. Shapeshift breaks Snowtalon's Frost Nova and roots on you; stay off the blue crystals (they silence). Bolt is immune to Nature — your physical Feral damage is fine; do not bother with Wrath. Cinder is a fire raptor; clear the fire elementals before you click the red panel. Innervate the healer on Nanaya (elemental phases as health drops).\n(Mobalytics, 21 Nov 2026)",
         "C": "Preparation: a full clear needs 15 Power Crystals of each color, 60 in total: red for Cinder, yellow for Bolt, blue for Snowtalon and green for Vitrix. Defeating all four lets you summon Nanaya at the Pillar of Assimilation. Crystals are found in Un'Goro Crater and inside the dungeon (Unofficial, Icy Veins and ConquestCapped, read Dec 30 2026).\nHorde quests, open from 55: Crystalline Elements from Mayena Earthseeker in Mulgore (34.8, 22.2), reward Crystalline Pauldrons or Potent Treads; Essence of Seeping Slimes from Chemist Fuely and The Dark Crystal from Master Apothecary Faranell, both in the Apothecarium in Undercity (ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Shaper's Terrace guide (updated Dec 13 2026) https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nFelhunter for Thunderhoof, Bolt, Nanaya and the crystal-panel casters. Succubus does little on Beasts. Imp Blood Pact is fine if the group already has interrupts.\nBane of Agony or Bane of Doom plus CoE (heavy elemental damage). Tongues on Nanaya if she is casting.\nTitanosaur AoE Fear — clear first, then do not Fear yourself into the next pack. Titan constructs don't fear; do not Fear Nanaya or other Titan constructs.\nFire elementals around Cinder's red panel are Banish targets. Cinder, Snowtalon, Bolt, Vitrix and the dinosaurs are Beasts, not Banish. Nanaya is a giant in Titan armour — no Banish unless the tooltip says Demon or Elemental (unverified; assume not).\nSpell Lock Thunderhoof's lightning and Bolt's Chain Lightning. Devour Magic on magic buffs if Nanaya or the panels apply any. Nature damage does not work on Bolt; your Shadow and Bane still do.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Best pick per slot for Zanjiro, by the page's item score with his default stat weights (dps 14, Str 2, Agi 1.5, AP 1, Sta 1, crit 25, hit 20, Int 0.4, Spi 0.2, spell power 0.3, armor 0.02). The score is the item alone, not compared with what he wears; Dungeon gear does that comparison. Procs, on-use effects, dodge, defense and resistances are not scored (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026):\nTwo-Hand: Hammer of Thundering Hooves (Thunderhoof), score 844.6\nHead: Dinofrill Casque (Thunderhoof), score 80.5\nShoulder: Crystalline Pauldrons (quest Crystalline Elements), score 41.5\nBack: Predator's Shroud (Trash), score 39.4\nChest: Spiderchitin Wrap (Venomridge), score 63.5\nWrist: Time-Forgotten Bindings (Trash), score 37.1\nHands: Albinofur Grips (Snowtalon), score 40.6\nWaist: Dinosaur Hide Belt (Trash), score 39.9\nFeet: Octoclaw Chain Boots (Venomridge), score 43.2\nNeck: Titanosaur Scale Pendant (Titanosaur), score 11.6\nFinger: Venomvessel Ring (Venomridge), score 34.8\nTrinket: Bolt's Charged Eyeball (Bolt), no stats the weights can score; see its note for the effect\nShaper's Terrace is 58-60, so Zanjiro can enter from 58 (minimum level to enter 50, ConquestCapped).\nPreparation: a full clear needs 15 Power Crystals of each color, 60 in total: red for Cinder, yellow for Bolt, blue for Snowtalon and green for Vitrix. Defeating all four lets you summon Nanaya at the Pillar of Assimilation. Crystals are found in Un'Goro Crater and inside the dungeon (Unofficial, Icy Veins and ConquestCapped, read Dec 30 2026).\nHorde quests, open from 55: Crystalline Elements from Mayena Earthseeker in Mulgore (34.8, 22.2), reward Crystalline Pauldrons or Potent Treads; Essence of Seeping Slimes from Chemist Fuely and The Dark Crystal from Master Apothecary Faranell, both in the Apothecarium in Undercity (ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Shaper's Terrace guide (updated Dec 13 2026) https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
+        "V": "Best pick per slot for Zanjiro, by the page's item score with his War Table addon weights at level 58 (dps 14, Str 2, Agi 0.81, AP 1, Sta 0.6, crit 16, hit 4, Int 1.3, Spi 0.2, spell power 0.7, nature 0.7, mp5 1, armor 0.02, proc 9, slow 1.7). Weapon speed counts from level 40: a slower weapon scores higher. The score is the item alone, not compared with what he wears; Dungeon gear does that comparison, and it counts speed and proc only once the game sync sends his worn weapon's speed. Use effects, stuns, slows and effects with no published rate are not scored; see the row notes (Unofficial, wowsims Forever database and 1mw, read Dec 30 2026):\nHead: Dinofrill Casque (Thunderhoof), score 50.2\nNeck: Titanosaur Scale Pendant (Titanosaur), score 7.6\nShoulder: Crystalline Pauldrons (quest Crystalline Elements), score 35.4\nBack: Regal Direhorn Drape (Direhorn Matriarch), score 33.9\nChest: Spiderchitin Wrap (Venomridge), score 53.9\nWrist: Tattered Explorer's Cuffs (Trash), score 28.8\nHands: Albinofur Grips (Snowtalon), score 25.1\nWaist: Deeproar Cord (Titanosaur), score 35.4\nLegs: Leggings of Curation (Nanaya), score 35.4\nFeet: Potent Treads (quest Crystalline Elements), score 43.1\nFinger: Venomvessel Ring (Venomridge), score 12.8\nTrinket: Bolt's Charged Eyeball (Bolt), no stats the weights can score; see its note\nTwo-Hand: Hammer of Thundering Hooves (Thunderhoof), score 828.8 (speed 3.3)\nOne-Hand: Cinderedge Crescent (Cinder; Vitrix), score 609.0 (speed 2.4)\nOnly the best one or two items per slot are listed.\nShaper's Terrace is 58-60, so Zanjiro can enter from 58 (minimum level to enter 50, ConquestCapped).\nPreparation: a full clear needs 15 Power Crystals of each color, 60 in total: red for Cinder, yellow for Bolt, blue for Snowtalon and green for Vitrix. Defeating all four lets you summon Nanaya at the Pillar of Assimilation. Crystals are found in Un'Goro Crater and inside the dungeon (Unofficial, Icy Veins and ConquestCapped, read Dec 30 2026).\nHorde quests, open from 55: Crystalline Elements from Mayena Earthseeker in Mulgore (34.8, 22.2), reward Crystalline Pauldrons or Potent Treads; Essence of Seeping Slimes from Chemist Fuely and The Dark Crystal from Master Apothecary Faranell, both in the Apothecarium in Undercity (ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Shaper's Terrace guide (updated Dec 13 2026) https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
       }
     }
   },
@@ -26501,11 +28765,11 @@
     }
   },
   "_meta": {
-    "version": 87,
-    "generated_at": "2026-12-30T11:29-05:00",
+    "version": 88,
+    "generated_at": "2026-12-30T12:03-05:00",
     "source": "WoW Forever bot, Dec 30 2026: scored dungeon loot for Blackmaw Hold and Shaper's Terrace (Zanjiro), Icy Veins DB, Icy Veins and ConquestCapped guides, 1mw loot tables, read Dec 30 2026. Unofficial. Before that: WoW Forever bot, Dec 29 2026: Zanjiro watch list at 57; Icy Veins (Dec 7), wow4evernews copy of Icy Veins order, Wowhead (Dec 8), wowfdb (Dec 29), Mobalytics Nicktew (Dec 17) and Yebb (Dec 24), wowforever.one; all read Dec 29 2026. Unofficial guide data. Before that: Claude, Dec 29 2026: Zanjiro's shield tracker row (watch.V) split at 40. Before that: WoW Forever bot, Dec 21 2026 weekly meta watch: Blizzard hotfix list (Dec 15-18 sections, article Dec 18), Forever Meta (55,603 parses, Dec 21) and wow.gg Barrow Deeps (Dec 21) raid logs from Warcraft Logs, MythicSim Dec 20 (engine e345da5, Tier 1 BiS), BrokenMeta Dec 20 (Best Known Build / Tier 1), voidsim Dec 16, Wowhead DPS tier list Dec 20 (direct read after r.jina.ai 401), Icy Veins Feral leveling (updated Dec 16), Icy Veins Affliction/Demonology (Dec 17), Mobalytics Crix and yumytv (re-dated Dec 17, talents unchanged), Wowhead Lexolas Feral (Dec 2, unchanged), Icy Veins Enhancement (Dec 7, unchanged), LepreStore gold guide (Dec 20). Before that: WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
     "notes_commit": "37033e8",
-    "notes": "Dec 30: scored Blackmaw Hold and Shaper's Terrace loot for Zanjiro, plus Horde quests and prep"
+    "notes": "Scored dungeon loot for Zanjiro at 58 with his addon weights, weapon speed and sourced procs: Blackmaw Hold, Shaper's Terrace, Sunken Temple, Blackrock Depths, LBRS, UBRS, Stratholme, Scholomance and Dire Maul. Unofficial."
   },
   "captions": {
     "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Dec 7: one Maelstrom point, no Rage of the Farseer, Anticipation 21-23, Improved Reincarnation 44-45, Convection 47-51, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
