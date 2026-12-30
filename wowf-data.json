@@ -18243,8 +18243,8 @@
       [
         "Blackmaw Hold (new)",
         "55–60",
-        "Corrupted furbolg; loot: Pre-launch: no Forever data past 30 yet; Tremor for Withermaw and Varrox fears; Earth Shock Impaan and Varrox Shadow Bolt Volley; Grounding for demon casters (Mobalytics 21 Nov 2026)",
-        "not in notes (listed only: Azshara, new, 55-60); Pre-launch: no Forever data past 30 yet; Felhunter; Impaan and Varrox are Demons — Banish or Subjugate (rank 3 at 58 for the level cap); Spell Lock Impaan and Varrox Shadow Bolt Volley; no Fear near uncleared packs (Mobalytics 21 Nov 2026)"
+        "Corrupted furbolg; loot: scored for Zanjiro in Dungeon gear, best picks Flameslash Crescent (Impaan the Imprisoner), Horns of Varrox (Varrox Bleakhoof) and Engraved Band (Blackmaw Reclamation quest) (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Tremor for Withermaw and Varrox fears; Earth Shock Impaan and Varrox Shadow Bolt Volley; Grounding for demon casters (Mobalytics 21 Nov 2026)",
+        "Azshara, new, 55-60; loot: Warlock loot not scored yet; Horde quests and prep in More notes (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Felhunter; Impaan and Varrox are Demons — Banish or Subjugate (rank 3 at 58 for the level cap); Spell Lock Impaan and Varrox Shadow Bolt Volley; no Fear near uncleared packs (Mobalytics 21 Nov 2026)"
       ],
       [
         "Strat · Scholo · LBRS/UBRS · DM",
@@ -18255,8 +18255,8 @@
       [
         "Shaper's Terrace (new)",
         "58–60",
-        "Titan facility, constructs don't fear; loot: Pre-launch: no Forever data past 30 yet; Poison Cleansing for Venomridge and Vitrix; Earth Shock Thunderhoof lightning and Bolt Chain Lightning; Grounding for Nanaya; Fire Resistance for Cinder (Mobalytics 21 Nov 2026)",
-        "not in notes (listed only: Un'Goro, new, 58-60); Pre-launch: no Forever data past 30 yet; Felhunter; CoE; Banish fire elementals at Cinder's red panel; Spell Lock Thunderhoof and Bolt Chain Lightning; don't Fear Titan constructs; Bolt is Nature-immune, Shadow still works (Mobalytics 21 Nov 2026)"
+        "Titan facility, constructs don't fear; loot: scored for Zanjiro in Dungeon gear, best picks Hammer of Thundering Hooves (Thunderhoof), Pylon Poker (trash) and Dinofrill Casque (Thunderhoof) (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); bring Power Crystals for the console bosses and Nanaya; Poison Cleansing for Venomridge and Vitrix; Earth Shock Thunderhoof lightning and Bolt Chain Lightning; Grounding for Nanaya; Fire Resistance for Cinder (Mobalytics 21 Nov 2026)",
+        "Un'Goro, new, 58-60; loot: Warlock loot not scored yet; Power Crystal prep and Horde quests in More notes (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026); Felhunter; CoE; Banish fire elementals at Cinder's red panel; Spell Lock Thunderhoof and Bolt Chain Lightning; don't Fear Titan constructs; Bolt is Nature-immune, Shadow still works (Mobalytics 21 Nov 2026)"
       ]
     ],
     "DUN_NOTES_LOOT": [
@@ -22284,6 +22284,981 @@
         "note": "Use: +10% experience from Undead for 5 min (6 hr cooldown). Unofficial: Forever DB data (Icy Veins DB, client 1.60.1), checked against 1mw beta.",
         "_source": "https://db.icy-veins.com/wow-forever/items/273049 ; https://1mw.io/en/dungeons/city-of-dalaran/loot",
         "_date": "2026-11-17"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Flameslash Crescent",
+        "id": 280056,
+        "icon": "inv_weapon_halberd_10",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Axe",
+        "req": 54,
+        "boss": "Impaan the Imprisoner",
+        "rate": "32.7% (Forever, Icy Veins DB)",
+        "stats": {
+          "dps": 50.6,
+          "str": 19,
+          "int": 8,
+          "hit": 1.5,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Speed 3.60. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280056 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Impish Chain Hood",
+        "id": 280058,
+        "icon": "inv_helmet_17",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 54,
+        "boss": "Impaan the Imprisoner",
+        "rate": "29.1% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 284,
+          "sta": 19,
+          "spi": 16,
+          "ap": 34
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280058 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Cloak of the Fleshborer",
+        "id": 280062,
+        "icon": "inv_misc_cape_11",
+        "q": 3,
+        "slot": "Back",
+        "req": 55,
+        "boss": "Withermaw",
+        "rate": "30.1% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 43,
+          "str": 6,
+          "agi": 6,
+          "sta": 6,
+          "int": 6,
+          "spi": 6
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280062 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Withering Grips",
+        "id": 280064,
+        "icon": "inv_gauntlets_04",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Withermaw",
+        "rate": "29.8% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 106,
+          "sta": 14,
+          "int": 12,
+          "sp": 16
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280064 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Lucky Shovelnose Tuft",
+        "id": 280060,
+        "icon": "ability_hunter_pet_boar",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 55,
+        "boss": "Bonesnout the Unbroken",
+        "rate": "32.3% (Forever, Icy Veins DB)",
+        "stats": {
+          "str": 11,
+          "spi": 11
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: +5% dodge for 15 s, 5 min cooldown (dodge is not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280060 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Veilpiercer Girdle",
+        "id": 280070,
+        "icon": "inv_belt_26",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Leather",
+        "req": 56,
+        "boss": "Elder Shaman Bloodmane",
+        "rate": "24.6% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 97,
+          "agi": 8,
+          "sta": 13,
+          "spi": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+9 Defense (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280070 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Shamanic Wristguards",
+        "id": 280069,
+        "icon": "inv_bracer_08",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Elder Shaman Bloodmane",
+        "rate": "25.1% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 157,
+          "sta": 13,
+          "int": 10,
+          "mp5": 3
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280069 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Flamebreak Talisman",
+        "id": 280071,
+        "icon": "inv_misc_qirajicrystal_02",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 56,
+        "boss": "Unbound Spirit",
+        "rate": "32.4% (Forever, Icy Veins DB)",
+        "for": [
+          "V"
+        ],
+        "note": "+17 Fire Resistance. Use: +33 Agility for 30 s, +33 more near an elemental, 5 min cooldown (not scored). No stats the weights can score. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280071 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Behemoth Bones",
+        "id": 280065,
+        "icon": "inv_misc_bone_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 56,
+        "boss": "Blackmaw Behemoth",
+        "rate": "32% (ConquestCapped)",
+        "stats": {
+          "ap": 34
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: heals you and your nearest ally for 480 to 530, 5 min cooldown (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280065 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Blackmaw Chain Belt",
+        "id": 280067,
+        "icon": "inv_belt_12",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Mail",
+        "req": 56,
+        "boss": "Blackmaw Behemoth",
+        "rate": "31% (ConquestCapped)",
+        "stats": {
+          "armor": 202,
+          "agi": 17,
+          "sta": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+1% dodge (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280067 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Horns of Varrox",
+        "id": 280076,
+        "icon": "inv_helmet_55",
+        "q": 3,
+        "slot": "Head",
+        "type": "Leather",
+        "req": 57,
+        "boss": "Varrox Bleakhoof",
+        "rate": "30.3% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 141,
+          "sta": 18,
+          "ap": 48
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+12 Shadow Resistance. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280076 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Scalding Flamehoof",
+        "id": 280074,
+        "icon": "inv_misc_foot_centaur",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 57,
+        "boss": "Varrox Bleakhoof",
+        "rate": "33% (Forever, Icy Veins DB)",
+        "stats": {
+          "str": 4,
+          "agi": 4,
+          "sta": 4,
+          "int": 4,
+          "spi": 4
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Use: +14% movement speed but +14% Fire damage taken for 20 s, 5 min cooldown (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280074 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Lunarlight Robe",
+        "id": 280079,
+        "icon": "inv_chest_leather_03",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Moontouched Wanderer (rare)",
+        "rate": "47.8% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 163,
+          "sta": 17,
+          "spi": 14
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Spells ignore 6 magic resistance (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280079 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Apprentice's Protective Treads",
+        "id": 280078,
+        "icon": "inv_boots_08",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Gortek the Apprentice (rare)",
+        "rate": "46.8% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 112,
+          "agi": 11,
+          "sta": 12,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280078 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Nature Guardian's Legguards",
+        "id": 287029,
+        "icon": "inv_pants_06",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Leather",
+        "req": 52,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 142,
+          "int": 22,
+          "mp5": 7,
+          "nature": 24
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287029 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Blackmaw Bindings",
+        "id": 287030,
+        "icon": "inv_bracer_10",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 54,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 153,
+          "agi": 14,
+          "spi": 6,
+          "sp": 10
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287030 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Spearfisher's Waders",
+        "id": 287031,
+        "icon": "inv_pants_06",
+        "q": 3,
+        "slot": "Legs",
+        "type": "Mail",
+        "req": 53,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 301,
+          "agi": 17,
+          "int": 19
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+0.8% dodge and +8 Fishing (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287031 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Demon Worshipper's Necklace",
+        "id": 287035,
+        "icon": "inv_jewelry_necklace_07",
+        "q": 3,
+        "slot": "Neck",
+        "req": 54,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "int": 13,
+          "sp": 11
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Up to +11 spell damage against Demons (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287035 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Wild Malleus",
+        "id": 260215,
+        "q": 2,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "quest": "Claws That Rend, Tusks that Gore",
+        "stats": {
+          "dps": 46.5,
+          "str": 13,
+          "agi": 11,
+          "sta": 12,
+          "spi": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Speed 3.40. Green quest reward; choice of Great Bear Claw, Staff of Wild Beasts or Wild Malleus. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260215 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Guidance of Ursoc",
+        "id": 279891,
+        "q": 2,
+        "slot": "Back",
+        "quest": "The Twin Bears",
+        "stats": {
+          "armor": 37,
+          "str": 10,
+          "sta": 4
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Green cloak; +2% movement speed in Forest and Grassland areas (not scored). Needs Neutral Timbermaw Hold. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279891 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Wisdom of Ursol",
+        "id": 279892,
+        "q": 2,
+        "slot": "Back",
+        "quest": "The Twin Bears",
+        "stats": {
+          "armor": 37,
+          "int": 10,
+          "sp": 5,
+          "heal": 14
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Green cloak; caster choice. Needs Neutral Timbermaw Hold. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279892 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Ouroboros Ring",
+        "id": 260216,
+        "q": 3,
+        "slot": "Finger",
+        "quest": "Blackmaw Reclamation",
+        "stats": {
+          "str": 7,
+          "sta": 13,
+          "armor": 100
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; one of four rings. Needs Neutral Timbermaw Hold and Blackmaw Counter-Offensive. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260216 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Eagle's Head Signet",
+        "id": 260217,
+        "q": 3,
+        "slot": "Finger",
+        "quest": "Blackmaw Reclamation",
+        "stats": {
+          "agi": 14,
+          "int": 8,
+          "spi": 7
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260217 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Malefactor's End",
+        "id": 260218,
+        "q": 3,
+        "slot": "Finger",
+        "quest": "Blackmaw Reclamation",
+        "stats": {
+          "sta": 6,
+          "int": 14,
+          "mp5": 4
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260218 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Engraved Band",
+        "id": 260219,
+        "q": 3,
+        "slot": "Finger",
+        "quest": "Blackmaw Reclamation",
+        "stats": {
+          "str": 14,
+          "spi": 10,
+          "crit": 0.5
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; one of four rings. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/260219 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "blackmaw",
+        "item": "Nama's Cherished Necklace",
+        "id": 279893,
+        "q": 2,
+        "slot": "Neck",
+        "quest": "A Lost Memento",
+        "stats": {
+          "sta": 9,
+          "ap": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Green; +19 Attack Power against Humanoids (not scored). Starts from a necklace dropped by Legashi Slayers inside. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279893 ; https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; https://1mw.io/en/dungeons/blackmaw-hold/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Titanosaur Scale Pendant",
+        "id": 280009,
+        "icon": "inv_jewelry_necklace_22",
+        "q": 3,
+        "slot": "Neck",
+        "req": 58,
+        "boss": "Titanosaur",
+        "rate": "49.3% (Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 10,
+          "spi": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+4 to all resistances (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280009 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Venomvessel Ring",
+        "id": 280015,
+        "icon": "inv_jewelry_ring_41",
+        "q": 3,
+        "slot": "Finger",
+        "req": 58,
+        "boss": "Venomridge",
+        "rate": "30.7% (Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 11,
+          "spi": 9,
+          "hit": 1.1
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280015 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Octoclaw Chain Boots",
+        "id": 280017,
+        "icon": "inv_boots_fabric_01",
+        "q": 3,
+        "slot": "Feet",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Venomridge",
+        "rate": "28.7% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 255,
+          "agi": 11,
+          "sta": 16,
+          "int": 14
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280017 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Spiderchitin Wrap",
+        "id": 280016,
+        "icon": "inv_chest_plate07",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Leather",
+        "req": 58,
+        "boss": "Venomridge",
+        "rate": "28.9% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 176,
+          "str": 18,
+          "sta": 24
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+1 Feral Combat skill (druid only). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280016 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Hammer of Thundering Hooves",
+        "id": 280018,
+        "icon": "inv_mace_02",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Mace",
+        "req": 58,
+        "boss": "Thunderhoof",
+        "rate": "32.2% (Forever, Icy Veins DB)",
+        "stats": {
+          "dps": 53.9,
+          "str": 24,
+          "sta": 17,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Speed 3.30. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280018 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Dinofrill Casque",
+        "id": 280019,
+        "icon": "inv_helmet_56",
+        "q": 3,
+        "slot": "Head",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Thunderhoof",
+        "rate": "30.3% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 301,
+          "agi": 17,
+          "sta": 24,
+          "crit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280019 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Regal Direhorn Drape",
+        "id": 280045,
+        "icon": "inv_misc_cape_18",
+        "q": 3,
+        "slot": "Back",
+        "req": 58,
+        "boss": "Direhorn Matriarch",
+        "rate": "32% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 45,
+          "sta": 11,
+          "ap": 18,
+          "sp": 12
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280045 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Bolt's Charged Eyeball",
+        "id": 280032,
+        "icon": "inv_misc_eye_01",
+        "q": 3,
+        "slot": "Trinket",
+        "req": 58,
+        "boss": "Bolt",
+        "rate": "49% from Bolt, 17.3% from Vitrix (Forever, Icy Veins DB)",
+        "for": [
+          "V"
+        ],
+        "note": "Equip: dealing damage has a 15% chance to deal 60 Nature damage to you or your target, triple to Dinosaurs, 3 s cooldown (proc not scored). Also drops from Vitrix. No stats the weights can score; it can also hit you. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280032 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Albinofur Grips",
+        "id": 280026,
+        "icon": "inv_gauntlets_26",
+        "q": 3,
+        "slot": "Hands",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Snowtalon",
+        "rate": "47.5% from Snowtalon (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 231,
+          "agi": 12,
+          "sta": 18
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+1 Bow skill. Also drops from Vitrix (15%). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280026 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Frostfang Mail Vest",
+        "id": 280013,
+        "icon": "inv_chest_chain_07",
+        "q": 3,
+        "slot": "Chest",
+        "type": "Mail",
+        "req": 58,
+        "boss": "Izha'Rel and Tor'Rel",
+        "rate": "29% (Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 370,
+          "sta": 17,
+          "sp": 13,
+          "heal": 40,
+          "mp5": 8
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/280013 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Predator's Shroud",
+        "id": 287044,
+        "icon": "inv_misc_cape_17",
+        "q": 3,
+        "slot": "Back",
+        "req": 55,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 43,
+          "agi": 9,
+          "sta": 14,
+          "ap": 11
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287044 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Tattered Explorer's Cuffs",
+        "id": 287039,
+        "icon": "inv_bracer_16",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Leather",
+        "req": 55,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 74,
+          "str": 8,
+          "sta": 13,
+          "sp": 5,
+          "heal": 15
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287039 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Dinosaur Hide Belt",
+        "id": 287040,
+        "icon": "inv_belt_09",
+        "q": 3,
+        "slot": "Waist",
+        "type": "Leather",
+        "req": 56,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 197,
+          "agi": 12,
+          "sta": 18
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287040 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Time-Forgotten Bindings",
+        "id": 287041,
+        "icon": "inv_bracer_07",
+        "q": 3,
+        "slot": "Wrist",
+        "type": "Mail",
+        "req": 55,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "armor": 155,
+          "sta": 13,
+          "spi": 5,
+          "hit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287041 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Predaceous Band",
+        "id": 287043,
+        "icon": "inv_jewelry_ring_14",
+        "q": 3,
+        "slot": "Finger",
+        "req": 55,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "sta": 14
+        },
+        "for": [
+          "V"
+        ],
+        "note": "+18 Attack Power against Beasts and +2% movement speed in Forest and Grassland areas (not scored). Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287043 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Pylon Poker",
+        "id": 287046,
+        "icon": "inv_staff_20",
+        "q": 3,
+        "slot": "Two-Hand",
+        "type": "Staff",
+        "req": 56,
+        "boss": "Trash",
+        "rate": "Low, trash (under 1% per mob, Forever, Icy Veins DB)",
+        "stats": {
+          "dps": 52.2,
+          "str": 25,
+          "spi": 16,
+          "hit": 1.0
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Speed 3.40. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/287046 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Crystalline Pauldrons",
+        "id": 279904,
+        "q": 3,
+        "slot": "Shoulder",
+        "type": "Mail",
+        "quest": "Crystalline Elements",
+        "stats": {
+          "armor": 274,
+          "sta": 19,
+          "crit": 0.5,
+          "sp": 15
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; the other choice is Potent Treads. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279904 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
+      },
+      {
+        "dkey": "shaper",
+        "item": "Potent Treads",
+        "id": 279906,
+        "q": 3,
+        "slot": "Feet",
+        "type": "Leather",
+        "quest": "Crystalline Elements",
+        "stats": {
+          "armor": 120,
+          "str": 9,
+          "sta": 14,
+          "int": 11
+        },
+        "for": [
+          "V"
+        ],
+        "note": "Blue quest reward; +7 Defense (not scored). The other choice is Crystalline Pauldrons. Unofficial: Forever item data from Icy Veins DB; boss and quest from Icy Veins and ConquestCapped guides.",
+        "_source": "https://db.icy-veins.com/wow-forever/items/279906 ; https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; https://1mw.io/en/dungeons/shapers-terrace/loot",
+        "_date": "2026-12-30"
       }
     ],
     "STAT_WEIGHTS": {
@@ -22621,13 +23596,13 @@
       },
       "blackmaw": {
         "K": "No curse or poison was named in the PhaseShifter Mobalytics guide (21 Nov 2026). Satyrs and imps are magic/fel; you cannot dispel those buffs.\nWithermaw is a large Beast (summons maggots, AoE Fear) — Hibernate is the right type, but this is a boss, so treat CC as unverified. Bloodmane's two spectral wolves are the right type if they are Beasts (likely; unverified). Bonesnout is an undead furbolg, not a Beast.\nDo not Fear, and don't get feared, near uncleared packs (Withermaw and Varrox both Fear). Furbolg are Humanoids if they are not tagged Undead. Innervate on Varrox (final: Fear + Shadow Bolt Volley + mind control).\n(Mobalytics, 21 Nov 2026)",
-        "C": "Felhunter for the demon side (Impaan, Varrox, satyrs and imps). Succubus for uncorrupted Humanoid furbolg if Seduction works on them (Bonesnout is Undead — Seduction fails).\nBane of Agony plus CoE on Impaan and Varrox. Tongues on those two and on Legashi Ritualists (casters around Bonesnout).\nNo Fear near uncleared packs. Withermaw and Varrox both Fear.\nImpaan the Imprisoner and Varrox Bleakhoof are Demons — Banish or Subjugate (rank 2 Subjugate, 44, caps at 59, so a 55-60 demon boss may be over the cap until rank 3 at 58, which caps at 64). Imps and satyrs in the trash are also Demon targets. Withermaw is a Beast, not a Demon.\nSpell Lock Impaan's casts and Varrox's Shadow Bolt Volley. Devour Magic on satyr/imp magic buffs and on magic debuffs from Crimson Wrest if any.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Cleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
+        "C": "Before entering, pick up the Horde quests: Beneath Nordrassil from Jediga in Valormok, Azshara (22.5, 51.4), which leads to Get to the Roots of It from Nara Wildmane in Thunder Bluff (75.6, 31.0); Blackmaw Magic from Muln Earthfury in Mulgore (33.4, 22.5); Claws That Rend, Tusks that Gore from Ogtinc in Azshara (42.4, 42.7), reward Wild Malleus, Great Bear Claw or Staff of Wild Beasts; Blackmaw Pouches from Ekkal in Azshara (42.0, 38.9). With Neutral Timbermaw Hold, also take The Twin Bears from Lorekeeper Nok in Ursolan (41.4, 20.1), reward Guidance of Ursoc or Wisdom of Ursol, and, after Blackmaw Counter-Offensive, Blackmaw Reclamation from Gatekeeper Rageroar (42.3, 20.1), reward one of four blue rings including Engraved Band. A Lost Memento starts from a Feathered Charm Necklace dropped by Legashi Slayers inside. Some quest items only count while the quest is in your log (Unofficial, single source: ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Blackmaw Hold guide (updated Dec 7 2026) https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nFelhunter for the demon side (Impaan, Varrox, satyrs and imps). Succubus for uncorrupted Humanoid furbolg if Seduction works on them (Bonesnout is Undead — Seduction fails).\nBane of Agony plus CoE on Impaan and Varrox. Tongues on those two and on Legashi Ritualists (casters around Bonesnout).\nNo Fear near uncleared packs. Withermaw and Varrox both Fear.\nImpaan the Imprisoner and Varrox Bleakhoof are Demons — Banish or Subjugate (rank 2 Subjugate, 44, caps at 59, so a 55-60 demon boss may be over the cap until rank 3 at 58, which caps at 64). Imps and satyrs in the trash are also Demon targets. Withermaw is a Beast, not a Demon.\nSpell Lock Impaan's casts and Varrox's Shadow Bolt Volley. Devour Magic on satyr/imp magic buffs and on magic debuffs from Crimson Wrest if any.\n(Mobalytics, 21 Nov 2026)",
+        "V": "Best pick per slot for Zanjiro, by the page's item score with his default stat weights (dps 14, Str 2, Agi 1.5, AP 1, Sta 1, crit 25, hit 20, Int 0.4, Spi 0.2, spell power 0.3, armor 0.02). The score is the item alone, not compared with what he wears; Dungeon gear does that comparison. Procs, on-use effects, dodge, defense and resistances are not scored (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026):\nTwo-Hand: Flameslash Crescent (Impaan the Imprisoner), score 804.6\nHead: Horns of Varrox (Varrox Bleakhoof), score 68.8\nBack: Cloak of the Fleshborer (Withermaw), score 31.5\nChest: Lunarlight Robe (Moontouched Wanderer, rare), score 23.1\nWrist: Blackmaw Bindings (Trash), score 28.3\nHands: Withering Grips (Withermaw), score 25.7\nWaist: Blackmaw Chain Belt (Blackmaw Behemoth), score 41.5\nLegs: Spearfisher's Waders (Trash), score 39.1\nFeet: Apprentice's Protective Treads (Gortek the Apprentice, rare), score 55.7\nNeck: Nama's Cherished Necklace (quest A Lost Memento), score 21\nFinger: Engraved Band (quest Blackmaw Reclamation), score 42.5\nTrinket: Behemoth Bones (Blackmaw Behemoth), score 34\nLeft out: Claymore of Two Moons (two-hand sword, rare Moontouched Wanderer), because shamans cannot use swords or polearms in Forever (wowforeverclasses.com, updated Dec 1 2026, single source).\nBefore entering, pick up the Horde quests: Beneath Nordrassil from Jediga in Valormok, Azshara (22.5, 51.4), which leads to Get to the Roots of It from Nara Wildmane in Thunder Bluff (75.6, 31.0); Blackmaw Magic from Muln Earthfury in Mulgore (33.4, 22.5); Claws That Rend, Tusks that Gore from Ogtinc in Azshara (42.4, 42.7), reward Wild Malleus, Great Bear Claw or Staff of Wild Beasts; Blackmaw Pouches from Ekkal in Azshara (42.0, 38.9). With Neutral Timbermaw Hold, also take The Twin Bears from Lorekeeper Nok in Ursolan (41.4, 20.1), reward Guidance of Ursoc or Wisdom of Ursol, and, after Blackmaw Counter-Offensive, Blackmaw Reclamation from Gatekeeper Rageroar (42.3, 20.1), reward one of four blue rings including Engraved Band. A Lost Memento starts from a Feathered Charm Necklace dropped by Legashi Slayers inside. Some quest items only count while the quest is in your log (Unofficial, single source: ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Blackmaw Hold guide (updated Dec 7 2026) https://www.icy-veins.com/wow-forever/blackmaw-hold-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-blackmaw-hold-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: no curse or poison was named (Mobalytics, 21 Nov 2026). You cannot Remove Curse. Tremor for Withermaw and Varrox fears.\nInterrupt: Earth Shock Impaan's casts and Varrox Shadow Bolt Volley.\nPurge: satyr and imp magic buffs.\nKiting: don't Fear near uncleared packs. Don't Earthbind into the next furbolg or demon room.\nGrounding for demon casters.\n(Mobalytics, 21 Nov 2026)"
       },
       "shaper": {
         "K": "Abolish Poison on Venomridge's Poison Volley (whole group) and on Vitrix (Poison Shock and a heavy 10-yard AoE). No curses were named.\nThis is a Beast-heavy instance. Titanosaur, the Ravasaur Hunters, Venomridge, Cinder, Snowtalon and Vitrix are Beasts. The Ravasaur Hunters (Tor'Rel and Izha'Rel) are not elite — Hibernate or Roots one and kill the other. Do not count on Hibernate sticking on elite bosses. Thunderhoof is a \"thunder beast\" (Beast-type likely; unverified). Nanaya is a giant in Titan armour — not a Beast, and constructs here do not fear.\nTitanosaur AoE Fear: clear the room first. Shapeshift breaks Snowtalon's Frost Nova and roots on you; stay off the blue crystals (they silence). Bolt is immune to Nature — your physical Feral damage is fine; do not bother with Wrath. Cinder is a fire raptor; clear the fire elementals before you click the red panel. Innervate the healer on Nanaya (elemental phases as health drops).\n(Mobalytics, 21 Nov 2026)",
-        "C": "Felhunter for Thunderhoof, Bolt, Nanaya and the crystal-panel casters. Succubus does little on Beasts. Imp Blood Pact is fine if the group already has interrupts.\nBane of Agony or Bane of Doom plus CoE (heavy elemental damage). Tongues on Nanaya if she is casting.\nTitanosaur AoE Fear — clear first, then do not Fear yourself into the next pack. Titan constructs don't fear; do not Fear Nanaya or other Titan constructs.\nFire elementals around Cinder's red panel are Banish targets. Cinder, Snowtalon, Bolt, Vitrix and the dinosaurs are Beasts, not Banish. Nanaya is a giant in Titan armour — no Banish unless the tooltip says Demon or Elemental (unverified; assume not).\nSpell Lock Thunderhoof's lightning and Bolt's Chain Lightning. Devour Magic on magic buffs if Nanaya or the panels apply any. Nature damage does not work on Bolt; your Shadow and Bane still do.\n(Mobalytics, 21 Nov 2026)",
-        "V": "Cleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
+        "C": "Preparation: a full clear needs 15 Power Crystals of each color, 60 in total: red for Cinder, yellow for Bolt, blue for Snowtalon and green for Vitrix. Defeating all four lets you summon Nanaya at the Pillar of Assimilation. Crystals are found in Un'Goro Crater and inside the dungeon (Unofficial, Icy Veins and ConquestCapped, read Dec 30 2026).\nHorde quests, open from 55: Crystalline Elements from Mayena Earthseeker in Mulgore (34.8, 22.2), reward Crystalline Pauldrons or Potent Treads; Essence of Seeping Slimes from Chemist Fuely and The Dark Crystal from Master Apothecary Faranell, both in the Apothecarium in Undercity (ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Shaper's Terrace guide (updated Dec 13 2026) https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nFelhunter for Thunderhoof, Bolt, Nanaya and the crystal-panel casters. Succubus does little on Beasts. Imp Blood Pact is fine if the group already has interrupts.\nBane of Agony or Bane of Doom plus CoE (heavy elemental damage). Tongues on Nanaya if she is casting.\nTitanosaur AoE Fear — clear first, then do not Fear yourself into the next pack. Titan constructs don't fear; do not Fear Nanaya or other Titan constructs.\nFire elementals around Cinder's red panel are Banish targets. Cinder, Snowtalon, Bolt, Vitrix and the dinosaurs are Beasts, not Banish. Nanaya is a giant in Titan armour — no Banish unless the tooltip says Demon or Elemental (unverified; assume not).\nSpell Lock Thunderhoof's lightning and Bolt's Chain Lightning. Devour Magic on magic buffs if Nanaya or the panels apply any. Nature damage does not work on Bolt; your Shadow and Bane still do.\n(Mobalytics, 21 Nov 2026)",
+        "V": "Best pick per slot for Zanjiro, by the page's item score with his default stat weights (dps 14, Str 2, Agi 1.5, AP 1, Sta 1, crit 25, hit 20, Int 0.4, Spi 0.2, spell power 0.3, armor 0.02). The score is the item alone, not compared with what he wears; Dungeon gear does that comparison. Procs, on-use effects, dodge, defense and resistances are not scored (Unofficial, Icy Veins DB, Icy Veins and ConquestCapped, read Dec 30 2026):\nTwo-Hand: Hammer of Thundering Hooves (Thunderhoof), score 844.6\nHead: Dinofrill Casque (Thunderhoof), score 80.5\nShoulder: Crystalline Pauldrons (quest Crystalline Elements), score 41.5\nBack: Predator's Shroud (Trash), score 39.4\nChest: Spiderchitin Wrap (Venomridge), score 63.5\nWrist: Time-Forgotten Bindings (Trash), score 37.1\nHands: Albinofur Grips (Snowtalon), score 40.6\nWaist: Dinosaur Hide Belt (Trash), score 39.9\nFeet: Octoclaw Chain Boots (Venomridge), score 43.2\nNeck: Titanosaur Scale Pendant (Titanosaur), score 11.6\nFinger: Venomvessel Ring (Venomridge), score 34.8\nTrinket: Bolt's Charged Eyeball (Bolt), no stats the weights can score; see its note for the effect\nShaper's Terrace is 58-60, so Zanjiro can enter from 58 (minimum level to enter 50, ConquestCapped).\nPreparation: a full clear needs 15 Power Crystals of each color, 60 in total: red for Cinder, yellow for Bolt, blue for Snowtalon and green for Vitrix. Defeating all four lets you summon Nanaya at the Pillar of Assimilation. Crystals are found in Un'Goro Crater and inside the dungeon (Unofficial, Icy Veins and ConquestCapped, read Dec 30 2026).\nHorde quests, open from 55: Crystalline Elements from Mayena Earthseeker in Mulgore (34.8, 22.2), reward Crystalline Pauldrons or Potent Treads; Essence of Seeping Slimes from Chemist Fuely and The Dark Crystal from Master Apothecary Faranell, both in the Apothecarium in Undercity (ConquestCapped, Dec 28 2026).\nSources: Icy Veins DB item pages; Icy Veins Shaper's Terrace guide (updated Dec 13 2026) https://www.icy-veins.com/wow-forever/shapers-terrace-guide ; ConquestCapped (updated Dec 28 2026) https://conquestcapped.com/guides/wow-forever/wow-forever-shapers-terrace-guide/ ; 1mw loot table. Read Dec 30 2026.\n\nCleanse: Poison Cleansing for Venomridge Poison Volley and Vitrix Poison Shock. You cannot Remove Curse. No curses were named.\nInterrupt: Earth Shock Thunderhoof lightning and Bolt Chain Lightning.\nPurge: magic buffs if Nanaya or the crystal panels apply any.\nKiting: constructs don't fear (never Spirits). Don't Fear into the next pack after Titanosaur's AoE Fear. Stay off Snowtalon's silencing blue crystals.\nGrounding for Nanaya's caster phases. Fire Resistance for Cinder. Bolt is Nature-immune — your physical damage is fine; don't waste Nature shocks on him if they do nothing.\n(Mobalytics, 21 Nov 2026)"
       }
     }
   },
@@ -25526,11 +26501,11 @@
     }
   },
   "_meta": {
-    "version": 86,
-    "generated_at": "2026-12-29T20:36-05:00",
-    "source": "WoW Forever bot, Dec 29 2026: Zanjiro watch list at 57; Icy Veins (Dec 7), wow4evernews copy of Icy Veins order, Wowhead (Dec 8), wowfdb (Dec 29), Mobalytics Nicktew (Dec 17) and Yebb (Dec 24), wowforever.one; all read Dec 29 2026. Unofficial guide data. Before that: Claude, Dec 29 2026: Zanjiro's shield tracker row (watch.V) split at 40. Before that: WoW Forever bot, Dec 21 2026 weekly meta watch: Blizzard hotfix list (Dec 15-18 sections, article Dec 18), Forever Meta (55,603 parses, Dec 21) and wow.gg Barrow Deeps (Dec 21) raid logs from Warcraft Logs, MythicSim Dec 20 (engine e345da5, Tier 1 BiS), BrokenMeta Dec 20 (Best Known Build / Tier 1), voidsim Dec 16, Wowhead DPS tier list Dec 20 (direct read after r.jina.ai 401), Icy Veins Feral leveling (updated Dec 16), Icy Veins Affliction/Demonology (Dec 17), Mobalytics Crix and yumytv (re-dated Dec 17, talents unchanged), Wowhead Lexolas Feral (Dec 2, unchanged), Icy Veins Enhancement (Dec 7, unchanged), LepreStore gold guide (Dec 20). Before that: WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
+    "version": 87,
+    "generated_at": "2026-12-30T11:29-05:00",
+    "source": "WoW Forever bot, Dec 30 2026: scored dungeon loot for Blackmaw Hold and Shaper's Terrace (Zanjiro), Icy Veins DB, Icy Veins and ConquestCapped guides, 1mw loot tables, read Dec 30 2026. Unofficial. Before that: WoW Forever bot, Dec 29 2026: Zanjiro watch list at 57; Icy Veins (Dec 7), wow4evernews copy of Icy Veins order, Wowhead (Dec 8), wowfdb (Dec 29), Mobalytics Nicktew (Dec 17) and Yebb (Dec 24), wowforever.one; all read Dec 29 2026. Unofficial guide data. Before that: Claude, Dec 29 2026: Zanjiro's shield tracker row (watch.V) split at 40. Before that: WoW Forever bot, Dec 21 2026 weekly meta watch: Blizzard hotfix list (Dec 15-18 sections, article Dec 18), Forever Meta (55,603 parses, Dec 21) and wow.gg Barrow Deeps (Dec 21) raid logs from Warcraft Logs, MythicSim Dec 20 (engine e345da5, Tier 1 BiS), BrokenMeta Dec 20 (Best Known Build / Tier 1), voidsim Dec 16, Wowhead DPS tier list Dec 20 (direct read after r.jina.ai 401), Icy Veins Feral leveling (updated Dec 16), Icy Veins Affliction/Demonology (Dec 17), Mobalytics Crix and yumytv (re-dated Dec 17, talents unchanged), Wowhead Lexolas Feral (Dec 2, unchanged), Icy Veins Enhancement (Dec 7, unchanged), LepreStore gold guide (Dec 20). Before that: WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
     "notes_commit": "37033e8",
-    "notes": "Dec 29: Zanjiro's watch list now shows his next milestones from 57 to 60"
+    "notes": "Dec 30: scored Blackmaw Hold and Shaper's Terrace loot for Zanjiro, plus Horde quests and prep"
   },
   "captions": {
     "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Dec 7: one Maelstrom point, no Rage of the Farseer, Anticipation 21-23, Improved Reincarnation 44-45, Convection 47-51, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
