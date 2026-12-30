@@ -9517,7 +9517,7 @@
         "bind": [
           "ss"
         ],
-        "until": 52
+        "until": 40
       },
       {
         "tag": "NEW",
@@ -9525,16 +9525,16 @@
         "title": "Stormstrike + Rage of the Farseer",
         "icon": "ability_shaman_stormstrike",
         "spec": "enh",
-        "lvl": 52,
+        "lvl": 40,
         "bind": [
           "ss",
           "rotf"
         ],
-        "code": "#showtooltip Stormstrike\n/startattack [@target,harm,nodead]\n/cast [mod:ctrl,@target,harm,nodead] Rage of the Farseer\n/cast [@target,harm,nodead] Stormstrike",
-        "does": "On the Nicktew path this replaces the plain Stormstrike macro at 52: Ctrl pops Rage of the Farseer and Stormstrikes on the same press. The talent is not learned at 52: it opens at 30 Enhancement points, earliest character level 40 (41 on the notes build, 37 with Legacy). Icy Veins' build has not taken it since Nov 13.",
-        "src": "Rankedboost WoW Forever macros, updated Nov 4, read Nov 7 2026; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)",
+        "code": "#showtooltip Stormstrike\n/startattack [@target,harm,nodead]\n/cast [mod:ctrl] Rage of the Farseer\n/cast [@target,harm,nodead] Stormstrike",
+        "does": "Plain press: Stormstrike and start swinging. Ctrl: Rage of the Farseer goes off first, then Stormstrike on the same press. Rage of the Farseer is self only, instant, no cost, 3 min cooldown, +30% attack speed for 25 s, and off the global cooldown (GCD 0 s), so it does not stop Stormstrike. From level 40, the earliest the talent can be taken (41 on the notes build, 37 with Legacy Talented). Nicktew takes it at 51. Icy Veins' default build has not taken it since Nov 13, but its Dec 7 text offers Maelstrom Weapon 5/5 plus Rage of the Farseer if your mana is fine. If you have not taken the talent, Ctrl does nothing extra and Stormstrike still goes off.",
+        "src": "Rankedboost WoW Forever macros, updated Nov 4, read Nov 7 2026; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07). Level gate and Rage line updated Dec 29 2026: Wowhead Forever spell 425336 (GCD 0 s, self, no cost, 3 min, read Dec 29), wow-forever.gg Shaman macros (Rage off the global cooldown, read Dec 29), MetaBot (tier 7, earliest level 40, read Dec 29)",
         "url": "https://rankedboost.com/world-of-warcraft/forever/macros/",
-        "flag": "Rankedboost says Rage is off the global cooldown; unconfirmed in Forever. Icy Veins' build has no Rage of the Farseer since Nov 13: this macro is for the Nicktew and notes builds. Troll: wowfdb also casts Berserking in this burst; kept on its own key until its global-cooldown behaviour is checked in Forever."
+        "flag": "Dec 29: was hidden until 52 (Nicktew's pickup level); now shows from 40. The Rage line no longer needs a harmful target, because Rage of the Farseer is a self buff. Berserking is also off the global cooldown (Wowhead Forever spell 20554, GCD 0 s); it stays on its own key, Naga 7, and the new Rage of the Farseer burst macro adds it with Ctrl."
       },
       {
         "title": "Lightning Bolt / Chain Lightning",
@@ -9675,7 +9675,8 @@
         ],
         "code": "#showtooltip Lightning Shield\n/cast [mod:ctrl] Water Shield; Lightning Shield",
         "does": "Lightning Shield, always the highest rank; Ctrl for Water Shield once you have it (talent at 46 on the Icy Veins order, Nov 13; Icy Veins keeps both shields up between pulls).",
-        "src": "Trainer; Icy Veins Enhancement order; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)"
+        "src": "Trainer; Icy Veins Enhancement order; Claude macro audit, Nov 7 2026 (vault: Macro Audit 2026-11-07)",
+        "until": 40
       },
       {
         "tag": "NEW",
@@ -9725,7 +9726,7 @@
         "spec": "enh",
         "where": "Naga 7",
         "code": "#showtooltip Berserking\n/cast Berserking",
-        "does": "Troll racial: +10% attack and casting speed for 15 s. Kept on its own key, not folded into Stormstrike, until it is confirmed off the global cooldown.",
+        "does": "Troll racial: +10% attack and casting speed for 15 s, 3 min cooldown. Off the global cooldown (Wowhead Forever spell 20554, GCD 0 s, read Dec 29 2026). Kept on its own key, Naga 7; the new Rage of the Farseer burst macro adds it with Ctrl.",
         "lvl": 1,
         "tag": "NEW",
         "src": "Blizzard dev notes Oct 26–27 / Nov 2 (Official, 15 s); cooldown 3 min client data (SKTools, Unofficial); wowfdb Enhancement macros burst line (marked Untested), read Nov 10 2026",
@@ -9733,7 +9734,7 @@
         "bind": [
           "bers"
         ],
-        "flag": "wowfdb's burst macro casts Berserking with trinkets and Rage of the Farseer (40/52). Merge it into the Ctrl press of Stormstrike + Rage at 52 only after you check in game that Berserking does not trigger the global cooldown."
+        "flag": "Dec 29: Wowhead Forever lists Berserking with GCD 0 s, so it can share a press with Rage of the Farseer. It stays on Naga 7; the new Rage of the Farseer burst macro casts it on Ctrl."
       },
       {
         "tag": "NEW",
@@ -10158,7 +10159,7 @@
         "tag": "NEW",
         "src": "Blizzard dev notes Oct 27 / Nov 2 (Official, 2 min cooldown); effect text from client data (sktools.gg client 71037, forevermastery.com client 70888; Unofficial), read Nov 21 2026",
         "url": "https://sktools.gg/forever/races/orc",
-        "flag": "Kept on its own key, not folded into a damage macro, until it is confirmed off the global cooldown in game."
+        "flag": "Dec 29: Wowhead Forever lists Blood Fury with GCD 0 s, so it could share a press with a damage spell. It stays on its own spare key; no Naga slot was changed."
       },
       {
         "title": "Tremor / Stoneclaw Totem",
@@ -10187,6 +10188,33 @@
         "does": "Fear with the pet pulled off; hold Ctrl for Death Coil, the instant panic button.",
         "src": "Keybind review, Nov 29 2026 (Claude, approved by Jason): Fun Builds/WoW Forever/Keybind Review 2026-11-29.md",
         "tag": "NEW"
+      },
+      {
+        "title": "Rage of the Farseer burst (Ctrl adds Berserking)",
+        "icon": "spell_nature_bloodlust",
+        "spec": "enh",
+        "where": "Spare key (no Naga button yet); Ctrl on Stormstrike also pops Rage",
+        "code": "#showtooltip Rage of the Farseer\n/cast Rage of the Farseer\n/cast [mod:ctrl] Berserking\n/startattack",
+        "does": "Plain press: Rage of the Farseer, then start swinging. Ctrl: Rage of the Farseer and Berserking together. Both are self buffs, instant, no cost, 3 min cooldown, and off the global cooldown (GCD 0 s), so they go out on one press. Rage gives +30% attack speed for 25 s; Berserking gives +10% attack and casting speed for 15 s. Wowhead's Enhancement cooldown guide says to use Rage together with any proc or on-use effect, and ForeverDB pairs it with both trinkets; trinkets are left out here so a defensive trinket is never fired by accident. Enhancement tier 7 talent, earliest level 40 (37 with Legacy Talented).",
+        "src": "Wowhead Forever spell 425336 Rage of the Farseer and spell 20554 Berserking (GCD 0 s, read Dec 29 2026); wow-forever.gg Shaman macros and Rankedboost Enhancement macros (Rage off the global cooldown, read Dec 29 2026); wowfdb Enhancement macros burst (Rage, trinkets, Berserking, Stormstrike, read Dec 29 2026); ForeverDB Shaman macros (Rage with both trinkets, read Dec 29 2026); Wowhead Enhancement rotation and cooldowns (updated Dec 6, read Dec 29 2026); ForeverDB Enhancement opener (read Dec 29 2026)",
+        "lvl": 40,
+        "tag": "NEW",
+        "flag": "No Naga slot: every Zanjiro slot is taken, and Ctrl on Stormstrike (Naga 2) already pops Rage. Put this on a spare keyboard key or a click button if you want Rage on its own button. Not yet tested in game."
+      },
+      {
+        "title": "Water Shield / Ctrl Lightning Shield (40+)",
+        "icon": "ability_shaman_watershield",
+        "spec": "enh",
+        "where": "Naga slot follows your level",
+        "bind": [
+          "lsh"
+        ],
+        "code": "#showtooltip\n/cast [mod:ctrl] Lightning Shield; Water Shield",
+        "does": "Plain press: Water Shield. Ctrl: Lightning Shield. Only one Elemental Shield can be active at a time, so casting one replaces the other. Jason is running Water Shield on Zanjiro (Dec 29 2026), so the plain press keeps his choice. Water Shield is a Restoration talent: 3 globes, each hit or spell crit restores 2% of maximum mana, 10 min (Wowhead Forever spell 408510). Guides take it at 46 (Icy Veins and Nicktew). Before 40 this key uses the Lightning Shield / Water Shield macro.",
+        "src": "Jason, Dec 29 2026 (running Water Shield); Wowhead Forever spell 408510 Water Shield (only one Elemental Shield at a time, read Dec 29 2026); Icy Veins Enhancement leveling (updated Dec 7, read Dec 29 2026: Water Shield at 46, both shields listed between pulls); ForeverDB Enhancement guide (Lightning Shield, or Water Shield if you have it, read Dec 29 2026)",
+        "lvl": 40,
+        "tag": "NEW",
+        "flag": "Shows from 40 so it covers Zanjiro now. If he learned Water Shield after 40, the plain press does nothing until he has it; Ctrl still gives Lightning Shield. The Naga slot label still reads Lightning Shield."
       }
     ]
   },
@@ -25498,11 +25526,11 @@
     }
   },
   "_meta": {
-    "version": 83,
-    "generated_at": "2026-12-28T09:05-05:00",
+    "version": 84,
+    "generated_at": "2026-12-29T19:13-05:00",
     "source": "WoW Forever bot, Dec 21 2026 weekly meta watch: Blizzard hotfix list (Dec 15-18 sections, article Dec 18), Forever Meta (55,603 parses, Dec 21) and wow.gg Barrow Deeps (Dec 21) raid logs from Warcraft Logs, MythicSim Dec 20 (engine e345da5, Tier 1 BiS), BrokenMeta Dec 20 (Best Known Build / Tier 1), voidsim Dec 16, Wowhead DPS tier list Dec 20 (direct read after r.jina.ai 401), Icy Veins Feral leveling (updated Dec 16), Icy Veins Affliction/Demonology (Dec 17), Mobalytics Crix and yumytv (re-dated Dec 17, talents unchanged), Wowhead Lexolas Feral (Dec 2, unchanged), Icy Veins Enhancement (Dec 7, unchanged), LepreStore gold guide (Dec 20). Before that: WoW Forever bot, Dec 14 2026 weekly meta watch: Blizzard hotfix list (Dec 7-11 sections) and Dec 15 class tuning post, Forever Meta and wow.gg raid logs (Warcraft Logs), MythicSim Dec 10, voidsim Dec 14, BrokenMeta Dec 11, Wowhead DPS tier list Dec 9, Icy Veins Enhancement leveling (updated Dec 7), Crix, yumytv, Nicktew, Icy Veins Feral/Affliction/Demonology and Wowhead Lexolas re-read (talents unchanged), talentsforever druid (client 70755), warcraftmaps Heavy Leather, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 7 2026: consumables levels and lead. Page levels from game sync as reported on the live page (feed v79, site commit 0d4eb49): Corvin 20, Zanjiro 41, Drazhul 33, Osric 24; Kestrik 40 last confirmed 28 Nov 2026, not re-read this run. Zanjiro 41 also matches Jason's spellbook screenshot the same day (Totemic Call: instant, 252 mana, 30 s cooldown, 30 yd range). Pulled v79 (commit 28e5aea) first so the Totemic Call / Recall macro code was kept as Claude set it. Before that: Claude, Dec 7 2026, on Jason's say-so: the Totemic Call / Recall macro's #showtooltip line is now bare (it follows the /cast line), so the copy Jason fixed in the game matches the board. Nothing else changed. Before that: WoW Forever bot, Dec 7 2026: consumables guide. Sources: ForeverDB client data build 71309 (consumables, vendors, professions, spells, NPC and item pages, read Dec 7), Wowhead Forever consumables stacking guide and news (search excerpts), Wowhead Protection Paladin, Destruction Warlock and Enhancement Shaman consumables pages (search excerpts), Icy Veins Enhancement and Protection Paladin consumables (Dec 1 and Dec 3), Method, ConquestCapped, theforeverguides, timesaver.gg. Wowhead via the reader site returned 401 again. Before that: WoW Forever bot, Dec 7 2026: rotation and macro refresh for Corvin, Zanjiro, Kestrik, Drazhul and Osric. Sources: official hotfix list (Dec 4 article, re-read late morning ET; no December 7 section yet), Class Tuning Incoming Dec 4-7 (US forums 2438971), Crix Mobalytics warlock leveling (updated Dec 4), Nicktew Enhancement leveling (updated Dec 4), Icy Veins Enhancement leveling (Nov 21) and Enhancement PvE (Dec 3), Icy Veins Affliction and Demonology (Nov 16), Icy Veins Feral leveling (Nov 15), yumytv druid leveling (Nov 14), Visp bear-tank guide (Mobalytics, changelog through Dec 2; comments discuss the announced threat nerf), Forever-era / Talents Forever Frenzied Regeneration and Pounce notes from the Nov 28 Kestrik proposal, Official Nov 11 Rend and Tear on Pounce Bleed, Official Nov 10 Wrack tick-rate change, Official Dec 1 Windfury Totem attack-power fix. Before that: WoW Forever bot, Dec 7 2026 weekly meta watch: Blizzard hotfix list (Dec 1-4) and Dec 4-7 class tuning post, MythicSim Dec 7, voidsim Dec 7, BrokenMeta Dec 5, 1mw build 71309, talentsforever druid tree, ConquestCapped and vi.ki gold guides. Before that: WoW Forever bot, Dec 6 2026: watch track fields for the War Table 1.15.0 tracker bar (names and Forever aura ids where confirmed; no guessed ids). Before that: WoW Forever bot, Dec 6 2026: Osric notes from a paladin overview video transcript Jason pasted (Prot weapons, SM gear, mount, dungeon threat, blessings). Before that: WoW Forever bot, Dec 6 2026: buff and cooldown watch lists for all five characters (top-level watch, keyed C/V/K/D/P). Before that: WoW Forever bot, Dec 6 2026: Osric Seal of Fury macro uses Ctrl; Voice of Truth and Judgement notes; 40-50 key plan (Holy Shield on a key). Before that: WoW Forever bot, Dec 6 2026: reworded em dashes in gear.SHAM_GEAR and gear.GEAR_SHEETS (facts unchanged). Before that: WoW Forever bot, Dec 6 2026: Osric now 23 (Redoubt 2/5), gathering refreshed for Mining 45 / Herbalism 72. Before that: WoW Forever bot, Dec 6 2026 follow-up: Osric real skills (Mining 42, Herbalism 64) and gathering plan, DUN_MORE.P, row icons, talent point math, numeric macro level. Before that: WoW Forever bot, Dec 6 2026: Osric Palebrand (Undead Prot Paladin, key P) added: CHARS[4], CHAR_PROFS.P, top-level osric research, gold.gathering (Mining + Herbalism); Dec 4-7 Paladin tuning logged as announced. Before that: WoW Forever bot, Nov 30 2026: Horde gold-farming section added (ConquestCapped mid-level farms, official Nov 10/16–20 avoids, Heavy Leather AH vs vendor). Before that: WoW Forever bot, Nov 30 2026 weekly meta watch: Blizzard hotfix post (Nov 23-25 sections), MythicSim Nov 30, voidsim Nov 27, 1mw build 71139. Before that: Claude, Nov 29 2026, keybind review approved by Jason: Zanjiro and the warlocks get fixed Naga slots (a key no longer moves when a spell is learned), new keys for Fire Nova, Windfury Totem, Totemic Call, Pet special, Shadow Ward and Soulstone, Drain Life on Naga 6; Kestrik: Primal Bite on Bear 9, Abolish Poison, Innervate on Shift + Naga 2. See Fun Builds/WoW Forever/Keybind Review 2026-11-29.md. Before that: WoW Forever bot, Nov 29 2026 WF-8: Chain Lightning added to Zanjiro's drawn auto.pool; trainer row 22 Totemic Projection corrected to Totemic Call (Jason Training screenshot, level 34); undrawn NAGA12.buttons citations removed from data text",
     "notes_commit": "37033e8",
-    "notes": "Weekly meta watch Dec 28: week 3 logs (56,522 parses), Dec 22-23 hotfixes (Chili/Oils SP nerf, Warlock pet scaling), BrokenMeta Enh S->A, MythicSim moves"
+    "notes": "Dec 29: Rage of the Farseer burst macro, Stormstrike + Rage shown from 40, shield macro defaults to Water Shield from 40"
   },
   "captions": {
     "builds": "Corvin: Mobalytics' Demonology respec at 26 is the plan since Nov 10 ('Mobalytics pre-26' to 25, 'Mobalytics Demo respec at 26' after); Icy Veins' Affliction and Demonology orders stay as references. Zanjiro: Icy Veins (updated Dec 7: one Maelstrom point, no Rage of the Farseer, Anticipation 21-23, Improved Reincarnation 44-45, Convection 47-51, 11/29/11) and Nicktew Recommended 7/33/11 selectable; disagreements sourced, no automatic respec. Nicktew updated Nov 15 (Flurry 4/5 by 34, one Maelstrom point at 35, Mindfulness 41-43, Water Shield 46, Rage 51, ends 7/33/11), read Nov 16. Crix updated Nov 15 (Soul Harvest 46-47, Suppression 4, Malevolence 4), read Nov 16. Kestrik: Wowhead (Lexolas, Nov 17) Feral 0/34/17 is his default since Nov 21, the guide he follows; Mobalytics (yumytv, Nov 14) 9/31/11 and Icy Veins (Meyra, Nov 4) 9/32/10 are the alternatives in Next ding.",
@@ -27755,7 +27783,7 @@
         {
           "name": "Lightning Shield",
           "type": "buff",
-          "why": "Feed dungeon prep: keep it up. Quest prep: refresh between pulls. Water Shield replaces it only at 46 on the Icy Veins order, not yet.",
+          "why": "Jason is running Water Shield on Zanjiro (Dec 29 2026). Only one Elemental Shield can be active at a time (Wowhead Forever spell 408510), so Water Shield replaces Lightning Shield. From 40 the shield macro's plain press is Water Shield and Ctrl is Lightning Shield. Guides take Water Shield at 46 (Icy Veins and Nicktew).",
           "action": "Refresh before you pull, and between pulls.",
           "from_level": 8,
           "icon": "spell_nature_lightningshield",
