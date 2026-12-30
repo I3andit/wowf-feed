@@ -2182,23 +2182,85 @@ function MorePanel({ open, onToggle, view }: { open: string[]; onToggle: (id: st
   return cards.length ? <div style={{ display: "grid", gap: 8 }}>{cards}</div> : null;
 }
 const HAS_K_LOOT: boolean = HAS_K && (K_DUN_NOTES || DLOOT.some((l: DLoot) => lootFor(l, "K")));
-const STAT_LABEL: [string, string][] = [["dps", "DPS"], ["str", "Str"], ["agi", "Agi"], ["sta", "Sta"], ["int", "Int"], ["spi", "Spi"], ["sp", "Spell Power"], ["shadow", "Shadow dmg"], ["fire", "Fire dmg"], ["frost", "Frost dmg"], ["nature", "Nature dmg"], ["heal", "Healing"], ["ap", "Attack Power"], ["crit", "Crit"], ["hit", "Hit"], ["mp5", "Mp5"], ["hp5", "Hp5"], ["armor", "Armor"]];
+const STAT_LABEL: [string, string][] = [["dps", "DPS"], ["speed", "Speed"], ["proc", "Proc DPS"], ["str", "Str"], ["agi", "Agi"], ["sta", "Sta"], ["int", "Int"], ["spi", "Spi"], ["sp", "Spell Power"], ["shadow", "Shadow dmg"], ["fire", "Fire dmg"], ["frost", "Frost dmg"], ["nature", "Nature dmg"], ["heal", "Healing"], ["ap", "Attack Power"], ["crit", "Crit"], ["hit", "Hit"], ["mp5", "Mp5"], ["hp5", "Hp5"], ["armor", "Armor"]];
 // Default stat priorities (points per 1 of a stat). The feed can replace them with sourced numbers (dungeons.STAT_WEIGHTS).
 const STAT_WEIGHTS: Record<string, Record<string, number>> = {
   // Nov 10 (Bot request): single-school spell damage counts (Affliction is nearly all Shadow, Immolate is the only Fire),
   // and "wand" is the weight for a wand's DPS in the Ranged slot (assumes wanding about a third of a fight).
-  V: { dps: 14, str: 2, agi: 1.5, ap: 1, sta: 1, crit: 25, hit: 20, int: 0.4, spi: 0.2, sp: 0.3, nature: 0.3, fire: 0.1, frost: 0.1, mp5: 1, armor: 0.02 },
+  // Dec 30 2026 (Jason: "Yes update it"; Bot request): Zanjiro's set is the War Table addon's own (Core.lua, DEFAULT_WEIGHTS
+  // and LEVEL_WEIGHTS, addon 1.22.0), so the page and the tooltip in game score an item alike. These are its level 40 to 60
+  // values; LEVEL_WEIGHTS below has the earlier steps. crit and hit are per 1%. proc is per 1 damage a second from an
+  // item's effect and slow per point of weapon DPS per second of speed over the reference (see slowOf). Single-school
+  // damage keeps the old proportions to spell power (Nature all of it, Fire and Frost a third); the addon has no such key.
+  V: { dps: 14, str: 2, agi: 0.81, ap: 1, sta: 0.6, crit: 16, hit: 4, int: 1.3, spi: 0.2, sp: 0.7, nature: 0.7, fire: 0.2, frost: 0.2, mp5: 1, armor: 0.02, proc: 9, slow: 1.7 },
   C: { sp: 1, shadow: 1, fire: 0.2, wand: 1.2, sta: 0.8, int: 0.6, spi: 0.3, crit: 8, hit: 10, mp5: 1.5, armor: 0.01 },
   // Nov 17, Kestrik (Feral): Classic-style feral values (1 Str = 2 AP, Agi = AP plus crit). The weapon DPS weight is a
   // placeholder for the Bot's finding that Forever feral attacks scale with weapon DPS; the feed should replace this set.
   K: { dps: 10, str: 2, agi: 2, ap: 1, sta: 1, crit: 20, hit: 12, int: 0.2, spi: 0.2, mp5: 0.3, hp5: 0.3, armor: 0.02 },
 };
+// Built-in weights that change with level, lowest first: [up to this level, weight]. The addon's own steps. A set the
+// feed sends replaces the built-in one whole, steps included, as it does in the addon.
+const LEVEL_WEIGHTS: Record<string, Record<string, [number, number][]>> = {
+  V: { int: [[9, 0.45], [19, 1.0], [60, 1.3]], agi: [[9, 0.2], [19, 0.39], [29, 0.63], [39, 0.78], [60, 0.81]], hit: [[39, 20], [60, 4]], slow: [[39, 0], [60, 1.7]] },
+};
+const FED_WEIGHTS: Record<string, boolean> = {};
 {
   const sw: any = WF_DATA.dungeons.STAT_WEIGHTS;
-  if (sw && typeof sw === "object" && !Array.isArray(sw)) Object.keys(sw).forEach((k: string) => { if (sw[k] && typeof sw[k] === "object" && !Array.isArray(sw[k])) STAT_WEIGHTS[k] = sw[k]; });
+  if (sw && typeof sw === "object" && !Array.isArray(sw)) Object.keys(sw).forEach((k: string) => { if (sw[k] && typeof sw[k] === "object" && !Array.isArray(sw[k])) { STAT_WEIGHTS[k] = sw[k]; FED_WEIGHTS[k] = true; } });
 }
 // Drazhul scores with his own set when the feed sends one (STAT_WEIGHTS.D), else with Corvin's.
-const weightsOf = (who: Who): Record<string, number> => STAT_WEIGHTS[who] || (who === "D" ? STAT_WEIGHTS.C : undefined) || {};
+// lv: the character's level, for the built-in steps. Left out, the set is the level 40 to 60 one.
+const WEIGHT_CACHE: Record<string, Record<string, number>> = {};
+function weightsOf(who: Who, lv?: number): Record<string, number> {
+  const base: Record<string, number> = STAT_WEIGHTS[who] || (who === "D" ? STAT_WEIGHTS.C : undefined) || {};
+  const steps = FED_WEIGHTS[who] ? undefined : LEVEL_WEIGHTS[who];
+  if (!steps || typeof lv !== "number" || !isFinite(lv)) return base;
+  const id = `${who}|${lv}`;
+  if (!WEIGHT_CACHE[id]) {
+    const w: Record<string, number> = { ...base };
+    Object.keys(steps).forEach((k: string) => {
+      const list = steps[k];
+      const at = list.find((st: [number, number]) => lv <= st[0]) || list[list.length - 1];
+      w[k] = at[1];
+    });
+    WEIGHT_CACHE[id] = w;
+  }
+  return WEIGHT_CACHE[id];
+}
+// Weapon speed (Dec 30 2026), scored as the addon does since 1.21.0: weapon DPS times the seconds of speed over the
+// reference (3.3 two-hand, 2.4 one-hand, the game's own figures for an instant attack). The "slow" weight prices it.
+const SPEED_REF: Record<string, number> = { "two-hand": 3.3, "one-hand": 2.4, "main hand": 2.4 };
+function slowOf(stats: Record<string, number> | undefined, ref: number | undefined): number {
+  if (!stats || !ref || typeof stats.dps !== "number" || typeof stats.speed !== "number") return 0;
+  return Math.round(stats.dps * (stats.speed - ref) * 10) / 10;
+}
+// Worn gear comes from the game sync in the client's own units: crit and hit as rating, single-school damage under the
+// client's names. Loot rows are in percent and short names. Worn stats are turned into those once, when the sync is
+// read (14 crit rating and 10 hit rating to 1%, the figures the addon falls back on), so every sum compares like with like.
+const EQ_RATING: Record<string, number> = { crit: 14, hit: 10 };
+const EQ_ALIAS: Record<string, string> = { ITEM_MOD_SHADOW_DAMAGE_DONE_SHORT: "shadow", ITEM_MOD_FIRE_DAMAGE_DONE_SHORT: "fire", ITEM_MOD_FROST_DAMAGE_DONE_SHORT: "frost", ITEM_MOD_NATURE_DAMAGE_DONE_SHORT: "nature" };
+function normGame(g: Record<string, GameChar>): Record<string, GameChar> {
+  const out: Record<string, GameChar> = {};
+  Object.keys(g).forEach((who: string) => {
+    const c = g[who];
+    if (!c || typeof c !== "object" || !c.equipped || typeof c.equipped !== "object") { out[who] = c; return; }
+    const eq: Record<string, EqItem> = {};
+    Object.keys(c.equipped).forEach((slot: string) => {
+      const x = (c.equipped as Record<string, EqItem>)[slot];
+      if (!x || !x.stats || typeof x.stats !== "object") { eq[slot] = x; return; }
+      const st: Record<string, number> = {};
+      Object.keys(x.stats).forEach((k: string) => {
+        const v = (x.stats as Record<string, number>)[k];
+        if (typeof v !== "number" || !isFinite(v)) return;
+        const key = EQ_ALIAS[k] || k;
+        st[key] = Math.round(((st[key] || 0) + (EQ_RATING[key] ? v / EQ_RATING[key] : v)) * 100) / 100;
+      });
+      eq[slot] = { ...x, stats: st };
+    });
+    out[who] = { ...c, equipped: eq };
+  });
+  return out;
+}
 const DSLOT_ALIAS: Record<string, string> = { ring: "finger", cloak: "back", shoulders: "shoulder", bracers: "wrist", wrists: "wrist", gloves: "hands", belt: "waist", boots: "feet", "2h": "two-hand", "two-handed": "two-hand", "two hand": "two-hand", staff: "two-hand", "1h": "one-hand", "one hand": "one-hand", "one-handed": "one-hand", "main-hand": "main hand", "off-hand": "off hand", offhand: "off hand", "held in off-hand": "off hand", "held in off hand": "off hand", shield: "off hand", wand: "ranged", totem: "ranged", relic: "ranged", idol: "ranged", gun: "ranged", bow: "ranged", polearm: "two-hand" };
 const DSLOT_IDS: Record<string, number[]> = { head: [1], neck: [2], shoulder: [3], back: [15], chest: [5], wrist: [9], hands: [10], waist: [6], legs: [7], feet: [8], finger: [11, 12], trinket: [13, 14], "main hand": [16], "one-hand": [16], "two-hand": [16, 17], "off hand": [17], ranged: [18] };
 // Stand-in icons from the page's own sprite when a loot item's icon is not in it (the page cannot load remote images).
@@ -2210,12 +2272,12 @@ function dScore(stats: Record<string, number> | undefined, w: Record<string, num
 function dunRange(lv: string): [number, number] { const m = lv.match(/\d+/g) || []; return [Number(m[0] || 0), Number(m[m.length - 1] || 0)]; }
 // Nov 21 (Jason): hovering a gear item shows its stats, one per line like the game's own tooltip. A gear pick uses its
 // own stats when it has them, else the stats of the dungeon loot row with the same item name (as the score does).
-const STAT_FULL: Record<string, string> = { str: "Strength", agi: "Agility", sta: "Stamina", int: "Intellect", spi: "Spirit", sp: "Spell Power", shadow: "Shadow damage", fire: "Fire damage", frost: "Frost damage", nature: "Nature damage", heal: "Healing", ap: "Attack Power", crit: "Crit", hit: "Hit", mp5: "Mana per 5 s", hp5: "Health per 5 s" };
+const STAT_FULL: Record<string, string> = { proc: "damage a second from its effect", str: "Strength", agi: "Agility", sta: "Stamina", int: "Intellect", spi: "Spirit", sp: "Spell Power", shadow: "Shadow damage", fire: "Fire damage", frost: "Frost damage", nature: "Nature damage", heal: "Healing", ap: "Attack Power", crit: "Crit", hit: "Hit", mp5: "Mana per 5 s", hp5: "Health per 5 s" };
 function statRows(stats?: Record<string, number>): string[] {
   if (!stats) return [];
   const has = (k: string) => typeof stats[k] === "number" && stats[k] !== 0;
-  const top = [has("dps") ? `${stats.dps} DPS` : "", has("armor") ? `${stats.armor} Armor` : ""].filter((t: string) => !!t);
-  const rest = STAT_LABEL.filter((x: [string, string]) => x[0] !== "dps" && x[0] !== "armor" && has(x[0])).map((x: [string, string]) => `${stats[x[0]] > 0 ? "+" : ""}${stats[x[0]]} ${STAT_FULL[x[0]] ?? x[1]}`);
+  const top = [has("dps") ? `${stats.dps} DPS` : "", has("speed") ? `Speed ${stats.speed.toFixed(2)}` : "", has("armor") ? `${stats.armor} Armor` : ""].filter((t: string) => !!t);
+  const rest = STAT_LABEL.filter((x: [string, string]) => x[0] !== "dps" && x[0] !== "speed" && x[0] !== "armor" && has(x[0])).map((x: [string, string]) => `${stats[x[0]] > 0 ? "+" : ""}${stats[x[0]]} ${STAT_FULL[x[0]] ?? x[1]}`);
   return [...top, ...rest];
 }
 function itemRows(item: string, own?: Record<string, number>): string[] {
@@ -2244,11 +2306,24 @@ function dunCompare(l: DLoot, eq: Record<string, EqItem> | null, w0: Record<stri
   const replaces = cur.map((x: EqItem) => x.name);
   if (!l.stats) return { ...base, kind: "nostats", replaces, empty };
   if (cur.some((x: EqItem) => !x.stats)) return { ...base, kind: "eqnostats", replaces, empty };
+  // Speed and proc (Dec 30 2026). The game sync sends them for worn gear since WoWForeverSync 1.2.0; a worn item with
+  // a speed is the sign that it does. Until then neither is compared, or every drop with an effect would score against
+  // a worn item that seems to have none. Speed counts only when both weapons have one, and only the main hand's.
+  const synced = worn.some((x: EqItem) => !!x.stats && typeof x.stats.speed === "number");
+  const main = eq["16"];
   const old: Record<string, number> = {};
-  cur.forEach((x: EqItem) => Object.keys(x.stats || {}).forEach((k: string) => { old[k] = (old[k] || 0) + ((x.stats as Record<string, number>)[k] || 0); }));
-  const ls = l.stats;
+  let oldSlow = 0;
+  cur.forEach((x: EqItem) => {
+    const st = x.stats as Record<string, number>;
+    Object.keys(st).forEach((k: string) => { if (k !== "speed" || x === main) old[k] = (old[k] || 0) + (st[k] || 0); });
+    if (x === main) oldSlow = slowOf(st, x.loc === "INVTYPE_2HWEAPON" ? SPEED_REF["two-hand"] : SPEED_REF["one-hand"]);
+  });
+  const ls: Record<string, number> = { ...l.stats };
+  let newSlow = slowOf(ls, SPEED_REF[slot]);
+  if (!synced) { delete ls.proc; delete old.proc; }
+  if (!synced || typeof ls.speed !== "number" || typeof old.speed !== "number") { delete ls.speed; delete old.speed; newSlow = 0; oldSlow = 0; }
   const deltas = STAT_LABEL.map((x: [string, string]) => [x[0], Math.round(((ls[x[0]] || 0) - (old[x[0]] || 0)) * 10) / 10] as [string, number]).filter((d: [string, number]) => d[1] !== 0);
-  const score = Math.round(deltas.reduce((t: number, d: [string, number]) => t + (w[d[0]] || 0) * d[1], 0) * 10) / 10;
+  const score = Math.round((deltas.reduce((t: number, d: [string, number]) => t + (w[d[0]] || 0) * d[1], 0) + (w.slow || 0) * (newSlow - oldSlow)) * 10) / 10;
   return { kind: "cmp", replaces, deltas, score, empty };
 }
 // Gear picks already on the board whose how-to text names this dungeon (used until the dungeon has loot rows).
@@ -2274,7 +2349,7 @@ function DungeonGear({ who, lv, game, ck, toggle }: { who: Who; lv: number; game
   const name = whoName(who);
   const g = game && game[who] ? game[who] : null;
   const eq = g && g.equipped && Object.keys(g.equipped).length ? g.equipped : null;
-  const w = weightsOf(who);
+  const w = weightsOf(who, lv);
   const eqStats = !!eq && Object.keys(eq).some((k: string) => !!eq[k] && !!eq[k].stats);
   const rows: DRow[] = useMemo(() => DUNGEONS.map((r: string[], i: number) => {
     const key = DKEYS[i];
@@ -2382,11 +2457,11 @@ function gearScore(item: string, stats: Record<string, number> | undefined, shee
   const st = stats || (row ? row.stats : undefined);
   if (!st) return null;
   const slot = row ? row.slot : SHEET_SLOT[sheetSlot.toLowerCase()] || sheetSlot;
-  const w0 = weightsOf(who);
-  const w = dSlot(slot) === "ranged" && w0.wand !== undefined ? { ...w0, dps: w0.wand } : w0;
   const g = game && game[who] ? game[who] : null;
+  const w0 = weightsOf(who, g && typeof g.level === "number" ? g.level : undefined);
+  const w = dSlot(slot) === "ranged" && w0.wand !== undefined ? { ...w0, dps: w0.wand } : w0;
   const eq = g && g.equipped && Object.keys(g.equipped).length ? g.equipped : null;
-  return { score: Math.round(dScore(st, w) * 10) / 10, c: dunCompare({ dkey: "", item, id: row ? row.id : undefined, slot, stats: st }, eq, w0) };
+  return { score: Math.round((dScore(st, w) + (w.slow || 0) * slowOf(st, SPEED_REF[dSlot(slot)])) * 10) / 10, c: dunCompare({ dkey: "", item, id: row ? row.id : undefined, slot, stats: st }, eq, w0) };
 }
 function GearScore({ item, stats, slot, who, game }: { item: string; stats?: Record<string, number>; slot: string; who: Who; game: Record<string, GameChar> | null }) {
   const r = gearScore(item, stats, slot, who, game);
@@ -4467,7 +4542,7 @@ export default function App() {
   const [game, setGame] = useState<Record<string, GameChar> | null>(null);
   useEffect(() => {
     let dead = false;
-    const load = () => { fetch("/api/game", { cache: "no-store" }).then((r: Response) => (r.ok ? r.json() : null)).then((x: unknown) => { if (!dead && x && typeof x === "object") setGame(x as Record<string, GameChar>); }).catch(() => { /* offline or static preview */ }); };
+    const load = () => { fetch("/api/game", { cache: "no-store" }).then((r: Response) => (r.ok ? r.json() : null)).then((x: unknown) => { if (!dead && x && typeof x === "object") setGame(normGame(x as Record<string, GameChar>)); }).catch(() => { /* offline or static preview */ }); };
     load();
     const t = setInterval(load, 120000);
     return () => { dead = true; clearInterval(t); };

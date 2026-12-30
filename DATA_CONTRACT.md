@@ -77,7 +77,7 @@ The page's "Dungeon gear" panel lists what each dungeon gives a character and co
 | `req` | Level required to equip. |
 | `boss` or `quest` | Where it comes from: the boss name, or the quest name for a quest reward. |
 | `rate` | Drop chance as text. Say "(Classic)" when the number is Classic data and "(Forever)" only when a Forever source publishes it. Leave out when unknown. |
-| `stats` | Object using only these keys: `dps` (weapon damage per second; for a wand in the Ranged slot it is scored with the `wand` weight), `str`, `agi`, `sta`, `int`, `spi`, `sp` (spell power or spell damage, all schools), `shadow`, `fire`, `frost`, `nature` (spell damage for that one school only, added 2026-11-10), `heal`, `ap`, `crit`, `hit`, `mp5`, `hp5`, `armor`. Leave out zero stats. Leave the whole object out when no source publishes the item's stats. |
+| `stats` | Object using only these keys: `dps` (weapon damage per second; for a wand in the Ranged slot it is scored with the `wand` weight), `str`, `agi`, `sta`, `int`, `spi`, `sp` (spell power or spell damage, all schools), `shadow`, `fire`, `frost`, `nature` (spell damage for that one school only, added 2026-11-10), `heal`, `ap`, `crit`, `hit` (both in percent: 1 means 1%), `mp5`, `hp5`, `armor`, and since 2026-12-30 `speed` and `proc` (see "Weapon speed and effects" below). Leave out zero stats. Leave the whole object out when no source publishes the item's stats. |
 | `for` | Who it is for: a list of `"C"` Corvin, `"V"` the shaman, `"K"` Kestrik. Left out means Corvin and the shaman only; Kestrik sees a row only when `"K"` is listed. |
 | `note` | Short caveat: procs, on-use effects, Classic-only numbers. |
 | `_source`, `_date` | Source URLs (separated by " ; ") and the date read. |
@@ -85,6 +85,23 @@ The page's "Dungeon gear" panel lists what each dungeon gives a character and co
 `STAT_WEIGHTS` is `{ "V": { stat: points per 1 of that stat }, "C": { ... }, "K": { ... } }` and replaces the page's default stat priorities, one character at a time (a character you leave out keeps the defaults). A full set replaces the defaults for that character, so include every stat that should count. `wand` is the weight for wand DPS in the Ranged slot. Send it only with a cited Forever source.
 
 The upgrade score on the page is the stat change times these weights. It is an estimate, not a simulation.
+
+**Zanjiro's weights are the addon's (since 2026-12-30). Do not send `STAT_WEIGHTS.V`.** The page's built-in set for him is the War Table addon's own, level steps included: `dps` 14, `str` 2, `ap` 1, `sta` 0.6, `crit` 16, `spi` 0.2, `sp` 0.7, `mp5` 1, `armor` 0.02, `proc` 9; `int` 0.45 to level 9, 1.0 to 19, 1.3 after; `agi` 0.2 to 9, 0.39 to 19, 0.63 to 29, 0.78 to 39, 0.81 after; `hit` 20 to 39, 4 after; `slow` 0 to 39, 1.7 after. A `STAT_WEIGHTS.V` in the feed replaces that whole set on the page and, through the export, in the addon, and both then lose the level steps. If the numbers should change, ask Claude: they are changed in the addon and the page together.
+
+### Weapon speed and effects: `stats.speed` and `stats.proc` (added 2026-12-30)
+
+The addon has scored both since 1.21.0, from the ForeverMyBIS addon's data. The page scores them from these two `stats` keys:
+
+| Key | Meaning |
+|---|---|
+| `speed` | The weapon's swing speed in seconds, as its tooltip prints it (3.4). Only on rows whose `slot` is Two-Hand, One-Hand or Main Hand. |
+| `proc` | What the item's effect adds on average, in damage a second. For a chance-on-hit or equip effect that deals damage: its damage times how often it goes off a minute, over 60 (294 damage once a minute is 4.9). For an effect that gives a stat for a time: the stat's points (its weight above times the amount) times the share of the time it is up, over 9. Any slot. Leave it out for a stun, a slow, a Use effect or anything else with no number; say so in `note`. |
+
+How the page uses them. A weapon scores `slow` weight times its DPS times the seconds its speed is over the reference (3.3 for Two-Hand, 2.4 for One-Hand and Main Hand); a slower weapon scores higher from level 40 on, when he has Stormstrike. `proc` scores at 9 a point. Only a character with those weights is scored on them, which today is Zanjiro alone; for the others the two show in the stat list and count for nothing.
+
+Both are compared only once the game sync sends the worn weapon's own speed (WoWForeverSync 1.2.0, with the War Table addon and ForeverMyBIS installed), so a drop is never scored against a worn weapon whose effect the page cannot see. Speed counts only when the row and the worn weapon both have one. A weapon row without `speed` is still scored on its other stats.
+
+Worn gear arrives from the game in the client's own units. The page turns crit and hit rating into percent (14 and 10 rating to 1%) and reads single-school damage under the client's names as `shadow`, `fire`, `frost` and `nature`, so `stats` in the feed stay in percent and short names.
 
 ### Gear pick extras: `alts` and `stats` (optional, added 2026-11-10)
 
