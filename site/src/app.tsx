@@ -2204,7 +2204,9 @@ const STAT_WEIGHTS: Record<string, Record<string, number>> = {
   // values; LEVEL_WEIGHTS below has the earlier steps. crit and hit are per 1%. proc is per 1 damage a second from an
   // item's effect and slow per point of weapon DPS per second of speed over the reference (see slowOf). Single-school
   // damage keeps the old proportions to spell power (Nature all of it, Fire and Frost a third); the addon has no such key.
-  V: { dps: 14, str: 2, agi: 0.81, ap: 1, sta: 0.6, crit: 16, hit: 4, int: 1.3, spi: 0.2, sp: 0.7, nature: 0.7, fire: 0.2, frost: 0.2, mp5: 1, armor: 0.02, proc: 9, slow: 1.7 },
+  // Dec 30 2026, addon 1.25.5 (Jason: "i wanna do dmg i have healer for keeping me alive"): Stamina 0.6 to 0.05 and armor
+  // 0.02 to 0.002. They only break a tie between two items that do the same damage.
+  V: { dps: 14, str: 2, agi: 0.81, ap: 1, sta: 0.05, crit: 16, hit: 4, int: 1.3, spi: 0.2, sp: 0.7, nature: 0.7, fire: 0.2, frost: 0.2, mp5: 1, armor: 0.002, proc: 9, slow: 1.7 },
   C: { sp: 1, shadow: 1, fire: 0.2, wand: 1.2, sta: 0.8, int: 0.6, spi: 0.3, crit: 8, hit: 10, mp5: 1.5, armor: 0.01 },
   // Nov 17, Kestrik (Feral): Classic-style feral values (1 Str = 2 AP, Agi = AP plus crit). The weapon DPS weight is a
   // placeholder for the Bot's finding that Forever feral attacks scale with weapon DPS; the feed should replace this set.
